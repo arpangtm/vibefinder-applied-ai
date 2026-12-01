@@ -1,0 +1,92 @@
+[
+  {
+    "id": "kathmandu",
+    "name": "Kathmandu, Nepal",
+    "country_code": "NP",
+    "timezone": "Asia/Kathmandu",
+    "southern": false,
+    "languages": [
+      "ne"
+    ],
+    "snapshot": {
+      "weather": "clear",
+      "temperature_c": 9.5,
+      "observed_at": "2026-12-01T06:15",
+      "source": "Open-Meteo",
+      "captured_at": "2026-12-01T00:33:06.873881+00:00"
+    },
+    "language_note": "Prepared demo language preference; not a claim that this is the only language spoken here."
+  },
+  {
+    "id": "mumbai",
+    "name": "Mumbai, India",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "southern": false,
+    "languages": [
+      "hi"
+    ],
+    "snapshot": {
+      "weather": "cloudy",
+      "temperature_c": 23.6,
+      "observed_at": "2026-12-01T06:00",
+      "source": "Open-Meteo",
+      "captured_at": "2026-12-01T00:33:07.586007+00:00"
+    },
+    "language_note": "Prepared demo language preference; not a claim that this is the only language spoken here."
+  },
+  {
+    "id": "tokyo",
+    "name": "Tokyo, Japan",
+    "country_code": "JP",
+    "timezone": "Asia/Tokyo",
+    "southern": false,
+    "languages": [
+      "ja"
+    ],
+    "snapshot": {
+      "weather": "clear",
+      "temperature_c": 9.9,
+      "observed_at": "2026-12-01T09:30",
+      "source": "Open-Meteo",
+      "captured_at": "2026-12-01T00:33:08.568709+00:00"
+    },
+    "language_note": "Prepared demo language preference; not a claim that this is the only language spoken here."
+  },
+  {
+    "id": "rio",
+    "name": "Rio de Janeiro, Brazil",
+    "country_code": "BR",
+    "timezone": "America/Sao_Paulo",
+    "southern": true,
+    "languages": [
+      "pt"
+    ],
+    "snapshot": {
+      "weather": "rain",
+      "temperature_c": 23.2,
+      "observed_at": "2026-11-30T21:30",
+      "source": "Open-Meteo",
+      "captured_at": "2026-12-01T00:33:10.847180+00:00"
+    },
+    "language_note": "Prepared demo language preference; not a claim that this is the only language spoken here."
+  },
+  {
+    "id": "berlin",
+    "name": "Berlin, Germany",
+    "country_code": "DE",
+    "timezone": "Europe/Berlin",
+    "southern": false,
+    "languages": [
+      "de"
+    ],
+    "snapshot": {
+      "weather": "cloudy",
+      "temperature_c": 1.7,
+      "observed_at": "2026-12-01T01:30",
+      "source": "Open-Meteo",
+      "captured_at": "2026-12-01T00:33:11.576880+00:00"
+    },
+    "language_note": "Prepared demo language preference; not a claim that this is the only language spoken here."
+  }
+]

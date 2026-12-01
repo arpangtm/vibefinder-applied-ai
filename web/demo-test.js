@@ -1,0 +1,7 @@
+const $=id=>document.getElementById(id);let data=null;const presentation=DemoLoading.create();
+function run(){if(!data)return;$('test-catalog').textContent='Preparing your mix…';presentation.start($('test-tracks'),()=>{const start=performance.now();const r=DemoEngine.recommend(data,{location_id:$('test-location').value,request:$('test-request').value});const e=r.surroundings,c=e.context;
+$('test-status').textContent=`${e.location} · ${e.local_time} (${e.timezone}) · ${c.time_of_day} · ${c.season} · ${c.weather} ${c.temperature_c}°C — weather SNAPSHOT from ${e.observed_at}`;
+$('test-tracks').replaceChildren();for(const s of r.recommendations){const li=document.createElement('li');li.textContent=`${s.title} — ${s.artist} · ${data.languages[s.language]||'Unclassified'} · ${Math.round(s.fit*100)}% local match`;$('test-tracks').append(li);}
+const elapsed=performance.now()-start;$('test-catalog').textContent=`${r.recommendations.length} real tracks · ${elapsed.toFixed(1)} ms local ranking · 0 external requests`;$('test-catalog').dataset.elapsedMs=elapsed.toFixed(2);$('test-json').textContent=JSON.stringify(r,null,2);});}
+$('demo-test-form').addEventListener('submit',e=>{e.preventDefault();run();});$('test-location').addEventListener('change',run);
+fetch('/api/demo/bootstrap').then(r=>r.json()).then(d=>{data=d;for(const p of d.locations){const o=document.createElement('option');o.value=p.id;o.textContent=p.name;$('test-location').append(o);}run();}).catch(e=>{$('test-status').textContent=e.message;});
