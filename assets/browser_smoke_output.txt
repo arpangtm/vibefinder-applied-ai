@@ -1,0 +1,15 @@
+Browser smoke verification — November 20, 2026
+Server: python3 -B -m src.web --port 8000
+URL: http://127.0.0.1:8000/
+
+PASS: Energy boost chip -> offline rules + retrieval, Sunrise City first; no title overlap required.
+PASS: Slow down chip -> Library Rain, Midnight Coding, Spacewalk Thoughts first.
+PASS: Manual snow context + energy boost -> requested energy target remained 0.88; context filled only likes_acoustic.
+PASS: Context off -> calm discovery remained functional without environmental inputs.
+PASS: Title/artist search Library Rain -> one catalog match, Library Rain.
+PASS: Manual rain + winter + night, music for right now -> Pine Smoke, Spacewalk Thoughts, Library Rain; context energy 0.317.
+PASS: Desktop full-page layout visually reviewed; browser JavaScript syntax checked with node --check web/app.js.
+NOT EXERCISED: Real location permission grant, live Open-Meteo request, live Gemini generation, mobile browser.
+
+Automated verification of final copy: 63 pytest tests passed.
+No human satisfaction ratings are implied by these browser smoke checks.

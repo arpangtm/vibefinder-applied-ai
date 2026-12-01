@@ -1,0 +1,1185 @@
+{
+  "songs": [
+    {
+      "id": "0e981a43-2fab-481d-a079-4a83f9af1aa2",
+      "title": "Aankha Tari Najou",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": null,
+      "source_url": "https://musicbrainz.org/recording/0e981a43-2fab-481d-a079-4a83f9af1aa2",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "142f839b-1f78-491b-9913-466b3ad52465",
+      "title": "Aaija Nidari",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 303000,
+      "source_url": "https://musicbrainz.org/recording/142f839b-1f78-491b-9913-466b3ad52465",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "19c425fc-c947-4e64-99c4-deb5cb9a8387",
+      "title": "Gaun Gaun Bata Utha",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 284131,
+      "source_url": "https://musicbrainz.org/recording/19c425fc-c947-4e64-99c4-deb5cb9a8387",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "31390c61-e43d-400f-9487-ff60beb9e8f9",
+      "title": "Agline Surma",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 265601,
+      "source_url": "https://musicbrainz.org/recording/31390c61-e43d-400f-9487-ff60beb9e8f9",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "3556a67a-a132-428b-b697-be6ee07cc810",
+      "title": "Aaganai Bhari",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 272661,
+      "source_url": "https://musicbrainz.org/recording/3556a67a-a132-428b-b697-be6ee07cc810",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "40153dd8-97fc-440d-ab15-038a783be5f7",
+      "title": "Ghar Ko Kura",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 495000,
+      "source_url": "https://musicbrainz.org/recording/40153dd8-97fc-440d-ab15-038a783be5f7",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "40999328-dde6-4205-bd96-25774f01b9d4",
+      "title": "Aaijo Nidari",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 299301,
+      "source_url": "https://musicbrainz.org/recording/40999328-dde6-4205-bd96-25774f01b9d4",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "440fea3e-4f55-4f98-8ac2-27ab8afdd90a",
+      "title": "Dandaile Chhekyo",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 267000,
+      "source_url": "https://musicbrainz.org/recording/440fea3e-4f55-4f98-8ac2-27ab8afdd90a",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "5d833471-fa19-4844-9b12-239bfc6715d6",
+      "title": "Aina Jhyal",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 262041,
+      "source_url": "https://musicbrainz.org/recording/5d833471-fa19-4844-9b12-239bfc6715d6",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "5e464562-384c-4d4d-bc87-dd1eab2bfdda",
+      "title": "Bidai",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 223453,
+      "source_url": "https://musicbrainz.org/recording/5e464562-384c-4d4d-bc87-dd1eab2bfdda",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "60313078-e92a-408c-a41f-72c19d556767",
+      "title": "Aama",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 540000,
+      "source_url": "https://musicbrainz.org/recording/60313078-e92a-408c-a41f-72c19d556767",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "657f3377-8e06-4eed-b767-31c2f47abe62",
+      "title": "Bhatbhate",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 440000,
+      "source_url": "https://musicbrainz.org/recording/657f3377-8e06-4eed-b767-31c2f47abe62",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "71a83838-d62c-4565-a328-83778fb26807",
+      "title": "Ghatana",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 342000,
+      "source_url": "https://musicbrainz.org/recording/71a83838-d62c-4565-a328-83778fb26807",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "74375c6a-3191-4dd3-ae48-a725d2c559cc",
+      "title": "Aaina Jhyal",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 265000,
+      "source_url": "https://musicbrainz.org/recording/74375c6a-3191-4dd3-ae48-a725d2c559cc",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "75644267-a269-4869-899d-ce9dfd800d50",
+      "title": "Bhedako Oon Jasto",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 252000,
+      "source_url": "https://musicbrainz.org/recording/75644267-a269-4869-899d-ce9dfd800d50",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "76d34250-acb7-46af-ad58-91e7822077d8",
+      "title": "Aina Le Rupko",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 230000,
+      "source_url": "https://musicbrainz.org/recording/76d34250-acb7-46af-ad58-91e7822077d8",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "79aeb888-c4c1-49fe-819c-8d6e0f3d855a",
+      "title": "Chanchal Yo Maan",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": null,
+      "source_url": "https://musicbrainz.org/recording/79aeb888-c4c1-49fe-819c-8d6e0f3d855a",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "7a4da060-b243-40d5-9d93-f990a2961f02",
+      "title": "Gandakiko Tiraima",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 267000,
+      "source_url": "https://musicbrainz.org/recording/7a4da060-b243-40d5-9d93-f990a2961f02",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "7d8b5e24-8fcb-412e-8474-6204212ee80e",
+      "title": "Dhak Dhak",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 320000,
+      "source_url": "https://musicbrainz.org/recording/7d8b5e24-8fcb-412e-8474-6204212ee80e",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "86ef5169-b8c1-4363-bc25-d64948adba3a",
+      "title": "Goreto Gaunko",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 253000,
+      "source_url": "https://musicbrainz.org/recording/86ef5169-b8c1-4363-bc25-d64948adba3a",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "9094998e-b600-41a1-94f2-62410c1bb790",
+      "title": "Euta Chitthi",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": null,
+      "source_url": "https://musicbrainz.org/recording/9094998e-b600-41a1-94f2-62410c1bb790",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "945743d3-67bd-404a-8b76-cf699b4cc070",
+      "title": "Chhoto Geet",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 112000,
+      "source_url": "https://musicbrainz.org/recording/945743d3-67bd-404a-8b76-cf699b4cc070",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "97c7f46d-8cc9-4ac3-be3b-fcdf00bfa05b",
+      "title": "Aakasama Chari Udyo",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": null,
+      "source_url": "https://musicbrainz.org/recording/97c7f46d-8cc9-4ac3-be3b-fcdf00bfa05b",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "b7b60b88-82fd-4e80-8852-21ddd806b85a",
+      "title": "Aglene Sur",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 267000,
+      "source_url": "https://musicbrainz.org/recording/b7b60b88-82fd-4e80-8852-21ddd806b85a",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "b80948fe-e702-4442-80d7-8bcb2d93dc92",
+      "title": "Boli Chhaina",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 222000,
+      "source_url": "https://musicbrainz.org/recording/b80948fe-e702-4442-80d7-8bcb2d93dc92",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "c3d2caa9-dd8c-4d12-8dd8-44deb46b4d38",
+      "title": "Anurodh Mero",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 288000,
+      "source_url": "https://musicbrainz.org/recording/c3d2caa9-dd8c-4d12-8dd8-44deb46b4d38",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "cb28d355-f0e6-466a-9a14-760278d22532",
+      "title": "Barsat Ko Mausam",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": null,
+      "source_url": "https://musicbrainz.org/recording/cb28d355-f0e6-466a-9a14-760278d22532",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "d3ff5023-f3d3-4ea8-882c-26021e0179eb",
+      "title": "Godhuli Saanjhama",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": null,
+      "source_url": "https://musicbrainz.org/recording/d3ff5023-f3d3-4ea8-882c-26021e0179eb",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "df5cd9dc-5281-401b-aaa7-22698cf9c818",
+      "title": "Chhekyo Chhekyo",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 349646,
+      "source_url": "https://musicbrainz.org/recording/df5cd9dc-5281-401b-aaa7-22698cf9c818",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "e72931b7-649e-4e76-b5cc-2fa6bc6ed8c0",
+      "title": "Chekyo Chekyo Deurali",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": null,
+      "source_url": "https://musicbrainz.org/recording/e72931b7-649e-4e76-b5cc-2fa6bc6ed8c0",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    },
+    {
+      "id": "f23a1bdf-fd58-4fdb-9177-a68fc127bb83",
+      "title": "Abhav Abhavai",
+      "artist": "Nepathya",
+      "album": "",
+      "genre": "Untagged",
+      "tags": [],
+      "artist_ids": [
+        "835d905a-bdf4-4923-aa85-03eb15c70b43"
+      ],
+      "duration_ms": 236000,
+      "source_url": "https://musicbrainz.org/recording/f23a1bdf-fd58-4fdb-9177-a68fc127bb83",
+      "source": "musicbrainz",
+      "artwork_url": null,
+      "artwork_candidates": [],
+      "preview_url": null,
+      "energy": null,
+      "mood": null,
+      "features_measured": false,
+      "_search_score": 0.0,
+      "disambiguation": "",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "artist-country",
+          "artist_id": "835d905a-bdf4-4923-aa85-03eb15c70b43",
+          "artist": "Nepathya",
+          "source_url": "https://musicbrainz.org/artist/835d905a-bdf4-4923-aa85-03eb15c70b43"
+        }
+      ],
+      "regional_artist_tags": [
+        "nepali folk",
+        "nepal",
+        "nepali music",
+        "folk music",
+        "folk rock"
+      ]
+    }
+  ],
+  "warnings": [],
+  "retrieved_at": "2026-11-30T21:45:30.012960+00:00",
+  "description": "Real public MusicBrainz metadata fetched during regional-discovery validation. Country association is artist metadata, not a claim about lyrics language."
+}

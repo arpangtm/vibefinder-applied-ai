@@ -1,0 +1,13 @@
+MusicBrainz browser verification — November 20, 2026
+
+PASS: Music app identifies MusicBrainz, with no iTunes badges or preview controls.
+PASS: Title/artist search for Blinding Lights by The Weeknd returned the canonical title first and real MusicBrainz recording IDs.
+PASS: A busy MusicBrainz Vibe response cleared prior results rather than showing stale tracks.
+PASS: Subsequent Codex Vibe search returned The Whispering Sea (Bliss), Deep Breath (Florian Sagner's Groove Deepartment), Hidden Island (Clelia Felix), One Mississippi (Chris Coco mix) (Hey Negrita), Bossanova Feelin' (Minus 8).
+PASS: Trace reports provider codex and source musicbrainz.
+PASS: The Whispering Sea source link points to MusicBrainz recording 2c89e2bb-24e4-4eeb-b33c-aa1bf07f6d53; match details explain the recommendation and disclose no audio previews.
+PASS: Actual location console resolves weather, timezone, local time and season, and returns MusicBrainz tracks.
+OBSERVATION: Offline Chicago and Sydney lists overlapped 5/5; explicit Codex endpoint tests overlapped 1/5. The comparison is recorded in musicbrainz_codex_city_evidence.json.
+PASS: Final console visibly defaults to Codex and offers explicit Offline mode, displaying actual provider and warnings in results.
+PASS: No captured browser warnings/errors; 97 automated tests pass and JavaScript syntax checks pass.
+LIMITS: Intermittent MusicBrainz HTTP 503 responses and partial results remain provider availability limits. Human music-fit ratings and actual device-location permission grants were not fabricated or tested.

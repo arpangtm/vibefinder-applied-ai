@@ -1,3 +1,27 @@
+# AI development and execution record
+
+## Provenance
+
+The source project already contained the agent, retrieval, Gemini/rules planner, base evaluation harness and first-person narratives below. Those inherited narratives are historical source material, not new claims about this extension or the current student. Current additions: automatic environment resolution, Codex adapter, real catalog discovery, regional handling, library UI, and prepared local demo.
+
+## Unit 9 submission preparation
+
+The user requested comparison against the authenticated Unit 9 rubric, then authorized completing the preparation. Codex updated documentation, diagrams, a current-catalog evaluation harness, reproducible evidence, and a presentation outline. The default demo remains local; the linked `/live` route performs actual model/API calls. No runtime AI inference is claimed for the prepared demo.
+
+- New current-catalog harness: `python -m eval.run_demo_eval`; fixed clock, real prepared recordings, language selection, energy comparison, exclusions, repeatability and invalid inputs.
+- Actual output: [demo evaluation](assets/unit9/demo_eval.txt), [pytest](assets/unit9/pytest.txt).
+- Opt-in actual live runs: `python -m eval.capture_live_evidence --run-live`; [structured execution traces](assets/unit9/live_evidence.jsonl). These contain application decisions and provider attribution, not private model chain-of-thought.
+- Current architecture: [Mermaid source](diagrams/architecture.mmd).
+- Student reflection is an evidence-grounded draft for personal review in `model_card.md`.
+
+## Observed user decisions
+
+Accepted: use ReccoBeats after comparing music APIs and finding MusicBrainz searches insufficient for the desired experience. Revised/rejected: the proposed background refinement approach, because location changes must respond promptly in a classroom demonstration. The final demo computes ranking locally from a prepared catalog. The user also replaced the landing-page layout with a music-library interface and requested a short loading animation. That animation is presentation delay, not AI inference time.
+
+---
+
+## Archived development record (includes inherited source-project narrative)
+
 # AI Interactions Log
 
 This file covers the stretch features I attempted for Project 4: the agentic workflow enhancement (with saved reasoning traces), the evaluation harness, and multi-source retrieval. It also records how I used an AI agent to build the project.
@@ -122,3 +146,32 @@ One thing I had to fix: "more like Library Rain" was also retrieving the rainy d
 - **The Gemini path is not verified against the real API.** I didn't have a key, so it's only tested with fake model functions. That's the least trustworthy part of the code and I've said so in the README.
 
 **Design suggestions I pushed back on** are written up in the model card (section 9). The main ones: I didn't use embeddings and a vector store for retrieval because it was too much machinery for 30 notes, and I made the LLM optional instead of central so the eval could be deterministic.
+
+## Week 8 environment-aware extension — November 20, 2026
+
+User direction: create a separate copy in Code, choose the music recommender for Week 8, add weather/season/time/location context, and support searching by desired feeling rather than title alone.
+
+Codex work: reviewed the authenticated Week 8 project requirements and existing code; added an optional environment profile, browser interface, opt-in weather lookup, separate title/artist search, mood synonym support, behavioral tests, context ablation evidence, and updated documentation. The existing repository already contained retrieval and an optional Gemini planner; these are reused rather than represented as newly invented components.
+
+No decisions about suggestions accepted/rejected by the student have been invented. The new model card contains personal reflection prompts for the student to complete after review. No GitHub publication or course submission was performed.
+
+## Music app revision
+
+User correction: replace the landing page with a Spotify/Apple Music/YouTube Music-style library, calculate surroundings in the background, provide a location test endpoint, add a Vibe/Search toggle, and use the current Codex subscription if supported. Codex verified installed CLI authentication, implemented a local structured-output adapter, server-side Open-Meteo context resolution, track rows and saved tracks, a separate test console, and integration tests. A live model request succeeded. Open-Meteo's current-variable route reported overload during testing; its compact current-weather response worked, so a tested fallback was added. These are observed implementation facts, not a substitute for the student's own reflection.
+
+## Real music API integration
+
+After asking whether song names were API-sourced, the user explicitly requested a free API. Codex connected the public Apple iTunes Search API, verified live song metadata, added artwork/store links/promotional previews with an official Apple Music badge and iTunes attribution, and implemented candidate-ID-constrained Codex ranking. Apple does not expose measured mood/energy features here; the app does not fabricate them. Offline mode uses labeled artist/style retrieval without track-level fit scores. The original simulated dataset remains for regression tests. Live Search and Vibe results are in assets/live_music_api_evidence.json.
+
+## MusicBrainz switch
+
+User reported repeated songs across locations, rejected iTunes, then explicitly selected MusicBrainz. Codex removed the three fixed artist pools, added escaped title/artist queries, community-tag discovery weighted by explicit taste and weather/time/season/temperature, one-request-per-second throttling, response caching, bounded 503 retries, recording-ID normalization, and source links. Audio preview/Apple badges were removed from the current UI. The UI clears old results during new searches and reports failures rather than leaving stale songs visible. Actual live title search and a zero-overlap two-context comparison are recorded in musicbrainz_* evidence. Intermittent MusicBrainz 503s and partial results are disclosed. Personal student reflections remain unfilled.
+
+Actual location testing revealed that Chicago and Sydney still shared the Offline list. Codex exposed a Codex/Offline selector in the console, changed the live endpoint's default to Codex while retaining explicit deterministic local tests, and displayed actual provider/fallback warnings. An explicit Codex city test returned 1/5 overlap; the Offline result was 5/5 overlap. Both observations are documented, and no unique-playlist guarantee is claimed.
+
+## Album artwork
+
+User identified letter-tile placeholders as missing cover images. Codex added Cover Art Archive URLs using valid MusicBrainz release-group and release IDs, bounded alternate-edition candidates, image-error fallback to initials, CSP support for Cover Art Archive/Internet Archive redirects, and selected-track artwork. Cover images remain optional, not fabricated. No extra per-recording MusicBrainz lookup is needed to construct these URLs.
+
+
+Instant-demo preparation: Codex was used in bounded offline preparation batches to estimate lyrics-language and genre labels for real ReccoBeats recordings. Unknown labels were excluded from language pools; known title/artist samples were reviewed. These are estimated labels, not verified lyrics metadata. Runtime matching is local deterministic text/audio-feature ranking and makes no generative-model calls.

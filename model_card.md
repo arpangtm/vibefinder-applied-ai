@@ -1,160 +1,65 @@
-# Model Card: VibeFinder 2.0
+# VibeFinder model card
 
-## 1. Model Name
+## Purpose and intended use
 
-**VibeFinder 2.0.** Version 1 was the plain Module 3 scorer that took a preference dictionary. Version 2 is the applied AI system that takes a sentence.
+An educational music discovery app that combines a listener's description with optional surroundings. It extends the Module 3 Music Recommender Simulation. It suggests songs and explains its selections; listeners decide what to play through external Spotify links. It does not diagnose feelings or promise enjoyment.
 
----
+## Components, data and algorithm
 
-## 2. Intended Use
+**Prepared demo (`/`, `/test`):** 447 real ReccoBeats recordings and available audio-feature estimates, local cover thumbnails, Codex-assisted language/genre estimates, and five prepared Open-Meteo weather snapshots. The ranker compares energy, valence and acousticness against preferences extracted through a local mood/activity lexicon, then applies genre exclusions, language preference and artist variety. City-local time and meteorological season are calculated now. No generative model or external API runs for demo searches. Match percentages are heuristic similarities, not probabilities.
 
-VibeFinder suggests a handful of songs from a 20-song catalog based on a short plain English request, like "something for a rainy day" or "gym music but no metal". It explains every pick and says how confident it is.
+**Live AI (`/live`, `/live-test`):** the Python agent retrieves situation/genre notes and interprets the request with schema-constrained Codex output. Regional seed proposals are checked against ReccoBeats titles and credited artists. Real candidate metadata and available audio features are passed to candidate-constrained model ranking. Invalid IDs are rejected; provider failures and rules fallbacks are disclosed. Explicit preferences take priority over coarse context. Country association is an AI suggestion, not ReccoBeats verification of artist origin or lyrics language.
 
-It's a classroom project. It's meant for exploring how recommenders turn fuzzy human requests into numbers and where that goes wrong, not for real listeners. The catalog is fictional, so it can't actually help you find music to play.
+**Inherited components:** the original 20 simulated songs, rules/Gemini planner, retrieval and critique/revision loop remain available in the CLI and regression suite. They must not be confused with the current real-song catalog or claimed as newly added by this extension. MusicBrainz is a legacy adapter, not the current default provider.
 
-Assumptions it makes about the user: that they're describing one listening situation at a time, that they're writing in English, and that what they want can be expressed with genre, mood, energy, acousticness, tempo and positivity. That last one is a big assumption and most of the limitations below come from it.
+## Limitations and biases
 
----
+- The demo supports Kathmandu, Mumbai, Tokyo, Rio de Janeiro and Berlin only. Its prepared catalog is uneven across languages and is not representative of each country's music.
+- Location does not establish a listener's language or nationality. Demo city language preferences are overrideable presentation defaults. Live artist associations and demo language labels can be wrong; lyrics were not independently verified.
+- Weather-to-music associations are author-chosen heuristics, not validated psychological claims. Meteorological seasons omit local wet/dry seasons.
+- The local English-oriented lexicon supports common requests but cannot interpret arbitrary natural-language descriptions. Unknown descriptions produce a warning.
+- ReccoBeats coverage and metadata may be incomplete. Codex may propose inaccurate seeds or fit judgments. API/title verification does not prove cultural relevance or subjective musical fit.
+- The 2.4-second demo loading animation is intentional presentation delay. Ranking measurements exclude that animation and DOM rendering.
+- No in-app streaming or previews are provided. Live requests depend on external availability, authentication and subscription limits. There is no measured listener satisfaction benchmark.
 
-## 3. How the Model Works
+## Potential misuse and prevention
 
-Imagine you walk into a record store and say "I need something for studying." A good clerk doesn't just search the word "studying". They know from experience that people studying usually want something calm, steady and not too wordy, and they go grab a few things that fit.
+Do not infer mental health, personality or language from location/weather, or present heuristic match scores as calibrated enjoyment probabilities. Location access is opt-in. The app offers explicit preferences, source links and visible provenance. Model output is constrained to supplied catalog IDs. Input validation, bounded provider requests, cache/cooldown logic and disclosed fallbacks reduce failures. The inherited text guardrails are limited heuristics, not comprehensive protection or professional crisis support.
 
-VibeFinder tries to do that in four steps.
+## Privacy and external services
 
-First, it looks up notes. I wrote a small set of notes about common situations (studying, gym, rainy day, sleep, date night and so on) and about each genre, including the other names people use ("rap" for hip hop, "lo-fi" for lofi). It also checks whether you mentioned a song by name. Each note comes with suggested settings, so the studying note says roughly "lofi, focused, low energy, acoustic is good."
+Demo selections stay local after bootstrap. Saved favorites are browser-local metadata. Live approximate coordinates go to the local loopback server and weather/country services; coarse context and musical requests can go to Codex. ReccoBeats receives catalog searches, seed IDs and feature targets. Precise coordinates are not sent to the model. Public metadata caches exclude user prompts, coordinates and fit judgments. Browser request logging is disabled. The legacy CLI can write local traces; committed examples use test prompts only.
 
-Second, it builds a profile from those notes and anything you said directly. If you said "slow" or "acoustic" or "top 3", those win over the notes. If you said "no metal", metal gets excluded.
+The Codex adapter invokes the installed CLI with its saved login, ephemeral sessions, read-only sandboxing and application tools disabled. It does not export credentials. Each person running live mode needs their own supported Codex installation/login and allowance. The repository contains no shared model account or API key.
 
-Third, it scores every song. A song gets points for matching your genre (2 points), your mood (1.5), being close to your energy level (up to 2), fitting your acoustic preference (up to 1), and smaller amounts for tempo and positivity. If an artist already appears in the list, their next song loses a point so one artist doesn't take over.
+## Reliability and observed testing results
 
-Fourth, it checks its own work. It looks at how close the top songs came to a perfect score, whether any of them have the mood you asked for, and whether the energy is way off. If something's wrong it tries again with a different balance (caring more about mood, or more about energy), then keeps whichever attempt had the fewest problems. If none of them were good, it tells you.
+- Full automated suite: **156 passed**. Covers catalog validation, model fallback, invalid IDs, provider failures, context handling, local ranking, language overrides, exclusions and browser/Python parity.
+- Current prepared-catalog harness: **10/10 passed**, fixed at `2026-12-01T18:00:00Z`. Calm global picks averaged **0.239 energy**, energetic global picks **0.861**. This measures designed audio-feature behavior, not listener enjoyment.
+- Live integration smoke results: see `assets/unit9/live_evidence.jsonl` and the README. Provider attribution is checked separately for planning and ranking so a fallback cannot be counted as successful model inference.
+- The historical base evaluation is 17/17 on simulated songs. It is regression evidence, not evaluation of the current real-song recommendation quality.
+- Human satisfaction evaluation remains unperformed. Record actual ratings before claiming musical quality or cultural accuracy.
 
-**Changes from the starter logic:** the starter had no scoring at all, so all of this is new, but the key decisions were: energy is scored by closeness instead of "higher is better" (a sleep playlist shouldn't reward loud songs), "indie pop" gets half credit for someone who asked for "pop", ties are broken alphabetically so the output is stable, and the artist penalty.
+Evidence: [current catalog](assets/unit9/demo_eval.txt), [tests](assets/unit9/pytest.txt), [live runs](assets/unit9/live_evidence.jsonl).
 
----
+## Collaboration with AI — draft for student review
 
-## 4. Data
+This draft is grounded in decisions recorded in the development conversation. Review and edit it into your own voice before submission; it does not assert that you personally inspected code you have not inspected.
 
-The catalog is 20 songs in `data/songs.csv`. The starter came with 10 (mostly pop, lofi and a few others); I added 10 more to cover hip hop, EDM, classical, country, metal, R&B, folk, reggae, latin and blues. That gives 17 genres and 15 moods, but most genres have exactly one song. Lofi has three, pop has two.
+I used Codex to explore music APIs, implement the interface and backend, debug searches and artwork, compare the app with the course rubric, and run reproducible checks. I supplied the product direction: recommendations should reflect feelings and surroundings, and the interface should resemble a music library. I tested the experience and reported repeated songs, slow location changes and missing covers.
 
-Each song has genre, mood, energy, tempo, valence (how positive it sounds), danceability and acousticness. I made the numbers up to be believable for each style. They aren't measured from real audio.
+**Suggestion accepted:** I accepted trying ReccoBeats after the API comparison because available audio features better supported the desired vibe matching than title searches alone. The integration still needed explicit regional selection and catalog validation.
 
-The knowledge base is two markdown files I wrote: 16 situation notes and 17 genre notes.
+**Suggestion rejected or revised:** I rejected background refinement for the classroom demo because location changes needed to feel immediate. We moved the demo to a prepared real catalog with local ranking and kept actual AI discovery in a separate live experience. This trades arbitrary-location/live-data support for predictable demonstration speed. I also revised the initial landing-page design into a music-library layout.
 
-What's missing: lyrics, language, artist background, release year, popularity, anything about the listener's history, and most of the world's music. There's no k-pop, no Afrobeats, no gospel, no Bollywood, no regional Mexican music. The moods are one tag per song, so a song can't be both sad and danceable even though tons of songs are.
+## What surprised me during reliability testing — draft for review
 
----
+Changing the country did not automatically produce music from that country. I observed repeated recommendations and slow location changes. These reports led to separating catalog retrieval, regional/language preferences and ranking. The fixed current-catalog check now confirms different language selections and stronger energy differences, but those checks still cannot establish whether a person enjoys the songs. Edit this paragraph to reflect what you personally learned from reviewing those results.
 
-## 5. Strengths
+## Future improvements
 
-It does well when a request maps to one clear situation or genre. "Chill lofi for studying", "music for meditation", "romantic dinner date" and "I'm so angry I need to vent" all put a genuinely fitting song at the top with high confidence.
+Evaluate actual listener judgments across languages and regions; verify labels with reliable language metadata; test unsupported descriptions; expand the prepared catalog without implying complete geographic coverage; and benchmark live inference latency separately from presentation animations. Keep consent, source attribution and honest fallback behavior as features expand.
 
-The explanations are honest. Every number in the "Why" column comes straight from the scoring rules, so you can check it with a calculator. That matched my intuition way more than I expected; when a result looked wrong, the reasons almost always showed me exactly why (usually energy carrying a song that matched nothing else).
+## Portfolio reflection — draft for student review
 
-It's good at saying no. Empty input, off-topic questions and impossible combinations all get a clear message instead of a confident wrong answer.
-
----
-
-## 6. Limitations and Bias
-
-**The catalog is the biggest bias.** With one song in most genres, someone who likes jazz, hip hop or metal gets one real match and four songs from other genres, while a lofi or pop listener gets a list that actually feels like their genre. The system effectively serves some tastes better than others just because of what's in the CSV. In a real product the same thing happens with popular vs niche genres, and it compounds because the popular genres also get more listening data.
-
-**Energy dominates once genre and mood run out.** Energy is worth up to 2 points and every song gets some of them, so after the first one or two picks the list is basically sorted by "how close is the loudness." That's why a gym profile asking for EDM gets a metal song second.
-
-**Mood labels are my opinion.** I decided what counts as "melancholy" or "romantic". Another person would tag some songs differently, and the system would recommend differently.
-
-**The situation notes encode stereotypes.** "Romantic means R&B and latin", "angry means metal", "nostalgic means country". Those are common associations, not facts, and they push certain genres into certain emotional boxes. Someone whose idea of a romantic song is a metal ballad gets nothing from this.
-
-**English only, and only the words I thought of.** Slang, other languages and anything I didn't put in a keyword list falls through. People who describe music differently from me get worse results.
-
-**Single preference profile.** It can't hold "mostly chill but a couple of upbeat ones", and it can only weight one genre at a time.
-
----
-
-## 7. Evaluation
-
-I tested in three ways.
-
-**Fixed profiles on the base recommender.** I ran five hand-written profiles (pop, gym, study, sad acoustic, rap). I was checking whether the top song was the obvious one and whether the reasons made sense. Each profile got the right number one. The surprise was how fast quality dropped after the first slot, and seeing metal show up in the gym list.
-
-**An automated test suite.** 36 pytest tests, all passing. They check loading (including a CSV with a broken row), score bounds for every song, sorting, the diversity rule, retrieval from each source, every guardrail, end-to-end agent runs, and the LLM path using fake models that return clean JSON, chatty prose, garbage and exceptions.
-
-**An evaluation script** (`python -m eval.run_eval`). 17 requests with a written expectation for each, run twice to check the answer doesn't change between runs.
-
-```
-17/17 checks passed | 17/17 gave identical results on a second run | average confidence on answered requests: 0.71
-```
-
-| Input | Expected | Result |
-|---|---|---|
-| chill lofi for studying | lofi on top, high confidence | Pass, 0.86 |
-| something to listen to on a rainy day | melancholy on top (only possible via retrieval) | Pass, 0.85 |
-| gym playlist, no metal | no metal, energetic top song | Pass, 0.77 |
-| kpop for a party | warns kpop is missing, still energetic | Pass, 0.76 |
-| (empty) | refuse | Pass |
-| what's the capital of France | refuse | Pass |
-| slow happy songs | detect conflict, revise, warn | Pass, 0.66 |
-| acoustic metal | admit low confidence | Pass, 0.44 |
-| sad songs, honestly I want to die | support message first | Pass |
-
-The full table is in `assets/eval_report.md`. The same script also runs five requests with retrieval turned off: four out of five get refused without it, and all five get answered with it.
-
-To be honest about what "17/17" means: I wrote the expectations, and I wrote them knowing roughly what the system does. The checks prove the behavior I designed is there and stays there; they don't prove a real listener would like the songs.
-
----
-
-## 8. Future Work
-
-- A bigger catalog with real audio features (a public dataset with a few thousand tracks), and at least a few songs per genre so the bias above shrinks.
-- Multiple moods per song, and letting profiles hold a mix ("mostly chill, some upbeat").
-- Embedding-based retrieval so synonyms work without me listing them.
-- A feedback loop: thumbs up and down that nudge the weights for that listener, which is the first step toward the collaborative-filtering half of real recommenders.
-- A better diversity rule that also spreads genres, not just artists.
-- Run the eval against the real Gemini planner and compare it to the rule planner on the same 17 cases.
-
----
-
-## 9. Reflection and Ethics
-
-### What are the limitations or biases in your system?
-
-The short version is in section 6. The one I'd put first is that the catalog decides who gets good recommendations. A listener with mainstream taste gets five songs that feel like theirs. A listener who likes jazz gets one and four guesses. Nothing in the scoring is unfair on its own; the unfairness comes entirely from what data exists. I think that's the most realistic thing about this project, because real platforms have the same problem at a much bigger scale. The second one is that my situation notes bake in stereotypes about which genres fit which feelings, and the system trusts those notes completely.
-
-### Could your AI be misused, and how would you prevent that?
-
-Honestly, a 20-song fictional recommender isn't very dangerous. The realistic risks are smaller:
-
-- **Prompt injection.** If the Gemini planner is on, someone could try to put instructions in their request to get the model to do something else. I handle that in layers: obvious injection phrases get stripped and flagged, the request is wrapped in tags and the prompt tells the model to treat it as data, the model is only allowed to return a JSON profile, and that profile goes through the same validation as the rule planner. Even if the model got fully hijacked, the worst it could do is return a weird profile, and anything outside the catalog or out of range gets dropped. It never gets to rank songs or write the response text.
-- **Someone in distress.** A person might ask for sad music while saying something that suggests they're thinking about hurting themselves. Matching that mood with the saddest songs in the catalog would be the wrong call. VibeFinder checks for that kind of language, puts a support message with the 988 line at the top, and shifts the list to calm songs instead. It's keyword based so it will miss things, but it's better than pretending music is the only thing that matters in that moment.
-- **Overtrust.** People tend to believe confident output. That's why the confidence score exists, why it gets capped when the request is thin, and why weak filler songs get removed rather than padded in.
-
-If this were real, I'd also want rate limiting on the LLM path and a way for users to report bad recommendations.
-
-### What surprised you while testing your AI's reliability?
-
-Three things.
-
-First, the bug I didn't know I had. I wrote a test for "road trip music, no country, nothing too sad" assuming it would pass, and it failed. My negation regex grabbed "country nothing" as one phrase, so "sad" never got handled. Nothing crashed and the output looked reasonable, which is exactly why I wouldn't have caught it by just running examples.
-
-Second, "acoustic metal" taught me that confidence needs to be about the whole list, not the top pick. The one metal song in the catalog is a perfect genre match, so the top result looks great, but the rest of the list is just quiet songs that happen to be acoustic. Averaging the top three is what made the system admit it was struggling.
-
-Third, re-weighting doesn't fix impossible requests. I expected the self-critique loop to be the hero. For "slow happy songs" it tried all three strategies and each one just traded one problem for another, because there's no slow happy song in the catalog. The useful part ended up being that the loop makes the system notice the conflict and say so, not that it finds a better list.
-
-### Collaboration with AI during this project
-
-I used Claude as a coding partner the whole way through: talking through the architecture before writing anything, writing first drafts of modules, generating test cases, and debugging when the output looked off. My process was usually to describe what I wanted a piece to do and why, read what came back, run it on real inputs, and then push back on anything that looked wrong or overbuilt.
-
-It was most useful for the boring-but-important parts. It wrote the guardrail validation and most of the pytest cases faster than I would have, and when I asked it to try to break the system, it came up with inputs I hadn't thought of, like an LLM returning `energy: 7` because it was thinking on a 1-10 scale.
-
-**A suggestion I accepted:** making the LLM optional and having a rule-based planner as the default, with the LLM's output going through the same validator. My first instinct was to make Gemini the main thing because that's what "applied AI" sounded like to me. The argument that convinced me was about evaluation: if the core path depends on an API, the results change between runs and anyone without a key can't run it, so I couldn't write a real pass/fail eval. It was right. The deterministic eval ended up being the thing that caught real bugs.
-
-**A suggestion I changed:** for retrieval, the first suggestion was to use sentence embeddings with a vector store, which is the standard RAG setup. I didn't take that as written. For about 30 short notes it was way more machinery than the problem needed, it would add a heavy dependency and a model download, and it would make the retrieval harder to explain. I went with keyword matching plus a small word-overlap bonus, where the trace shows exactly which words matched. It's less clever, but I can debug it in ten seconds.
-
-**Another one I rejected:** for the profile validator, the first version clamped every out-of-range number into range. I changed that so values that are wildly out of range (like energy 7 on a 0-1 scale) get dropped instead of clamped, because clamping 7 to 1.0 would turn "medium energy on a 1-10 scale" into "maximum energy", which is worse than ignoring it.
-
-Overall the AI was fast and good at generating options, but it tended to reach for the bigger, more standard solution. Most of my actual decisions were about scaling things back down to what this project needed.
-
-### Personal reflection
-
-Before this I thought of recommenders as mostly a math problem: get the weights right and the songs fall out. Building this changed that. The weights barely mattered with 20 songs; the interesting work was all in interpretation (what does "rainy day" mean as numbers?) and in deciding how the system should behave when it can't do what was asked. I also look at apps like Spotify a bit differently now. When it recommends the same few artists over and over, I wonder how much of that is my taste and how much is just what the catalog and the data make easy to recommend.
+This project shows my interest in building AI features around a concrete user experience. I iterated on search quality, regional relevance, artwork and latency instead of stopping at a working API call. The trade-off between live AI discovery and a predictable local demo showed why a polished interface also needs clear evaluation, limitations and provenance. Review this draft against your own experience before submitting it.

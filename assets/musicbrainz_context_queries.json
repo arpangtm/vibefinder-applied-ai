@@ -1,0 +1,42 @@
+{
+  "rainy_winter_night": {
+    "context": {
+      "weather": "rain",
+      "time_of_day": "night",
+      "season": "winter",
+      "temperature_c": 2
+    },
+    "queries": [
+      "(tag:\"ambient\" OR tag:\"downtempo\" OR tag:\"indie pop\")",
+      "(tag:\"soul\" OR tag:\"acoustic\" OR tag:\"classical\")"
+    ],
+    "weights": {
+      "indie pop": 2,
+      "soul": 2,
+      "downtempo": 5,
+      "ambient": 7,
+      "classical": 1,
+      "acoustic": 1
+    }
+  },
+  "sunny_summer_afternoon": {
+    "context": {
+      "weather": "clear",
+      "time_of_day": "afternoon",
+      "season": "summer",
+      "temperature_c": 32
+    },
+    "queries": [
+      "(tag:\"funk\" OR tag:\"indie pop\" OR tag:\"pop\")",
+      "(tag:\"reggae\" OR tag:\"soul\" OR tag:\"house\")"
+    ],
+    "weights": {
+      "indie pop": 4,
+      "soul": 2,
+      "pop": 3,
+      "funk": 6,
+      "reggae": 2,
+      "house": 1
+    }
+  }
+}

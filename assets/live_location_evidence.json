@@ -1,0 +1,372 @@
+{
+  "Chicago, US": {
+    "environment": {
+      "context": {
+        "weather": "clear",
+        "season": "autumn",
+        "time_of_day": "afternoon",
+        "temperature_c": 19.4
+      },
+      "location": "Chicago, Illinois, US",
+      "timezone": "America/Chicago",
+      "local_time": "2026-11-20T13:18-06:00",
+      "observed_at": "2026-11-20T13:15",
+      "source": "Open-Meteo",
+      "season_method": "meteorological, adjusted for hemisphere"
+    },
+    "recommendation": {
+      "request": "music for right now",
+      "ok": true,
+      "message": "",
+      "planner": "rules",
+      "strategy": "balanced",
+      "profile": {
+        "energy": 0.562,
+        "valence": 0.75,
+        "k": 5
+      },
+      "environment": {
+        "weather": "clear",
+        "season": "autumn",
+        "time_of_day": "afternoon",
+        "temperature_c": 19.4
+      },
+      "context_used": {
+        "valence": 0.75,
+        "energy": 0.562
+      },
+      "recommendations": [
+        {
+          "rank": 1,
+          "title": "Dust Road Letters",
+          "artist": "Willow Creek",
+          "genre": "country",
+          "mood": "nostalgic",
+          "energy": 0.55,
+          "score": 2.431,
+          "fit": 0.972,
+          "reasons": "energy 0.55 vs target 0.56 (+1.98); positivity 0.66 (+0.46)"
+        },
+        {
+          "rank": 2,
+          "title": "Velvet Hours",
+          "artist": "June Avery",
+          "genre": "r&b",
+          "mood": "romantic",
+          "energy": 0.52,
+          "score": 2.391,
+          "fit": 0.956,
+          "reasons": "energy 0.52 vs target 0.56 (+1.92); positivity 0.70 (+0.47)"
+        },
+        {
+          "rank": 3,
+          "title": "Island Postcard",
+          "artist": "Sol Tide",
+          "genre": "reggae",
+          "mood": "relaxed",
+          "energy": 0.5,
+          "score": 2.336,
+          "fit": 0.934,
+          "reasons": "energy 0.50 vs target 0.56 (+1.88); positivity 0.83 (+0.46)"
+        },
+        {
+          "rank": 4,
+          "title": "Fuego Lento",
+          "artist": "Marisol Vega",
+          "genre": "latin",
+          "mood": "romantic",
+          "energy": 0.68,
+          "score": 2.249,
+          "fit": 0.9,
+          "reasons": "energy 0.68 vs target 0.56 (+1.76); positivity 0.78 (+0.48)"
+        },
+        {
+          "rank": 5,
+          "title": "Midnight Coding",
+          "artist": "LoRoom",
+          "genre": "lofi",
+          "mood": "chill",
+          "energy": 0.42,
+          "score": 2.121,
+          "fit": 0.848,
+          "reasons": "energy 0.42 vs target 0.56 (+1.72); positivity 0.56 (+0.41)"
+        }
+      ],
+      "confidence": 0.954,
+      "confidence_label": "high",
+      "grounding": [
+        "Environmental defaults: clear weather, afternoon, autumn, 19.4\u00b0C. These are optional heuristics, not an inference of your feelings."
+      ],
+      "warnings": [],
+      "trace": [
+        {
+          "step": "check_input",
+          "detail": {
+            "ok": true,
+            "text": "music for right now",
+            "reason": ""
+          }
+        },
+        {
+          "step": "retrieve",
+          "detail": {
+            "query": "music for right now",
+            "negated": [],
+            "hits": []
+          }
+        },
+        {
+          "step": "plan",
+          "detail": "Rule planner built {} from {}"
+        },
+        {
+          "step": "environment",
+          "detail": {
+            "context": {
+              "weather": "clear",
+              "season": "autumn",
+              "time_of_day": "afternoon",
+              "temperature_c": 19.4
+            },
+            "applied": {
+              "valence": 0.75,
+              "energy": 0.562
+            },
+            "policy": "listener preferences override environmental defaults"
+          }
+        },
+        {
+          "step": "validate_profile",
+          "detail": {
+            "profile": {
+              "energy": 0.562,
+              "valence": 0.75,
+              "k": 5
+            },
+            "warnings": []
+          }
+        },
+        {
+          "step": "recommend",
+          "detail": {
+            "strategy": "balanced",
+            "top": [
+              "Dust Road Letters",
+              "Velvet Hours",
+              "Island Postcard",
+              "Fuego Lento",
+              "Midnight Coding"
+            ],
+            "confidence": 0.954,
+            "issues": []
+          }
+        },
+        {
+          "step": "decide",
+          "detail": {
+            "chosen_strategy": "balanced",
+            "compared": {
+              "balanced": {
+                "confidence": 0.954,
+                "issues": []
+              }
+            }
+          }
+        },
+        {
+          "step": "done",
+          "detail": {
+            "ok": true,
+            "seconds": 0.0034
+          }
+        }
+      ],
+      "provider": "rules"
+    }
+  },
+  "Sydney, AU": {
+    "environment": {
+      "context": {
+        "weather": "cloudy",
+        "season": "spring",
+        "time_of_day": "morning",
+        "temperature_c": 19.0
+      },
+      "location": "Sydney, New South Wales, AU",
+      "timezone": "Australia/Sydney",
+      "local_time": "2026-11-21T06:18+11:00",
+      "observed_at": "2026-11-21T06:15",
+      "source": "Open-Meteo",
+      "season_method": "meteorological, adjusted for hemisphere"
+    },
+    "recommendation": {
+      "request": "music for right now",
+      "ok": true,
+      "message": "",
+      "planner": "rules",
+      "strategy": "balanced",
+      "profile": {
+        "energy": 0.525,
+        "likes_acoustic": true,
+        "k": 5
+      },
+      "environment": {
+        "weather": "cloudy",
+        "season": "spring",
+        "time_of_day": "morning",
+        "temperature_c": 19.0
+      },
+      "context_used": {
+        "likes_acoustic": true,
+        "energy": 0.525
+      },
+      "recommendations": [
+        {
+          "rank": 1,
+          "title": "Dust Road Letters",
+          "artist": "Willow Creek",
+          "genre": "country",
+          "mood": "nostalgic",
+          "energy": 0.55,
+          "score": 2.69,
+          "fit": 0.897,
+          "reasons": "energy 0.55 vs target 0.53 (+1.95); acoustic sound fit 0.74 (+0.74)"
+        },
+        {
+          "rank": 2,
+          "title": "Coffee Shop Stories",
+          "artist": "Slow Stereo",
+          "genre": "jazz",
+          "mood": "relaxed",
+          "energy": 0.37,
+          "score": 2.58,
+          "fit": 0.86,
+          "reasons": "energy 0.37 vs target 0.53 (+1.69); acoustic sound fit 0.89 (+0.89)"
+        },
+        {
+          "rank": 3,
+          "title": "Focus Flow",
+          "artist": "LoRoom",
+          "genre": "lofi",
+          "mood": "focused",
+          "energy": 0.4,
+          "score": 2.53,
+          "fit": 0.843,
+          "reasons": "energy 0.40 vs target 0.53 (+1.75); acoustic sound fit 0.78 (+0.78)"
+        },
+        {
+          "rank": 4,
+          "title": "Library Rain",
+          "artist": "Paper Lanterns",
+          "genre": "lofi",
+          "mood": "chill",
+          "energy": 0.35,
+          "score": 2.51,
+          "fit": 0.837,
+          "reasons": "energy 0.35 vs target 0.53 (+1.65); acoustic sound fit 0.86 (+0.86)"
+        },
+        {
+          "rank": 5,
+          "title": "Rainy Day Blues",
+          "artist": "Otis Gray",
+          "genre": "blues",
+          "mood": "melancholy",
+          "energy": 0.38,
+          "score": 2.51,
+          "fit": 0.837,
+          "reasons": "energy 0.38 vs target 0.53 (+1.71); acoustic sound fit 0.80 (+0.80)"
+        }
+      ],
+      "confidence": 0.867,
+      "confidence_label": "high",
+      "grounding": [
+        "Environmental defaults: cloudy weather, morning, spring, 19\u00b0C. These are optional heuristics, not an inference of your feelings."
+      ],
+      "warnings": [],
+      "trace": [
+        {
+          "step": "check_input",
+          "detail": {
+            "ok": true,
+            "text": "music for right now",
+            "reason": ""
+          }
+        },
+        {
+          "step": "retrieve",
+          "detail": {
+            "query": "music for right now",
+            "negated": [],
+            "hits": []
+          }
+        },
+        {
+          "step": "plan",
+          "detail": "Rule planner built {} from {}"
+        },
+        {
+          "step": "environment",
+          "detail": {
+            "context": {
+              "weather": "cloudy",
+              "season": "spring",
+              "time_of_day": "morning",
+              "temperature_c": 19.0
+            },
+            "applied": {
+              "likes_acoustic": true,
+              "energy": 0.525
+            },
+            "policy": "listener preferences override environmental defaults"
+          }
+        },
+        {
+          "step": "validate_profile",
+          "detail": {
+            "profile": {
+              "energy": 0.525,
+              "likes_acoustic": true,
+              "k": 5
+            },
+            "warnings": []
+          }
+        },
+        {
+          "step": "recommend",
+          "detail": {
+            "strategy": "balanced",
+            "top": [
+              "Dust Road Letters",
+              "Coffee Shop Stories",
+              "Focus Flow",
+              "Library Rain",
+              "Rainy Day Blues"
+            ],
+            "confidence": 0.867,
+            "issues": []
+          }
+        },
+        {
+          "step": "decide",
+          "detail": {
+            "chosen_strategy": "balanced",
+            "compared": {
+              "balanced": {
+                "confidence": 0.867,
+                "issues": []
+              }
+            }
+          }
+        },
+        {
+          "step": "done",
+          "detail": {
+            "ok": true,
+            "seconds": 0.0003
+          }
+        }
+      ],
+      "provider": "rules"
+    }
+  }
+}

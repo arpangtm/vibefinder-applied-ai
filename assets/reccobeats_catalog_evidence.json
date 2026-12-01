@@ -1,0 +1,5682 @@
+{
+  "retrieved_at": "2026-11-30T22:28:39.336823+00:00",
+  "description": "Actual public ReccoBeats metadata from live integration checks. Regional associations are AI suggestions, not provider-verified origin. No user requests, locations, prompts, reasons or fit scores are retained.",
+  "songs": [
+    {
+      "id": "3b1c1669-5d5a-4ac0-920a-9efec326652e",
+      "title": "Khoj (Passing By)",
+      "artist": "When Chai Met Toast",
+      "artists": [
+        "When Chai Met Toast"
+      ],
+      "artist_ids": [
+        "fbf1f5cd-b628-4e4d-9637-4ba6adc2449b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 212571,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4QK1qv4mgsfdWmMzp1Z3fx",
+      "artwork_url": "/api/artwork/3b1c1669-5d5a-4ac0-920a-9efec326652e",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.636,
+        "valence": 0.38,
+        "acousticness": 0.191,
+        "danceability": 0.58,
+        "tempo": 105.037,
+        "instrumentalness": 0.0313
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "IN",
+          "basis": "ai-regional-suggestion",
+          "artist": "When Chai Met Toast",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 44,
+      "isrc": "FR59R1899890",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a97a590b-18ee-460a-b2ac-c1b5295ca446",
+      "title": "Vaseegara",
+      "artist": "Bombay Jayashri, Harrish Jayaraj, Unnikrishnan, Harini, Shankar Mahadevan, Tinnu, Timmy, Karthick, Harish Raghavendra, Bombay Jayashree, Roopkumar Rathod, Tipu, Devan, Thamarai",
+      "artists": [
+        "Bombay Jayashri",
+        "Harrish Jayaraj",
+        "Unnikrishnan, Harini, Shankar Mahadevan, Tinnu, Timmy, Karthick, Harish Raghavendra, Bombay Jayashree, Roopkumar Rathod, Tipu, Devan",
+        "Thamarai"
+      ],
+      "artist_ids": [
+        "1fe73d4b-4262-44c1-8c1a-668aa248a521",
+        "ffac1e66-3f74-4cd6-a36b-f5c15004c80d",
+        "651c66f7-8915-4d64-ab5a-3854f58e4297",
+        "451dd8ee-d566-4ee2-9184-7daa4914d132"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 299146,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/34IgZueFcAjJ1xwVxH1ANy",
+      "artwork_url": "/api/artwork/a97a590b-18ee-460a-b2ac-c1b5295ca446",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.293,
+        "valence": 0.637,
+        "acousticness": 0.596,
+        "danceability": 0.695,
+        "tempo": 143.804,
+        "instrumentalness": 0.0158
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "IN",
+          "basis": "ai-regional-suggestion",
+          "artist": "Bombay Jayashri",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 45,
+      "isrc": "INH100211540",
+      "_catalog_cached": true
+    },
+    {
+      "id": "59ae01f4-0126-4bf8-89a6-0d58afe0998a",
+      "title": "Aluva Puzha",
+      "artist": "Vineeth Sreenivasan, Rajesh Murugesan",
+      "artists": [
+        "Vineeth Sreenivasan",
+        "Rajesh Murugesan"
+      ],
+      "artist_ids": [
+        "4da3ff6b-f61d-411b-89c9-66c3919f774c",
+        "7eec48d4-4aea-4b68-bca9-da43c2a8eadc"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 183196,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3JZ5u4W8XV2cuNjHeybVd9",
+      "artwork_url": "/api/artwork/59ae01f4-0126-4bf8-89a6-0d58afe0998a",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.501,
+        "valence": 0.708,
+        "acousticness": 0.0892,
+        "danceability": 0.45,
+        "tempo": 97.044,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "IN",
+          "basis": "ai-regional-suggestion",
+          "artist": "Vineeth Sreenivasan",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 47,
+      "isrc": "INM811456389",
+      "_catalog_cached": true
+    },
+    {
+      "id": "9ae757d6-3427-45df-a28d-b950609042d8",
+      "title": "Banana Pancakes",
+      "artist": "Jack Johnson",
+      "artists": [
+        "Jack Johnson"
+      ],
+      "artist_ids": [
+        "03ce2e57-f7da-456e-bcd8-824305debce3"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 191906,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0BgbobvykXxEvxo2HhCuvM",
+      "artwork_url": "/api/artwork/9ae757d6-3427-45df-a28d-b950609042d8",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.373,
+        "valence": 0.632,
+        "acousticness": 0.602,
+        "danceability": 0.814,
+        "tempo": 114.548,
+        "instrumentalness": 1.7e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 69,
+      "isrc": "USMC60400032",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1159e156-b1eb-4cd5-a91b-dacbabebfaf3",
+      "title": "No Man No Cry",
+      "artist": "Jimmy Sax",
+      "artists": [
+        "Jimmy Sax"
+      ],
+      "artist_ids": [
+        "4f2ce3f8-b269-441b-899a-ad30ecc232f3"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 419500,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2b0Aosp8Qa3Gt3AVvp2DJl",
+      "artwork_url": "/api/artwork/1159e156-b1eb-4cd5-a91b-dacbabebfaf3",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.604,
+        "valence": 0.338,
+        "acousticness": 0.129,
+        "danceability": 0.772,
+        "tempo": 121.995,
+        "instrumentalness": 0.619
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 55,
+      "isrc": "QZ5FN1716855",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1d4b3964-6c54-4070-a0ec-7bdc3b15c53f",
+      "title": "Where I Come From",
+      "artist": "Passion Pit",
+      "artists": [
+        "Passion Pit"
+      ],
+      "artist_ids": [
+        "0b1c503b-363f-44ed-b2c3-56d514d42105"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 219680,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2HLq0XpKeKuFi6mC1CZr6P",
+      "artwork_url": "/api/artwork/1d4b3964-6c54-4070-a0ec-7bdc3b15c53f",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.74,
+        "valence": 0.254,
+        "acousticness": 0.132,
+        "danceability": 0.612,
+        "tempo": 105.045,
+        "instrumentalness": 0.416
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 47,
+      "isrc": "USAT21206030",
+      "_catalog_cached": true
+    },
+    {
+      "id": "4073cbbf-0443-4905-9927-0a55cfc58ae9",
+      "title": "Si Dios Me Lleva Con El",
+      "artist": "Los Mendívil",
+      "artists": [
+        "Los Mendívil"
+      ],
+      "artist_ids": [
+        "db971220-6a5e-475f-b7b7-2d3686e15731"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 206518,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3ALpAEbkICG0Fndxg8qo8i",
+      "artwork_url": "/api/artwork/4073cbbf-0443-4905-9927-0a55cfc58ae9",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.511,
+        "valence": 0.786,
+        "acousticness": 0.257,
+        "danceability": 0.739,
+        "tempo": 111.656,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 50,
+      "isrc": "MXF399702071",
+      "_catalog_cached": true
+    },
+    {
+      "id": "602f399e-ae34-4bca-a8d6-8a228fc341a0",
+      "title": "Patate",
+      "artist": "Meryl, BlackBoy",
+      "artists": [
+        "Meryl",
+        "BlackBoy"
+      ],
+      "artist_ids": [
+        "853818b3-4bdf-44c9-abcd-8c66fbed853c",
+        "c2f02ddc-c15d-44be-a958-388efcf649f8"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 145482,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/39MeqqlNI3POr8nC2fsZQ9",
+      "artwork_url": "/api/artwork/602f399e-ae34-4bca-a8d6-8a228fc341a0",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.526,
+        "valence": 0.12,
+        "acousticness": 0.129,
+        "danceability": 0.891,
+        "tempo": 127.008,
+        "instrumentalness": 0.00319
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 57,
+      "isrc": "QZHN62516631",
+      "_catalog_cached": true
+    },
+    {
+      "id": "62c57f63-0a66-4b31-9cc2-cd928089281c",
+      "title": "Thola Umuntu",
+      "artist": "015 MusiQ & Van City MusiQ, OHP Sage, Veyane",
+      "artists": [
+        "015 MusiQ & Van City MusiQ",
+        "OHP Sage",
+        "Veyane"
+      ],
+      "artist_ids": [
+        "96758b05-3bfa-42a9-82fa-7e847ba8f220",
+        "66568346-b84a-445a-a292-453198e7e091",
+        "495e4cda-52e6-4844-a559-82666ce80752"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 351428,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1z9cFQp5CGOAsACK2IWzCG",
+      "artwork_url": "/api/artwork/62c57f63-0a66-4b31-9cc2-cd928089281c",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.56,
+        "valence": 0.695,
+        "acousticness": 0.115,
+        "danceability": 0.823,
+        "tempo": 111.998,
+        "instrumentalness": 5.98e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "ZBDTT2400064",
+      "_catalog_cached": true
+    },
+    {
+      "id": "642ceb3d-3c4c-4f75-bbde-8226dc7bd727",
+      "title": "Just Say",
+      "artist": "Coco & Breezy, Tara Carosielli",
+      "artists": [
+        "Coco & Breezy",
+        "Tara Carosielli"
+      ],
+      "artist_ids": [
+        "9aa2a00f-0a45-48f7-9699-938e2bfc2384",
+        "e3965348-4308-4bb1-9778-79296b86bd55"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 166000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1dHiSGzb9WFtDKnBFJs4KO",
+      "artwork_url": "/api/artwork/642ceb3d-3c4c-4f75-bbde-8226dc7bd727",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.419,
+        "valence": 0.511,
+        "acousticness": 0.0465,
+        "danceability": 0.83,
+        "tempo": 119.993,
+        "instrumentalness": 0.0145
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "USYBL2101338",
+      "_catalog_cached": true
+    },
+    {
+      "id": "65fb4a29-ff9c-4ee0-b04a-a37e1a2ca4cf",
+      "title": "Son Kez",
+      "artist": "Rota",
+      "artists": [
+        "Rota"
+      ],
+      "artist_ids": [
+        "64db8142-4029-4f61-9a8f-774d4c2ef739"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 295079,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/63fjQLjhsxOAJvuud4qdJX",
+      "artwork_url": "/api/artwork/65fb4a29-ff9c-4ee0-b04a-a37e1a2ca4cf",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.486,
+        "valence": 0.394,
+        "acousticness": 0.849,
+        "danceability": 0.776,
+        "tempo": 131.896,
+        "instrumentalness": 4.58e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 58,
+      "isrc": "TCADW1832855",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6d8ce12e-a5b6-4970-8911-564d3526b49a",
+      "title": "Flow",
+      "artist": "Runtown",
+      "artists": [
+        "Runtown"
+      ],
+      "artist_ids": [
+        "4a8e3371-0716-437b-ba54-52b87eddf47c"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 159474,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2Mi01iBjUj6rJ9TBcDlQ1G",
+      "artwork_url": "/api/artwork/6d8ce12e-a5b6-4970-8911-564d3526b49a",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.616,
+        "valence": 0.738,
+        "acousticness": 0.55,
+        "danceability": 0.723,
+        "tempo": 107.99,
+        "instrumentalness": 1.52e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "QZQ4X2400427",
+      "_catalog_cached": true
+    },
+    {
+      "id": "744a26f8-a9a7-4083-9bd6-79068a0c5752",
+      "title": "Igual Que Ayer",
+      "artist": "Los Enanitos Verdes",
+      "artists": [
+        "Los Enanitos Verdes"
+      ],
+      "artist_ids": [
+        "f35bc39f-7dd4-407e-a950-cb624571643a"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 290063,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2JlVEgNJwskpAGSudKPqLD",
+      "artwork_url": "/api/artwork/744a26f8-a9a7-4083-9bd6-79068a0c5752",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "ARF049601440",
+      "_catalog_cached": true
+    },
+    {
+      "id": "75fd52f8-f6a8-425a-b366-48ae22eb8fd5",
+      "title": "Bu Sana Son Bakışım",
+      "artist": "Samet Kardeşler, Sıla Şahin",
+      "artists": [
+        "Samet Kardeşler",
+        "Sıla Şahin"
+      ],
+      "artist_ids": [
+        "36397159-eed9-453e-9f1a-d620c54cb5a5",
+        "1e2d916c-46a9-4c9b-8492-5e91758b2c8f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 150857,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6rB0I00lYuWOYeW1ljBaoE",
+      "artwork_url": "/api/artwork/75fd52f8-f6a8-425a-b366-48ae22eb8fd5",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 47,
+      "isrc": "QZW9L2341908",
+      "_catalog_cached": true
+    },
+    {
+      "id": "77e81617-6915-40f8-8bc9-17540dc76a26",
+      "title": "202",
+      "artist": "Kweller, Enzo Cello, Thomie, prodbyeros",
+      "artists": [
+        "Kweller",
+        "Enzo Cello",
+        "Thomie",
+        "prodbyeros"
+      ],
+      "artist_ids": [
+        "4904cbfd-b199-499c-95aa-23a34197facd",
+        "aec3da08-9db6-46da-a745-1087e167722f",
+        "6aaec105-ac0a-4065-90c8-09ea2472616a",
+        "756af4e7-97f8-41ab-a1aa-22811eb5e7d8"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 170000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5QdV333hqPamydJpEjS0L3",
+      "artwork_url": "/api/artwork/77e81617-6915-40f8-8bc9-17540dc76a26",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "GBWUL2255288",
+      "_catalog_cached": true
+    },
+    {
+      "id": "78dab6c0-b124-4499-b70f-d09bf115f626",
+      "title": "Versus",
+      "artist": "Heaven Pierce Her",
+      "artists": [
+        "Heaven Pierce Her"
+      ],
+      "artist_ids": [
+        "24f8bf6c-0055-4f2c-a942-117ceb6d6bdb"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 251159,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/42JCrOtPsH8udSdr6dx87y",
+      "artwork_url": "/api/artwork/78dab6c0-b124-4499-b70f-d09bf115f626",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "TCAHE2308270",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7f9d871f-6e0b-484b-a951-05ff7da3e3ef",
+      "title": "Gonna Get Over You",
+      "artist": "France Joli",
+      "artists": [
+        "France Joli"
+      ],
+      "artist_ids": [
+        "ae7dd82a-12fe-4f2d-a06a-1a44386e65de"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 251360,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3Kbh7QUQvNEBVNB7xzVZJM",
+      "artwork_url": "/api/artwork/7f9d871f-6e0b-484b-a951-05ff7da3e3ef",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "CAU118200301",
+      "_catalog_cached": true
+    },
+    {
+      "id": "81171405-aef4-4ace-9687-f22782afc545",
+      "title": "Amor Con Detalle",
+      "artist": "Angel Perez",
+      "artists": [
+        "Angel Perez"
+      ],
+      "artist_ids": [
+        "86f1bb60-fd57-4a4c-8150-cf18b4c921de"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 216149,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3oJ0PDZQhIyrPWTqiESrjC",
+      "artwork_url": "/api/artwork/81171405-aef4-4ace-9687-f22782afc545",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 41,
+      "isrc": "USE7D2100161",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a3339b76-df54-42db-b319-a49554009f13",
+      "title": "Ye Kannulu Chudani Chitrame",
+      "artist": "Sid Sriram",
+      "artists": [
+        "Sid Sriram"
+      ],
+      "artist_ids": [
+        "84e9f130-c66e-4fd8-a8c9-0c55f65f7e83"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 293934,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3Jjtn4IEN0cjPcfpvIDsfn",
+      "artwork_url": "/api/artwork/a3339b76-df54-42db-b319-a49554009f13",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "INA092117398",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a9165302-d80b-4d28-97e6-018ef1498c1d",
+      "title": "Beamer",
+      "artist": "T.I BLAZE",
+      "artists": [
+        "T.I BLAZE"
+      ],
+      "artist_ids": [
+        "60bdf2c7-9597-403e-97ce-ff051562f03f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 166153,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4Agz7lwqwW1HMlcPpkH8Tn",
+      "artwork_url": "/api/artwork/a9165302-d80b-4d28-97e6-018ef1498c1d",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 51,
+      "isrc": "USA2P2470682",
+      "_catalog_cached": true
+    },
+    {
+      "id": "abec5227-2bbe-4a42-8a42-2c447a09208a",
+      "title": "Pink Fluffy Unicorns Dancing On Rainbows",
+      "artist": "Songs To Wear Pants To, Andrew Huang",
+      "artists": [
+        "Songs To Wear Pants To",
+        "Andrew Huang"
+      ],
+      "artist_ids": [
+        "ffa92c6e-b189-4e53-8f95-e343eaecc852",
+        "1dc775b1-54bc-4c5a-9398-8781281b50db"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 93559,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4Xn2RsLiDUDisOgJ24FigK",
+      "artwork_url": "/api/artwork/abec5227-2bbe-4a42-8a42-2c447a09208a",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 52,
+      "isrc": "uscgh1169870",
+      "_catalog_cached": true
+    },
+    {
+      "id": "f6d1fcb1-5bfe-4199-ba4e-25478a767648",
+      "title": "THE CONTORTIONIST",
+      "artist": "Melanie Martinez",
+      "artists": [
+        "Melanie Martinez"
+      ],
+      "artist_ids": [
+        "8c5e9ba3-f7af-4ceb-9fe9-37a16f92786f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 200696,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0ZwAVBeZOQSHsugnvVKDFo",
+      "artwork_url": "/api/artwork/f6d1fcb1-5bfe-4199-ba4e-25478a767648",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "USAT22303667",
+      "_catalog_cached": true
+    },
+    {
+      "id": "f88bdb14-a72d-4a9a-8001-ebc28f7c49e4",
+      "title": "U Should Know",
+      "artist": "Yeat",
+      "artists": [
+        "Yeat"
+      ],
+      "artist_ids": [
+        "f6e31aea-9a55-4d3d-a6b8-922be54f61b5"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 186474,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/17vVm6v7GE2tP2KRVbCwqv",
+      "artwork_url": "/api/artwork/f88bdb14-a72d-4a9a-8001-ebc28f7c49e4",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "USUM72401628",
+      "_catalog_cached": true
+    },
+    {
+      "id": "bbfca397-716d-47ca-a63c-479dce0b7a71",
+      "title": "島人ぬ宝",
+      "artist": "BEGIN",
+      "artists": [
+        "BEGIN"
+      ],
+      "artist_ids": [
+        "6199cd5d-6c27-4ae6-9114-d8108b590dd6"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 320333,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/41nBBliSNmH1Qv9HSjHF9l",
+      "artwork_url": "/api/artwork/bbfca397-716d-47ca-a63c-479dce0b7a71",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.423,
+        "valence": 0.639,
+        "acousticness": 0.748,
+        "danceability": 0.662,
+        "tempo": 147.979,
+        "instrumentalness": 2.1e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "JP",
+          "basis": "ai-regional-suggestion",
+          "artist": "BEGIN",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 52,
+      "isrc": "JPTE00202110",
+      "_catalog_cached": true
+    },
+    {
+      "id": "cf71d014-39fd-4d30-8a94-5ab915847a17",
+      "title": "By Your Side",
+      "artist": "Sade",
+      "artists": [
+        "Sade"
+      ],
+      "artist_ids": [
+        "fd7a01d4-5ac9-41b4-85fb-d3893c02a0ce"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 274933,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7H3ojI1BsVy0dEJENqMt1k",
+      "artwork_url": "/api/artwork/cf71d014-39fd-4d30-8a94-5ab915847a17",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.429,
+        "valence": 0.627,
+        "acousticness": 0.0849,
+        "danceability": 0.653,
+        "tempo": 146.073,
+        "instrumentalness": 0.00371
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 71,
+      "isrc": "GBBBM0002171",
+      "_catalog_cached": true
+    },
+    {
+      "id": "0b021c6c-e36d-4e01-9495-3c5db5819ff1",
+      "title": "BROKEN ROAD",
+      "artist": "DONDA",
+      "artists": [
+        "DONDA"
+      ],
+      "artist_ids": [
+        "34391077-3c4b-4029-9c02-b86f4bffb266"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 100869,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4tg18TzRFyrAY4ZMgBSJ7s",
+      "artwork_url": "/api/artwork/0b021c6c-e36d-4e01-9495-3c5db5819ff1",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.457,
+        "valence": 0.0972,
+        "acousticness": 0.518,
+        "danceability": 0.65,
+        "tempo": 137.704,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 57,
+      "isrc": "QT4K32516759",
+      "_catalog_cached": true
+    },
+    {
+      "id": "146a2368-db61-4afa-986e-684f63ece0b4",
+      "title": "damn",
+      "artist": "Fujii Kaze",
+      "artists": [
+        "Fujii Kaze"
+      ],
+      "artist_ids": [
+        "4d9c5b8f-b109-42ca-a413-91d6f70d3cba"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 259026,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7pTwW5yCKRx6OkByY53jbz",
+      "artwork_url": "/api/artwork/146a2368-db61-4afa-986e-684f63ece0b4",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.759,
+        "valence": 0.646,
+        "acousticness": 0.00346,
+        "danceability": 0.707,
+        "tempo": 129.982,
+        "instrumentalness": 3.82e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 55,
+      "isrc": "JPPO02200424",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1a2ae909-5304-4419-bb41-d75988cee52e",
+      "title": "Bubble & Whine",
+      "artist": "Dj Glad, Blaiz Fayah",
+      "artists": [
+        "Dj Glad",
+        "Blaiz Fayah"
+      ],
+      "artist_ids": [
+        "0df43c67-901a-4b82-98eb-d8b6903d75b4",
+        "aa0e44ed-16e6-4dd1-a326-73187fb8d665"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 144640,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4633hXYAXyOHBovcpNCaIG",
+      "artwork_url": "/api/artwork/1a2ae909-5304-4419-bb41-d75988cee52e",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.456,
+        "valence": 0.776,
+        "acousticness": 0.587,
+        "danceability": 0.687,
+        "tempo": 124.037,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 52,
+      "isrc": "FR9W11913379",
+      "_catalog_cached": true
+    },
+    {
+      "id": "29369a11-725c-4699-a428-7396caf424fb",
+      "title": "Stealth Mode (feat. Bas)",
+      "artist": "J. Cole, Bas",
+      "artists": [
+        "J. Cole",
+        "Bas"
+      ],
+      "artist_ids": [
+        "649539a2-ec20-498f-a3ad-183ae297e194",
+        "903b9423-d0a8-444f-a2aa-a12e098c8623"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 135213,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3zyjnHtoi8AtiGgZFnJP7O",
+      "artwork_url": "/api/artwork/29369a11-725c-4699-a428-7396caf424fb",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.496,
+        "valence": 0.525,
+        "acousticness": 0.657,
+        "danceability": 0.748,
+        "tempo": 142.009,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "USUG12402410",
+      "_catalog_cached": true
+    },
+    {
+      "id": "2f0d735b-c2af-4429-89f9-90ff22e6312e",
+      "title": "Iron Man - 2009 Remaster",
+      "artist": "Black Sabbath",
+      "artists": [
+        "Black Sabbath"
+      ],
+      "artist_ids": [
+        "48934926-2ef2-4d1d-af99-30cc7e393a03"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 354213,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/755bvJDSA3LNcNuFgBT9LK",
+      "artwork_url": "/api/artwork/2f0d735b-c2af-4429-89f9-90ff22e6312e",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.828,
+        "valence": 0.515,
+        "acousticness": 0.00312,
+        "danceability": 0.334,
+        "tempo": 157.891,
+        "instrumentalness": 0.0043
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 67,
+      "isrc": "GBAJE7000085",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3da60674-2a6e-4fd3-b079-1a32c21737fe",
+      "title": "Mayıs 6",
+      "artist": "Rope",
+      "artists": [
+        "Rope"
+      ],
+      "artist_ids": [
+        "e40607d1-9bf7-41b8-b777-dfd6a49e4c91"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 243447,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6n4nlEt4CXqo7q3r1UUGvq",
+      "artwork_url": "/api/artwork/3da60674-2a6e-4fd3-b079-1a32c21737fe",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.633,
+        "valence": 0.321,
+        "acousticness": 0.499,
+        "danceability": 0.666,
+        "tempo": 139.959,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 58,
+      "isrc": "QZES82011387",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3fd90bea-1dc6-405b-b36a-711382c3fcf4",
+      "title": "Born Again",
+      "artist": "Owen Riegling",
+      "artists": [
+        "Owen Riegling"
+      ],
+      "artist_ids": [
+        "65e8d384-7fab-4389-994d-8bbcda3f3941"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 211991,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5hEsOCXxKpxn5n96Hzs4oV",
+      "artwork_url": "/api/artwork/3fd90bea-1dc6-405b-b36a-711382c3fcf4",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.472,
+        "valence": 0.387,
+        "acousticness": 0.518,
+        "danceability": 0.638,
+        "tempo": 137.988,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 57,
+      "isrc": "CAUM72500579",
+      "_catalog_cached": true
+    },
+    {
+      "id": "44f3cad3-d081-4fdc-8f3d-582261e7929a",
+      "title": "Ohne Ende",
+      "artist": "Levin Liam, SIRA",
+      "artists": [
+        "Levin Liam",
+        "SIRA"
+      ],
+      "artist_ids": [
+        "c39e5260-ff67-49b2-bcd1-20f0c014b13f",
+        "e7ea9190-8be1-4014-b548-abc5c751a995"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 155553,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0Hug5vymE3fmJcGZF1hrup",
+      "artwork_url": "/api/artwork/44f3cad3-d081-4fdc-8f3d-582261e7929a",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.609,
+        "valence": 0.6,
+        "acousticness": 0.0498,
+        "danceability": 0.644,
+        "tempo": 142.067,
+        "instrumentalness": 0.000139
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "DEKF22601760",
+      "_catalog_cached": true
+    },
+    {
+      "id": "509cfe27-1c77-4c84-9105-1441f6bfe7af",
+      "title": "ATZENMODUS",
+      "artist": "BHZ, Ion Miles, Monk, Dead Dawg, Big Pat, Longus Mongus",
+      "artists": [
+        "BHZ",
+        "Ion Miles",
+        "Monk",
+        "Dead Dawg",
+        "Big Pat",
+        "Longus Mongus"
+      ],
+      "artist_ids": [
+        "e969d9af-a1a2-45d9-a673-6750bee78ba2",
+        "642f50cb-446b-4352-bd1f-4d6e052783b8",
+        "8ff367b5-03fc-4917-aa88-85f94f2d3e42",
+        "8da5c515-b499-4dcd-b307-71302eced3c3",
+        "acd0bd67-534a-48fe-9682-417095761d27",
+        "3edff0ab-c194-4b4a-a413-5399c2d969cf"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 261626,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7BfRyF3eUgZxXBmt01PBZY",
+      "artwork_url": "/api/artwork/509cfe27-1c77-4c84-9105-1441f6bfe7af",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.551,
+        "valence": 0.482,
+        "acousticness": 0.36,
+        "danceability": 0.841,
+        "tempo": 139.998,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 58,
+      "isrc": "DEXK52100169",
+      "_catalog_cached": true
+    },
+    {
+      "id": "5f1be73d-b967-439a-85d3-09b6120ce73f",
+      "title": "NINGUÉM ME ENSINOU",
+      "artist": "Lagum",
+      "artists": [
+        "Lagum"
+      ],
+      "artist_ids": [
+        "3f0641f2-9247-4186-8198-18d104381074"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 157705,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2CnjdM7i26Y1kvN3lyuDOl",
+      "artwork_url": "/api/artwork/5f1be73d-b967-439a-85d3-09b6120ce73f",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.644,
+        "valence": 0.309,
+        "acousticness": 0.0221,
+        "danceability": 0.684,
+        "tempo": 127.866,
+        "instrumentalness": 1.8e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "BRSME2004620",
+      "_catalog_cached": true
+    },
+    {
+      "id": "600e159f-7bc3-42a9-bb63-452631bae13f",
+      "title": "Los Duros",
+      "artist": "Alemán, Natanael Cano",
+      "artists": [
+        "Alemán",
+        "Natanael Cano"
+      ],
+      "artist_ids": [
+        "6cd52e49-5262-4e3d-9caa-66a1e2c398a6",
+        "72677fb2-f1c9-4969-9f01-e318fb36040d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 141429,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7wqqITYuu4S9YqVZMlT7OH",
+      "artwork_url": "/api/artwork/600e159f-7bc3-42a9-bb63-452631bae13f",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 46,
+      "isrc": "QM6MZ2058637",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6dc53a66-ab93-48dc-adad-71aaed528514",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "U2",
+      "artists": [
+        "U2"
+      ],
+      "artist_ids": [
+        "7344d987-5062-46db-ade3-4c418df2a9bd"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 139760,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2wIOEh6QNccqsHYEPZTrRP",
+      "artwork_url": "/api/artwork/6dc53a66-ab93-48dc-adad-71aaed528514",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 58,
+      "isrc": "USUG10400527",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7a2a0221-6ea2-4bd9-b6f8-a6a519d4d0b4",
+      "title": "Adiós Mis Amores",
+      "artist": "Los Originales De San Juan",
+      "artists": [
+        "Los Originales De San Juan"
+      ],
+      "artist_ids": [
+        "45d16095-6728-4a54-b507-4947ab171abf"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 190133,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7DBSue3F56lkD59OEXgxh4",
+      "artwork_url": "/api/artwork/7a2a0221-6ea2-4bd9-b6f8-a6a519d4d0b4",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 42,
+      "isrc": "QM6DC1868677",
+      "_catalog_cached": true
+    },
+    {
+      "id": "8cc97b3e-5526-493f-bfae-64894f302afb",
+      "title": "You Will Never Know",
+      "artist": "Imany",
+      "artists": [
+        "Imany"
+      ],
+      "artist_ids": [
+        "98ae6de9-cfe2-47fb-977a-010b5e9cbed9"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 228880,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/790FJWgbfpZQ19iSsklZTZ",
+      "artwork_url": "/api/artwork/8cc97b3e-5526-493f-bfae-64894f302afb",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 52,
+      "isrc": "FR9W11007901",
+      "_catalog_cached": true
+    },
+    {
+      "id": "942993b0-4d7f-4b5c-bc44-a4a7c94c86da",
+      "title": "Mr. Forgettable",
+      "artist": "David Kushner",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_ids": [
+        "2f6fe03d-b87b-4b0a-8a68-64a915e0adc1"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 187293,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3lJD5BzSARTxNj1OYRyraX",
+      "artwork_url": "/api/artwork/942993b0-4d7f-4b5c-bc44-a4a7c94c86da",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 60,
+      "isrc": "QZD5H2000390",
+      "_catalog_cached": true
+    },
+    {
+      "id": "9cba9a54-0b9e-4e6b-9778-feb1c7ea946f",
+      "title": "COEUR EN MIETTES",
+      "artist": "Damso, Lous and The Yakuza",
+      "artists": [
+        "Damso",
+        "Lous and The Yakuza"
+      ],
+      "artist_ids": [
+        "33be54a2-e6ba-45c5-a43d-2d6da392f5c6",
+        "d7046bac-95cd-405b-9a72-a0f2389756de"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 208040,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6v1Cw4h7COM2aoR6ycdfhw",
+      "artwork_url": "/api/artwork/9cba9a54-0b9e-4e6b-9778-feb1c7ea946f",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "BE6JP2000007",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a5a8ac4f-370a-4de1-85ba-5e94c7250c13",
+      "title": "Saran Pack",
+      "artist": "Tay-K, 22 Savage",
+      "artists": [
+        "Tay-K",
+        "22 Savage"
+      ],
+      "artist_ids": [
+        "1fc45d90-010e-496c-b1a8-53c3da6bca7f",
+        "66e79512-6991-482f-94ea-c7bd7690ba9f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 70000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7m1cNdKABpKy0aAtsKAIGx",
+      "artwork_url": "/api/artwork/a5a8ac4f-370a-4de1-85ba-5e94c7250c13",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 58,
+      "isrc": "TCADD1794558",
+      "_catalog_cached": true
+    },
+    {
+      "id": "aa77c07f-f46f-4537-b640-488ec01ca8b2",
+      "title": "Hey, Pai - Ao Vivo",
+      "artist": "Isadora Pompeo, Marcela Tais",
+      "artists": [
+        "Isadora Pompeo",
+        "Marcela Tais"
+      ],
+      "artist_ids": [
+        "73c59390-fc40-4800-b485-4f0a92d48179",
+        "8baf9647-6d75-4c90-b83c-266001fe2a4d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 224920,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2teN6PUfXmdwrZxHokeAHM",
+      "artwork_url": "/api/artwork/aa77c07f-f46f-4537-b640-488ec01ca8b2",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 60,
+      "isrc": "BRAPD1700074",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c5d845b8-ddcd-49cc-bfc6-d1c9a507c5ee",
+      "title": "SPEEDBOAT",
+      "artist": "Denzel Curry",
+      "artists": [
+        "Denzel Curry"
+      ],
+      "artist_ids": [
+        "4353fb0c-83eb-4f5e-bfc7-50f663e9fcb0"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 222533,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2FTOLKjQUswhpdMFq15Raf",
+      "artwork_url": "/api/artwork/c5d845b8-ddcd-49cc-bfc6-d1c9a507c5ee",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 50,
+      "isrc": "USC4R1902708",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c7542fb2-b533-4888-a0d9-e75669869c17",
+      "title": "Keep On Movin'",
+      "artist": "Five, Steve Mac",
+      "artists": [
+        "Five",
+        "Steve Mac"
+      ],
+      "artist_ids": [
+        "f43a96f0-0866-4998-91b1-b5ba5b8947b7",
+        "16785c07-d8c2-44f0-839e-baa212c3cf43"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 198066,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0MjMqYIYzcCteAs4c0BZGy",
+      "artwork_url": "/api/artwork/c7542fb2-b533-4888-a0d9-e75669869c17",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.853,
+        "valence": 0.963,
+        "acousticness": 0.0396,
+        "danceability": 0.742,
+        "tempo": 135.02,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 56,
+      "isrc": "GBARL9900105",
+      "_catalog_cached": true
+    },
+    {
+      "id": "d5770520-6fa9-49b0-b9a4-8eb322c4275e",
+      "title": "Tie My Shoes",
+      "artist": "beabadoobee",
+      "artists": [
+        "beabadoobee"
+      ],
+      "artist_ids": [
+        "8bd10b87-04cb-4ec1-a419-d9ad2ad233c5"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 178000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/41p0SKMKiDWjkPfUV8G8xu",
+      "artwork_url": "/api/artwork/d5770520-6fa9-49b0-b9a4-8eb322c4275e",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "GBK3W2402965",
+      "_catalog_cached": true
+    },
+    {
+      "id": "b7b19cbb-a758-4c47-8103-8a1c86a2f957",
+      "title": "Samba De Verão",
+      "artist": "Marcos Valle",
+      "artists": [
+        "Marcos Valle"
+      ],
+      "artist_ids": [
+        "f7214836-9169-42f0-83d5-f486ca0d8c8e"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 153773,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/73stPXUMlxTy41blCUdsRQ",
+      "artwork_url": "/api/artwork/b7b19cbb-a758-4c47-8103-8a1c86a2f957",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.54,
+        "valence": 0.79,
+        "acousticness": 0.799,
+        "danceability": 0.729,
+        "tempo": 114.927,
+        "instrumentalness": 7.8e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "BR",
+          "basis": "ai-regional-suggestion",
+          "artist": "Marcos Valle",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 37,
+      "isrc": "BREMI6400006",
+      "_catalog_cached": true
+    },
+    {
+      "id": "2e73c718-d262-48c3-9447-42dd670beeb5",
+      "title": "Flor de Lis",
+      "artist": "Djavan",
+      "artists": [
+        "Djavan"
+      ],
+      "artist_ids": [
+        "b594b7b9-d0b6-45f4-903c-02332cd8b1d2"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 225266,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1TX4h6MrIZ0K3r4OOG11WO",
+      "artwork_url": "/api/artwork/2e73c718-d262-48c3-9447-42dd670beeb5",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.502,
+        "valence": 0.781,
+        "acousticness": 0.223,
+        "danceability": 0.549,
+        "tempo": 85.793,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "BR",
+          "basis": "ai-regional-suggestion",
+          "artist": "Djavan",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 61,
+      "isrc": "BRSGL7600021",
+      "_catalog_cached": true
+    },
+    {
+      "id": "df3fd3a7-faa7-4349-b8a0-1f012e2c5641",
+      "title": "País Tropical",
+      "artist": "Jorge Ben Jor",
+      "artists": [
+        "Jorge Ben Jor"
+      ],
+      "artist_ids": [
+        "5ffb067f-0da3-44dc-99dc-83758c260336"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 251346,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6kyljOCPWaPk0ISkx2Us8T",
+      "artwork_url": "/api/artwork/df3fd3a7-faa7-4349-b8a0-1f012e2c5641",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.754,
+        "valence": 0.766,
+        "acousticness": 0.597,
+        "danceability": 0.477,
+        "tempo": 82.129,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "BR",
+          "basis": "ai-regional-suggestion",
+          "artist": "Jorge Ben Jor",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 30,
+      "isrc": "BRUM70500275",
+      "_catalog_cached": true
+    },
+    {
+      "id": "af08509a-6f70-4aa0-884a-06f2b27350ce",
+      "title": "Anunciação",
+      "artist": "Mundo Bita, Alceu Valença",
+      "artists": [
+        "Mundo Bita",
+        "Alceu Valença"
+      ],
+      "artist_ids": [
+        "74802d66-ab3b-487f-a05d-d7942fa282b5",
+        "ddc43f31-860c-4e98-b172-54a5767b9b43"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 173345,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4uJUQn3dPS3ofFdvICNZDZ",
+      "artwork_url": "/api/artwork/af08509a-6f70-4aa0-884a-06f2b27350ce",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.523,
+        "valence": 0.698,
+        "acousticness": 0.636,
+        "danceability": 0.569,
+        "tempo": 141.948,
+        "instrumentalness": 4.88e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "BR",
+          "basis": "ai-regional-suggestion",
+          "artist": "Alceu Valença",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 53,
+      "isrc": "BXPM11900038",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3c58ac6a-23a5-475e-be58-2419335c4756",
+      "title": "Lovely Day",
+      "artist": "Bill Withers, ビル・ウィザース",
+      "artists": [
+        "Bill Withers",
+        "ビル・ウィザース"
+      ],
+      "artist_ids": [
+        "ab388bc9-cf80-41cd-812b-c9545a1a0a06",
+        "676937e6-d762-4b78-ae81-b65bcb7fab0b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 254560,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0bRXwKfigvpKZUurwqAlEh",
+      "artwork_url": "/api/artwork/3c58ac6a-23a5-475e-be58-2419335c4756",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.651,
+        "valence": 0.706,
+        "acousticness": 0.292,
+        "danceability": 0.692,
+        "tempo": 97.923,
+        "instrumentalness": 0.00241
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 79,
+      "isrc": "USSM10207844",
+      "_catalog_cached": true
+    },
+    {
+      "id": "049fff10-44b7-46a6-9ea1-15dcc4f2febf",
+      "title": "Come Away With Me",
+      "artist": "Norah Jones",
+      "artists": [
+        "Norah Jones"
+      ],
+      "artist_ids": [
+        "8799f1a2-0f39-4493-9d2a-c2630916d061"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 198226,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6jGnykaS6TkWp15utXSAeI",
+      "artwork_url": "/api/artwork/049fff10-44b7-46a6-9ea1-15dcc4f2febf",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.141,
+        "valence": 0.146,
+        "acousticness": 0.902,
+        "danceability": 0.436,
+        "tempo": 76.64,
+        "instrumentalness": 2.81e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 71,
+      "isrc": "USBN20100889",
+      "_catalog_cached": true
+    },
+    {
+      "id": "121fa07b-c120-46fc-bcb6-979c92e9efb4",
+      "title": "Give Me That Feeling",
+      "artist": "L.A.B.",
+      "artists": [
+        "L.A.B."
+      ],
+      "artist_ids": [
+        "c2bce2be-2f79-446b-b202-a3e59b82257d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 254920,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/77uJm6AgWF6Esf60O9LAU1",
+      "artwork_url": "/api/artwork/121fa07b-c120-46fc-bcb6-979c92e9efb4",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.539,
+        "valence": 0.682,
+        "acousticness": 0.294,
+        "danceability": 0.776,
+        "tempo": 90.017,
+        "instrumentalness": 0.00659
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 45,
+      "isrc": "NZLP02300930",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1e2f68cd-a014-452b-acf5-c4fc8a6bcfd0",
+      "title": "next door - jedag jedug - Slowed",
+      "artist": "Zachz Winner, Amelia Moore",
+      "artists": [
+        "Zachz Winner",
+        "Amelia Moore"
+      ],
+      "artist_ids": [
+        "e4c33edf-f898-4fc6-8175-85692126c6c8",
+        "877d548e-6832-4aeb-af2e-7b5bc0754824"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 150000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1LgNe2wkI6xkZybF2iJTkw",
+      "artwork_url": "/api/artwork/1e2f68cd-a014-452b-acf5-c4fc8a6bcfd0",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.472,
+        "valence": 0.87,
+        "acousticness": 0.0417,
+        "danceability": 0.764,
+        "tempo": 110.149,
+        "instrumentalness": 0.196
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 55,
+      "isrc": "FR10S2588890",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1eb6c43b-41de-4ca7-aebe-560f4c0b7b13",
+      "title": "Pobreza",
+      "artist": "Anderson Mário, Teo No Beat",
+      "artists": [
+        "Anderson Mário",
+        "Teo No Beat"
+      ],
+      "artist_ids": [
+        "7e1801e6-2a67-4e26-bb1f-169b9b648501",
+        "abba14e4-af2a-467d-b0f7-16a96a792ca4"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 210000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2fRgwybhh0ztP7ba2gfF68",
+      "artwork_url": "/api/artwork/1eb6c43b-41de-4ca7-aebe-560f4c0b7b13",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.593,
+        "valence": 0.505,
+        "acousticness": 0.589,
+        "danceability": 0.778,
+        "tempo": 96.942,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "DGA0T2454508",
+      "_catalog_cached": true
+    },
+    {
+      "id": "384e1a68-e762-4098-9f9a-ec2c9507de1b",
+      "title": "Stand - Remastered 2013",
+      "artist": "R.E.M.",
+      "artists": [
+        "R.E.M."
+      ],
+      "artist_ids": [
+        "d4343bd5-a2e9-4add-adf0-a0a3f0947c4c"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 192960,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/22UhQSbYimuCnvI0Y07gFX",
+      "artwork_url": "/api/artwork/384e1a68-e762-4098-9f9a-ec2c9507de1b",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.738,
+        "valence": 0.932,
+        "acousticness": 0.397,
+        "danceability": 0.653,
+        "tempo": 109.322,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 54,
+      "isrc": "USWB11300939",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3cb4dcbd-446b-4c83-8818-7297685a3cae",
+      "title": "Can't Stop Loving You",
+      "artist": "Artemas",
+      "artists": [
+        "Artemas"
+      ],
+      "artist_ids": [
+        "44e1185f-6d39-48e3-8766-9b80c7a4c9cd"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 229333,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0BdRpu1JO7F4N9khR5GKz7",
+      "artwork_url": "/api/artwork/3cb4dcbd-446b-4c83-8818-7297685a3cae",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.698,
+        "valence": 0.0783,
+        "acousticness": 0.0738,
+        "danceability": 0.528,
+        "tempo": 94.804,
+        "instrumentalness": 0.000765
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 47,
+      "isrc": "SGB502369011",
+      "_catalog_cached": true
+    },
+    {
+      "id": "442d7d1e-5440-4c5e-8bf7-61a13dc70cfd",
+      "title": "Louis V, Menina Linda",
+      "artist": "Sidoka",
+      "artists": [
+        "Sidoka"
+      ],
+      "artist_ids": [
+        "90b180f6-e249-4bb5-a620-37699e52f671"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 215004,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5NunX2CvtMyvZHdV1CPZsJ",
+      "artwork_url": "/api/artwork/442d7d1e-5440-4c5e-8bf7-61a13dc70cfd",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.47,
+        "valence": 0.503,
+        "acousticness": 0.71,
+        "danceability": 0.905,
+        "tempo": 127.054,
+        "instrumentalness": 2.37e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 63,
+      "isrc": "QZHZ42157054",
+      "_catalog_cached": true
+    },
+    {
+      "id": "4ff99079-71e2-4248-86c6-6c8deeea2890",
+      "title": "Sailor Song (vocal version)",
+      "artist": "Party Tyme",
+      "artists": [
+        "Party Tyme"
+      ],
+      "artist_ids": [
+        "78cd9723-0070-44ac-8528-cb03528a0c37"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 209200,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/116gZ4Ou9O4W8ehjgnXBkW",
+      "artwork_url": "/api/artwork/4ff99079-71e2-4248-86c6-6c8deeea2890",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "QZYLR1104981",
+      "_catalog_cached": true
+    },
+    {
+      "id": "5532989d-f813-4e49-81a8-da6ad8826882",
+      "title": "No Teu Brain (with Wet Bed Gang)",
+      "artist": "Mizzy Miles, Wet Bed Gang",
+      "artists": [
+        "Mizzy Miles",
+        "Wet Bed Gang"
+      ],
+      "artist_ids": [
+        "2229f9ab-783d-484c-8bc7-66774fc4f4c6",
+        "fc471085-faaa-4e71-a12b-312da8752369"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 232500,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/13yokQ6PXIvHICfm6LYfCo",
+      "artwork_url": "/api/artwork/5532989d-f813-4e49-81a8-da6ad8826882",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 50,
+      "isrc": "PTBM12500008",
+      "_catalog_cached": true
+    },
+    {
+      "id": "5568ce8f-ffd8-417d-be29-c8de72a42eca",
+      "title": "You´re Still the One",
+      "artist": "Laza Bossa",
+      "artists": [
+        "Laza Bossa"
+      ],
+      "artist_ids": [
+        "94af1639-8c48-475f-a355-e213e37b5f4b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 228888,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/58ZqzXhicSP5XoNbzDbUWL",
+      "artwork_url": "/api/artwork/5568ce8f-ffd8-417d-be29-c8de72a42eca",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 54,
+      "isrc": "SEBGA2401575",
+      "_catalog_cached": true
+    },
+    {
+      "id": "5fbc0902-0e75-40ce-962a-da444655e890",
+      "title": "Równowaga",
+      "artist": "Gibbs, Opał, 4Money",
+      "artists": [
+        "Gibbs",
+        "Opał",
+        "4Money"
+      ],
+      "artist_ids": [
+        "19c38ab3-afcb-4a6c-8bee-f380622e8c88",
+        "0db31aaf-189a-4ec6-83e6-27b4ce59c7c7",
+        "a589e7c6-1fc2-48a0-951c-1baac024478b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 148382,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4ih7mHaB69tPRSuq4Hse09",
+      "artwork_url": "/api/artwork/5fbc0902-0e75-40ce-962a-da444655e890",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 52,
+      "isrc": "PLV402501991",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6dc0534e-757c-4a90-9197-26f3a8d964d5",
+      "title": "Iruppen",
+      "artist": "Vathshan, Jerone B",
+      "artists": [
+        "Vathshan",
+        "Jerone B"
+      ],
+      "artist_ids": [
+        "1000dd1c-0427-4ebe-8fdd-578516c8fc60",
+        "cdb73185-a38a-4f97-bc63-664db435c450"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 243098,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6zYC2cUgamLYbi7LbjKg74",
+      "artwork_url": "/api/artwork/6dc0534e-757c-4a90-9197-26f3a8d964d5",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "TCAJG2537626",
+      "_catalog_cached": true
+    },
+    {
+      "id": "82638d99-e655-4864-8716-7181344c29e7",
+      "title": "Nilaave Vaa (From \"Mouna Ragam\")",
+      "artist": "Ilaiyaraaja, S. P. Balasubrahmanyam",
+      "artists": [
+        "Ilaiyaraaja",
+        "S. P. Balasubrahmanyam"
+      ],
+      "artist_ids": [
+        "85f83d66-5994-41a1-8fba-249df7a1e456",
+        "5cd5e824-5ac3-48fc-872c-bd78dce9e603"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 277146,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2rfmasxMevDNf7MQ5H7u2v",
+      "artwork_url": "/api/artwork/82638d99-e655-4864-8716-7181344c29e7",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 55,
+      "isrc": "INS172400692",
+      "_catalog_cached": true
+    },
+    {
+      "id": "8cfcbb1d-add2-418e-b0d1-e1ce08d87c5b",
+      "title": "Me Motiva Myke Towers",
+      "artist": "unkift",
+      "artists": [
+        "unkift"
+      ],
+      "artist_ids": [
+        "b00f6091-19c9-4edd-98b1-ae714b5588ec"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 192287,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6u0sDOiOylGfcLRqJfnUr9",
+      "artwork_url": "/api/artwork/8cfcbb1d-add2-418e-b0d1-e1ce08d87c5b",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 50,
+      "isrc": "QZLBC2431795",
+      "_catalog_cached": true
+    },
+    {
+      "id": "8cff20e3-ad7e-45a4-bdc2-19d71ebf4a87",
+      "title": "Toss A Coin To Your Witcher (From \"The Witcher: Season 1\" Soundtrack)",
+      "artist": "Sonya Belousova, Giona Ostinelli, Joey Batey",
+      "artists": [
+        "Sonya Belousova",
+        "Giona Ostinelli",
+        "Joey Batey"
+      ],
+      "artist_ids": [
+        "1e6eb0b3-51b5-4183-a1b5-95c205c0dfd7",
+        "712e15af-70f7-47b3-a611-94b7cc240bf2",
+        "9c6dac18-c268-409a-a384-eb88cf701b1f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 190306,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7iQM9DQUFKUSNjVt8GQZV2",
+      "artwork_url": "/api/artwork/8cff20e3-ad7e-45a4-bdc2-19d71ebf4a87",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 51,
+      "isrc": "USQX92000198",
+      "_catalog_cached": true
+    },
+    {
+      "id": "8f845e98-6f7f-4fad-a3d4-72da5f8cf794",
+      "title": "Starving - Acoustic",
+      "artist": "Hailee Steinfeld, Grey, Zedd",
+      "artists": [
+        "Hailee Steinfeld",
+        "Grey",
+        "Zedd"
+      ],
+      "artist_ids": [
+        "4ef203cd-0240-4c13-af5b-eba334e2719e",
+        "2e048eaa-4af9-4c07-9178-4eaabb83bd8b",
+        "af2eb84c-d5cf-40ed-bd3b-f627bfd9db41"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 181293,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3rdTo5LQGou3pS2ZLxTAcQ",
+      "artwork_url": "/api/artwork/8f845e98-6f7f-4fad-a3d4-72da5f8cf794",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 50,
+      "isrc": "USUM71614736",
+      "_catalog_cached": true
+    },
+    {
+      "id": "947b357f-d012-459a-8458-506250d8e64a",
+      "title": "Las Africanas",
+      "artist": "Junior Klan",
+      "artists": [
+        "Junior Klan"
+      ],
+      "artist_ids": [
+        "74a3cd3e-ae28-4827-a5b1-cb84b4be670e"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 174146,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7ezeEtumZA8BrLUufwqgmo",
+      "artwork_url": "/api/artwork/947b357f-d012-459a-8458-506250d8e64a",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "MX4971403173",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a71294ad-0ced-40ab-b20a-e66d324f101a",
+      "title": "Raining but It's Ok",
+      "artist": "dublon, Tour-Maubourg, manon",
+      "artists": [
+        "dublon",
+        "Tour-Maubourg",
+        "manon"
+      ],
+      "artist_ids": [
+        "d16bfcdc-684d-4692-a71c-f93165ecea1a",
+        "85f5a38c-df27-40b3-9adf-652783e8284b",
+        "d356d99e-a0e3-4ed4-8842-cdec7c9a1aa5"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 228484,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2O8DpFZN3hBWRaVsVTacKJ",
+      "artwork_url": "/api/artwork/a71294ad-0ced-40ab-b20a-e66d324f101a",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 58,
+      "isrc": "FR9Z62400747",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c549027c-9ca9-4b7a-acfd-025bb25febc8",
+      "title": "Only the Lonely",
+      "artist": "Roy Orbison, Ray Orbison, Joe Melson",
+      "artists": [
+        "Roy Orbison",
+        "Ray Orbison",
+        "Joe Melson"
+      ],
+      "artist_ids": [
+        "9c580c92-2d86-4333-87fb-0bbd43f76a1d",
+        "de9e6691-fbb0-4053-bb3d-946b74f98f48",
+        "0ae857bf-6027-4a21-af6b-6c129c91c4ec"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 145533,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0PkBTqRtN25z3oKasWoKlj",
+      "artwork_url": "/api/artwork/c549027c-9ca9-4b7a-acfd-025bb25febc8",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "USSM10602989",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c63b4969-c814-4290-99ec-15d6de3cd587",
+      "title": "1001 (You're Lovely)",
+      "artist": "SERIOUS BACON",
+      "artists": [
+        "SERIOUS BACON"
+      ],
+      "artist_ids": [
+        "cd8e60ef-8455-4269-81e5-4eb64b83a153"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 194842,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4X6pR4sgSGXG1lSX7nxWEM",
+      "artwork_url": "/api/artwork/c63b4969-c814-4290-99ec-15d6de3cd587",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "THMUN2110012",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c6bfe36b-d28e-438a-8c62-0809f990e941",
+      "title": "Word Of Mouth",
+      "artist": "Mike + The Mechanics",
+      "artists": [
+        "Mike + The Mechanics"
+      ],
+      "artist_ids": [
+        "664f03dd-328e-40c2-8614-ac593fd80163"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 236333,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5hkDVHllJDgj4ynguaT2Ax",
+      "artwork_url": "/api/artwork/c6bfe36b-d28e-438a-8c62-0809f990e941",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 52,
+      "isrc": "GBAAA9100010",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c9afb137-a686-435d-ba8d-d82a34649f32",
+      "title": "This Must Be The Place",
+      "artist": "Sure Sure",
+      "artists": [
+        "Sure Sure"
+      ],
+      "artist_ids": [
+        "41f4c747-292e-4cde-8e3a-1706d2309290"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 219260,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6PuoZT4kgw5DrUEdnQ6e01",
+      "artwork_url": "/api/artwork/c9afb137-a686-435d-ba8d-d82a34649f32",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 58,
+      "isrc": "SE3OH1703022",
+      "_catalog_cached": true
+    },
+    {
+      "id": "e74905da-6ee3-4111-9a1f-80af8fcf429f",
+      "title": "(Getting Some) Fun out of Life",
+      "artist": "Madeleine Peyroux",
+      "artists": [
+        "Madeleine Peyroux"
+      ],
+      "artist_ids": [
+        "9459f8ec-97d4-4f52-833e-416cf5d7e157"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 192173,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1WWVlkmJSdLBSiqF2m8Ex2",
+      "artwork_url": "/api/artwork/e74905da-6ee3-4111-9a1f-80af8fcf429f",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 55,
+      "isrc": "USAT29600156",
+      "_catalog_cached": true
+    },
+    {
+      "id": "ec2fe54f-9cb4-4acb-bb2c-a09e7d025d83",
+      "title": "La Cumbia De Los Vaqueros",
+      "artist": "Bukano",
+      "artists": [
+        "Bukano"
+      ],
+      "artist_ids": [
+        "afb45229-ace1-46fe-894f-d5491d53d5e0"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 183092,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5Ypt0bqLK0u0gU0UjkfuMM",
+      "artwork_url": "/api/artwork/ec2fe54f-9cb4-4acb-bb2c-a09e7d025d83",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "QZHN82344160",
+      "_catalog_cached": true
+    },
+    {
+      "id": "f6f4c7f6-f65a-4264-8904-6cb114a07729",
+      "title": "Do Not Wait",
+      "artist": "Wallows",
+      "artists": [
+        "Wallows"
+      ],
+      "artist_ids": [
+        "781d8d90-c50b-4998-914e-404f5b3bdacc"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 390880,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5y3QjURtPq4V186jTPMA8Y",
+      "artwork_url": "/api/artwork/f6f4c7f6-f65a-4264-8904-6cb114a07729",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 50,
+      "isrc": "USAT21812265",
+      "_catalog_cached": true
+    },
+    {
+      "id": "f8c2ecba-2997-4791-a1b7-c71eb2f26a8d",
+      "title": "Passerine",
+      "artist": "The Oh Hellos",
+      "artists": [
+        "The Oh Hellos"
+      ],
+      "artist_ids": [
+        "0a6cd81a-72e1-453e-b154-34ac71ddd463"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 223157,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4pIpjNNk21oQfOtkcMUul1",
+      "artwork_url": "/api/artwork/f8c2ecba-2997-4791-a1b7-c71eb2f26a8d",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "TCADK1735135",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3dd99913-852b-4df4-9b6b-e16da4dc8259",
+      "title": "Sasto Mutu",
+      "artist": "Sajjan Raj Vaidya",
+      "artists": [
+        "Sajjan Raj Vaidya"
+      ],
+      "artist_ids": [
+        "9d0fb01b-041a-4940-af41-e964da18e14e"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 264695,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4iHcmWi4kGGNCEk44ZIXIc",
+      "artwork_url": "/api/artwork/3dd99913-852b-4df4-9b6b-e16da4dc8259",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.538,
+        "valence": 0.369,
+        "acousticness": 0.705,
+        "danceability": 0.522,
+        "tempo": 156.006,
+        "instrumentalness": 6.52e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "ai-regional-suggestion",
+          "artist": "Sajjan Raj Vaidya",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 51,
+      "isrc": "GBMJG2200168",
+      "_catalog_cached": true
+    },
+    {
+      "id": "64e02eb0-4b87-4c1f-95b6-168954a1e5c8",
+      "title": "Phoolko Aankhama",
+      "artist": "Ani Choying Drolma",
+      "artists": [
+        "Ani Choying Drolma"
+      ],
+      "artist_ids": [
+        "278ed120-c538-4daa-8cea-a8d5acdbe1e4"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 310386,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1zdoi9bWcLKkOE9Z6XrHA1",
+      "artwork_url": "/api/artwork/64e02eb0-4b87-4c1f-95b6-168954a1e5c8",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.231,
+        "valence": 0.46,
+        "acousticness": 0.709,
+        "danceability": 0.517,
+        "tempo": 140.08,
+        "instrumentalness": 1.18e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "ai-regional-suggestion",
+          "artist": "Ani Choying Drolma",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 28,
+      "isrc": "TCAFJ2195903",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7e60f395-2496-44db-a35a-ad12c468fc63",
+      "title": "Sapana Ko Mayalu",
+      "artist": "The Elements",
+      "artists": [
+        "The Elements"
+      ],
+      "artist_ids": [
+        "2c4c82ae-e739-4428-860d-07a357524d7c"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 247865,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/79GohGFwMgoQrvDXGHi42x",
+      "artwork_url": "/api/artwork/7e60f395-2496-44db-a35a-ad12c468fc63",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.664,
+        "valence": 0.477,
+        "acousticness": 0.597,
+        "danceability": 0.47,
+        "tempo": 156.473,
+        "instrumentalness": 0.00241
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "ai-regional-suggestion",
+          "artist": "The Elements",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 55,
+      "isrc": "QZHN51955130",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c182655d-b9fa-49ca-8d1d-99a55db31e55",
+      "title": "I Will Be Gone",
+      "artist": "Phosphenes",
+      "artists": [
+        "Phosphenes"
+      ],
+      "artist_ids": [
+        "d7870587-4ace-4d94-8327-17c90d6ef56d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 262894,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0cwnFgIBY3IrHwkfg7Gr7D",
+      "artwork_url": "/api/artwork/c182655d-b9fa-49ca-8d1d-99a55db31e55",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.0488,
+        "valence": 0.138,
+        "acousticness": 0.705,
+        "danceability": 0.611,
+        "tempo": 98.024,
+        "instrumentalness": 0.00017
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "NP",
+          "basis": "ai-regional-suggestion",
+          "artist": "Phosphenes",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 18,
+      "isrc": "GBKPL1801838",
+      "_catalog_cached": true
+    },
+    {
+      "id": "79704985-ef5e-4364-8efc-667c5488da10",
+      "title": "Friday Morning",
+      "artist": "Khruangbin",
+      "artists": [
+        "Khruangbin"
+      ],
+      "artist_ids": [
+        "7a34624e-6956-4b99-8c25-d86f172cb3b7"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 410900,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3yFnoUHlZhekoGsFsMFDqN",
+      "artwork_url": "/api/artwork/79704985-ef5e-4364-8efc-667c5488da10",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.26,
+        "valence": 0.437,
+        "acousticness": 0.125,
+        "danceability": 0.444,
+        "tempo": 105.857,
+        "instrumentalness": 0.852
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 43,
+      "isrc": "GB5EM1701754",
+      "_catalog_cached": true
+    },
+    {
+      "id": "0e313abc-a023-480c-b3f1-e030c00afc52",
+      "title": "100",
+      "artist": "Gianni Suave",
+      "artists": [
+        "Gianni Suave"
+      ],
+      "artist_ids": [
+        "130e906c-2048-4eae-b4b2-609f79ff2a23"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 159500,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6MlX9KCqpXMYoJOJxJFO4W",
+      "artwork_url": "/api/artwork/0e313abc-a023-480c-b3f1-e030c00afc52",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.337,
+        "valence": 0.513,
+        "acousticness": 0.104,
+        "danceability": 0.617,
+        "tempo": 145.499,
+        "instrumentalness": 0.000141
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 44,
+      "isrc": "DEKF22400943",
+      "_catalog_cached": true
+    },
+    {
+      "id": "13888635-2922-4d0c-b17f-202d2219e144",
+      "title": "Titip Cintaku",
+      "artist": "Cut Rani Auliza",
+      "artists": [
+        "Cut Rani Auliza"
+      ],
+      "artist_ids": [
+        "139fc635-6d7f-4968-9d7d-ee0e352471d9"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 330000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0MyVRcreNkckptJwz07hEM",
+      "artwork_url": "/api/artwork/13888635-2922-4d0c-b17f-202d2219e144",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.366,
+        "valence": 0.248,
+        "acousticness": 0.355,
+        "danceability": 0.564,
+        "tempo": 120.113,
+        "instrumentalness": 4.69e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 36,
+      "isrc": "QZYHM2371470",
+      "_catalog_cached": true
+    },
+    {
+      "id": "20656d9e-ef86-40e3-8a8f-ad2740e674c6",
+      "title": "Security",
+      "artist": "Shandesh, Shebeshxt, Naqua SA, Ba Bethe Gashoazen",
+      "artists": [
+        "Shandesh",
+        "Shebeshxt",
+        "Naqua SA",
+        "Ba Bethe Gashoazen"
+      ],
+      "artist_ids": [
+        "3f0fa844-eac6-467c-b8dd-d7c2ecc26d76",
+        "e15c2218-4bca-468a-bbe0-ecc1c2e40a11",
+        "811a0485-5407-4197-95b5-906345e73085",
+        "4fcf96ab-8b26-4068-b95e-c54aab81b18e"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 280427,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0bJMfq0N5rtWQ8xnUlq0BJ",
+      "artwork_url": "/api/artwork/20656d9e-ef86-40e3-8a8f-ad2740e674c6",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.684,
+        "valence": 0.723,
+        "acousticness": 0.0196,
+        "danceability": 0.814,
+        "tempo": 126.014,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 37,
+      "isrc": "ZA3342343233",
+      "_catalog_cached": true
+    },
+    {
+      "id": "25ebf91e-8338-4127-b740-81758048d74b",
+      "title": "Bateau sur l'eau",
+      "artist": "La Reine des chansons pour enfants et bébés",
+      "artists": [
+        "La Reine des chansons pour enfants et bébés"
+      ],
+      "artist_ids": [
+        "0f479228-d67b-444c-a01d-2a615af92c5c"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 86500,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5pj9Q5s4kRZrKxEHcQth3e",
+      "artwork_url": "/api/artwork/25ebf91e-8338-4127-b740-81758048d74b",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.0848,
+        "valence": 0.87,
+        "acousticness": 0.985,
+        "danceability": 0.673,
+        "tempo": 152.137,
+        "instrumentalness": 4.9e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 45,
+      "isrc": "TCACS1674525",
+      "_catalog_cached": true
+    },
+    {
+      "id": "32c949ba-a73f-4a79-93e0-32eb4ff34b5c",
+      "title": "I Know You So Well",
+      "artist": "Ondi Vil, Diza",
+      "artists": [
+        "Ondi Vil",
+        "Diza"
+      ],
+      "artist_ids": [
+        "cb8ba023-3d5f-485e-ae83-39392ab7728a",
+        "8260e056-48de-437e-a921-dce63380cf12"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 175480,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0Jab1Jmr6WKPQfM3nAAbtN",
+      "artwork_url": "/api/artwork/32c949ba-a73f-4a79-93e0-32eb4ff34b5c",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.212,
+        "valence": 0.0821,
+        "acousticness": 0.842,
+        "danceability": 0.64,
+        "tempo": 133.921,
+        "instrumentalness": 0.704
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 40,
+      "isrc": "QZARB1853985",
+      "_catalog_cached": true
+    },
+    {
+      "id": "362dfde4-31f6-4974-aff7-cbb8bce783e8",
+      "title": "Se For Amor",
+      "artist": "Mãeana",
+      "artists": [
+        "Mãeana"
+      ],
+      "artist_ids": [
+        "806dbde4-decf-401f-8d5b-cb9bfe8355c1"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 260346,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3932467sTdcdkz7miS77az",
+      "artwork_url": "/api/artwork/362dfde4-31f6-4974-aff7-cbb8bce783e8",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.364,
+        "valence": 0.599,
+        "acousticness": 0.744,
+        "danceability": 0.89,
+        "tempo": 128.03,
+        "instrumentalness": 0.0843
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 38,
+      "isrc": "BXXIP2300021",
+      "_catalog_cached": true
+    },
+    {
+      "id": "47217794-3c38-437e-b133-26c9032292a0",
+      "title": "Que Te Quiero",
+      "artist": "Rabito",
+      "artists": [
+        "Rabito"
+      ],
+      "artist_ids": [
+        "d9ce0e97-bdce-4d0c-ac9d-38b7016e8cf4"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 242666,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/34YnCJdQNFGWDJVS0fY5Le",
+      "artwork_url": "/api/artwork/47217794-3c38-437e-b133-26c9032292a0",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.45,
+        "valence": 0.515,
+        "acousticness": 0.0534,
+        "danceability": 0.652,
+        "tempo": 140.029,
+        "instrumentalness": 0.023
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 42,
+      "isrc": "uscgj1746047",
+      "_catalog_cached": true
+    },
+    {
+      "id": "4fee654f-9543-44bd-a030-2de0c9eaf8ff",
+      "title": "Bandolins",
+      "artist": "Oswaldo Montenegro",
+      "artists": [
+        "Oswaldo Montenegro"
+      ],
+      "artist_ids": [
+        "b2cb0674-6f50-4796-9357-10a4110ef771"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 258973,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6pCKtQVceXMMDFAXOM0f5r",
+      "artwork_url": "/api/artwork/4fee654f-9543-44bd-a030-2de0c9eaf8ff",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 32,
+      "isrc": "BRWMB9701772",
+      "_catalog_cached": true
+    },
+    {
+      "id": "51e12ea3-f437-4520-baf8-4d8fc516c1d9",
+      "title": "2 Witches",
+      "artist": "Resentvul",
+      "artists": [
+        "Resentvul"
+      ],
+      "artist_ids": [
+        "646437c9-726b-4900-a53b-e319335e461b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 96931,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2RUHjb9rV1IIKhjdr7DdJj",
+      "artwork_url": "/api/artwork/51e12ea3-f437-4520-baf8-4d8fc516c1d9",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 42,
+      "isrc": "USQX92402632",
+      "_catalog_cached": true
+    },
+    {
+      "id": "523156a1-1d1b-4530-9a73-8e9d86caf178",
+      "title": "slow it down (feat. Ty Dolla $ign & Alex Isley)",
+      "artist": "Roddy Ricch, Alex Isley, Ty Dolla $ign",
+      "artists": [
+        "Roddy Ricch",
+        "Alex Isley",
+        "Ty Dolla $ign"
+      ],
+      "artist_ids": [
+        "79d9b124-a269-401a-9a8f-82b77cd0b1c0",
+        "ff884bc1-5e0e-4ced-b928-c7b40c33b1b8",
+        "d90b6b60-be8b-42a4-931a-aefc009ee7b5"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 54970,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4OB4lUX8h7QLBo1rfiWNht",
+      "artwork_url": "/api/artwork/523156a1-1d1b-4530-9a73-8e9d86caf178",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 31,
+      "isrc": "USAT22107938",
+      "_catalog_cached": true
+    },
+    {
+      "id": "59f1f831-446a-4d9e-b97e-aa71e9f4c93c",
+      "title": "Santa Claus Is Comin' to Town",
+      "artist": "The Ray Conniff Singers, Ray Conniff, Conniff Ray",
+      "artists": [
+        "The Ray Conniff Singers",
+        "Ray Conniff",
+        "Conniff Ray"
+      ],
+      "artist_ids": [
+        "800afd99-a699-4be2-8543-0ce403606857",
+        "00a7bfb8-fafc-48ec-b8fc-089500d963ee",
+        "244251b1-ca0c-4c59-8c37-07cf6f4eba08"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 146800,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3nJcrhXiWgfJyh6LXFcSD6",
+      "artwork_url": "/api/artwork/59f1f831-446a-4d9e-b97e-aa71e9f4c93c",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 41,
+      "isrc": "USSM19916436",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6a5339da-ac25-45f1-a93f-2348a91d6d80",
+      "title": "Still I Wait",
+      "artist": "Anna Leone",
+      "artists": [
+        "Anna Leone"
+      ],
+      "artist_ids": [
+        "cfcf4b22-d4d6-481e-be89-a0763bd38907"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 229866,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4JhIPAByniczJfLqJvqn9Y",
+      "artwork_url": "/api/artwork/6a5339da-ac25-45f1-a93f-2348a91d6d80",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 40,
+      "isrc": "FR10S2138904",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6cb0c7db-850b-4403-b3ba-79727b82d903",
+      "title": "I'm a Rover",
+      "artist": "Ye Vagabonds",
+      "artists": [
+        "Ye Vagabonds"
+      ],
+      "artist_ids": [
+        "9dad60b1-c69f-4ad0-b634-2743301ef8d7"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 213149,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3kBbCppa9HmG7Lko2CowEj",
+      "artwork_url": "/api/artwork/6cb0c7db-850b-4403-b3ba-79727b82d903",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 32,
+      "isrc": "GBCVZ2000107",
+      "_catalog_cached": true
+    },
+    {
+      "id": "77eb03ba-3a65-4c18-aa6d-517dcfaa022d",
+      "title": "Il me dit que je suis belle (acoustique)",
+      "artist": "ESTL",
+      "artists": [
+        "ESTL"
+      ],
+      "artist_ids": [
+        "c89ed3ac-5f19-4adc-a36b-d0c55577205f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 236690,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1io4hdWUtI7X5MZLojEf8I",
+      "artwork_url": "/api/artwork/77eb03ba-3a65-4c18-aa6d-517dcfaa022d",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 40,
+      "isrc": "TCAHA2341428",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7da476ad-eaa2-45be-a7c9-f6b3ade28b2e",
+      "title": "THIRTY THOUSAND",
+      "artist": "TREASURE SERIES",
+      "artists": [
+        "TREASURE SERIES"
+      ],
+      "artist_ids": [
+        "c206ce53-ede1-42a2-b767-c420ab475b22"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 264438,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2T4GbYHncpa00U2iogaejW",
+      "artwork_url": "/api/artwork/7da476ad-eaa2-45be-a7c9-f6b3ade28b2e",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 39,
+      "isrc": "GBLV62214698",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7fcc7399-178c-418e-a9ed-6a4aa1790ca3",
+      "title": "Bersatulah Indonesia (feat. Pidi Baiq)",
+      "artist": "The Panasdalam Bank, Pidi Baiq",
+      "artists": [
+        "The Panasdalam Bank",
+        "Pidi Baiq"
+      ],
+      "artist_ids": [
+        "7ef43489-c252-4229-841b-80c1e3d26a72",
+        "1cd5261d-1942-4827-abbb-64f58d4b75ef"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 113870,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/612vndmldGETfKULqKRZbA",
+      "artwork_url": "/api/artwork/7fcc7399-178c-418e-a9ed-6a4aa1790ca3",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 30,
+      "isrc": "IDAA21801581",
+      "_catalog_cached": true
+    },
+    {
+      "id": "83a1c1c0-c8a4-4423-88e7-62e5bb619ddf",
+      "title": "Ayos Lang",
+      "artist": "Siakol",
+      "artists": [
+        "Siakol"
+      ],
+      "artist_ids": [
+        "3ba1a802-4c8d-4ab5-b917-165c530e271b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 258906,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0RqYgpSayvpZAIcIv3mlYK",
+      "artwork_url": "/api/artwork/83a1c1c0-c8a4-4423-88e7-62e5bb619ddf",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 39,
+      "isrc": "PHA039800020",
+      "_catalog_cached": true
+    },
+    {
+      "id": "8e8a8c10-fe83-4f06-81fb-229349c3b5b0",
+      "title": "A Threat from Nether Years",
+      "artist": "Borislav Slavov",
+      "artists": [
+        "Borislav Slavov"
+      ],
+      "artist_ids": [
+        "dfc7dca6-1ac5-494a-82bd-9bd1e52a4d15"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 173373,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0aYbWstvduqCnAC1yZ0R4S",
+      "artwork_url": "/api/artwork/8e8a8c10-fe83-4f06-81fb-229349c3b5b0",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 39,
+      "isrc": "BGA472329219",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a8d38814-bedc-45ca-aae3-1b895931dd2e",
+      "title": "Louca Paixão",
+      "artist": "Exaltasamba",
+      "artists": [
+        "Exaltasamba"
+      ],
+      "artist_ids": [
+        "799246e1-fa88-4d0c-918e-8e04eb2dac14"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 236800,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/65QmcUwiTvzgVQuSCO1kLi",
+      "artwork_url": "/api/artwork/a8d38814-bedc-45ca-aae3-1b895931dd2e",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 42,
+      "isrc": "BREMI9600365",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c69adc82-253a-4edb-b2aa-4b8b73aaa5b7",
+      "title": "Love and Be Loved",
+      "artist": "Zenesoul, Aaron Ridge",
+      "artists": [
+        "Zenesoul",
+        "Aaron Ridge"
+      ],
+      "artist_ids": [
+        "8197012c-272f-4e4a-b76f-cb69f358074c",
+        "b42755df-f267-475e-a25d-24b556bdf9c5"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 207203,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7DPXIv3DSRxRB7N75HMrH8",
+      "artwork_url": "/api/artwork/c69adc82-253a-4edb-b2aa-4b8b73aaa5b7",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 31,
+      "isrc": "QZMEQ2032556",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c69b37c7-18ce-4727-8e85-d06167d71eed",
+      "title": "A Place In The Sun",
+      "artist": "Loopey, l'eupe",
+      "artists": [
+        "Loopey",
+        "l'eupe"
+      ],
+      "artist_ids": [
+        "941f995d-07ac-4087-8b3d-7e2a8eb9d151",
+        "b37a53bf-60cb-4452-b5a9-43f1bb80974e"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 221605,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1T2fFyi7E5USLmrqPPd4e6",
+      "artwork_url": "/api/artwork/c69b37c7-18ce-4727-8e85-d06167d71eed",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 41,
+      "isrc": "US3DF2501747",
+      "_catalog_cached": true
+    },
+    {
+      "id": "d03b9008-350d-4c59-b413-d32113efa666",
+      "title": "love kills",
+      "artist": "mehro",
+      "artists": [
+        "mehro"
+      ],
+      "artist_ids": [
+        "d68d4e54-44c5-4c45-b0c5-6a02691822d2"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 195897,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5hdBP3ux0rz9nWb6FEzHqD",
+      "artwork_url": "/api/artwork/d03b9008-350d-4c59-b413-d32113efa666",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 40,
+      "isrc": "USANG2226146",
+      "_catalog_cached": true
+    },
+    {
+      "id": "ef82abe7-9eaf-4004-8150-247bca754498",
+      "title": "Buti Ka Pa Ok Ka Na, Pt. 2",
+      "artist": "Still One, Vlync, Joshua Mari, Yhanzy",
+      "artists": [
+        "Still One",
+        "Vlync",
+        "Joshua Mari",
+        "Yhanzy"
+      ],
+      "artist_ids": [
+        "995b0012-dff5-4419-beff-0af8a757052c",
+        "190d0f8e-c8b3-4fa3-8930-babb4a46eef5",
+        "afdada40-3e3a-428e-b2e6-95c56d753f6d",
+        "51ac964d-d28b-4cdf-aee6-e58dbb1a9cd2"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 378044,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3Gc9x2fNo9ilQmcFwev6YR",
+      "artwork_url": "/api/artwork/ef82abe7-9eaf-4004-8150-247bca754498",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 37,
+      "isrc": "FRX452176224",
+      "_catalog_cached": true
+    },
+    {
+      "id": "f05a5519-2e52-42c7-8470-b4fc87a2d6e5",
+      "title": "5 Years",
+      "artist": "ZUHAIR",
+      "artists": [
+        "ZUHAIR"
+      ],
+      "artist_ids": [
+        "b32e155d-5605-46e4-a1bb-d8d71831ef4f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 240000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0vlTi7LEmRU8a0HUE7l3jB",
+      "artwork_url": "/api/artwork/f05a5519-2e52-42c7-8470-b4fc87a2d6e5",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 37,
+      "isrc": "QZTB92259224",
+      "_catalog_cached": true
+    },
+    {
+      "id": "654a7685-4c53-48c6-beb1-ab6d6dc0598a",
+      "title": "Put Your Records On",
+      "artist": "Corinne Bailey Rae",
+      "artists": [
+        "Corinne Bailey Rae"
+      ],
+      "artist_ids": [
+        "f8d48aaa-6ba8-4a45-9262-d9a7ec1f056a"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 215360,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2nGFzvICaeEWjIrBrL2RAx",
+      "artwork_url": "/api/artwork/654a7685-4c53-48c6-beb1-ab6d6dc0598a",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.511,
+        "valence": 0.542,
+        "acousticness": 0.167,
+        "danceability": 0.739,
+        "tempo": 96.038,
+        "instrumentalness": 1.34e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 77,
+      "isrc": "GBAYE0501671",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3d14f9ff-146f-4fc5-ab44-1c2c976ff130",
+      "title": "Space Song",
+      "artist": "Beach House",
+      "artists": [
+        "Beach House"
+      ],
+      "artist_ids": [
+        "1031a17b-0d30-423c-85e4-2c18e8aa424d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 320466,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1ujxjsoNvh4XgS2fUNwkZ2",
+      "artwork_url": "/api/artwork/3d14f9ff-146f-4fc5-ab44-1c2c976ff130",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.793,
+        "valence": 0.625,
+        "acousticness": 0.221,
+        "danceability": 0.509,
+        "tempo": 147.065,
+        "instrumentalness": 0.127
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 72,
+      "isrc": "USSUB1512203",
+      "_catalog_cached": true
+    },
+    {
+      "id": "01843df1-e6dd-4c5b-89b4-f2a09ec03938",
+      "title": "Golden Sparrow (From \"Nilavuku En Mel Ennadi Kobam\")",
+      "artist": "G. V. Prakash, Arivu, Dhanush, Sublahshini",
+      "artists": [
+        "G. V. Prakash",
+        "Arivu",
+        "Dhanush",
+        "Sublahshini"
+      ],
+      "artist_ids": [
+        "91ef8b5b-e825-4072-98b5-0bdb89b030ae",
+        "8014a9a0-02ee-4c37-921c-e251d311e4ad",
+        "f7b85802-e620-49e9-a9e2-49fddf1dbcea",
+        "9650e1c2-e6cb-411b-8304-e08717eab3a1"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 230400,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5GENwU66wYztXVqEOLubyF",
+      "artwork_url": "/api/artwork/01843df1-e6dd-4c5b-89b4-f2a09ec03938",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.85,
+        "valence": 0.777,
+        "acousticness": 0.322,
+        "danceability": 0.92,
+        "tempo": 112.499,
+        "instrumentalness": 0.00242
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 57,
+      "isrc": "IND292217347",
+      "_catalog_cached": true
+    },
+    {
+      "id": "15acc7e1-5f62-4225-9017-5579e303aa1c",
+      "title": "Fishing Line",
+      "artist": "Max McNown",
+      "artists": [
+        "Max McNown"
+      ],
+      "artist_ids": [
+        "626df93a-acc8-4154-a334-6be5bfe95db8"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 139633,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0nVHh17GHAJBQUFJb6yFOA",
+      "artwork_url": "/api/artwork/15acc7e1-5f62-4225-9017-5579e303aa1c",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.658,
+        "valence": 0.527,
+        "acousticness": 0.169,
+        "danceability": 0.568,
+        "tempo": 105.057,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 54,
+      "isrc": "QMGVJ2400129",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1af06b32-be62-4f2b-9247-4f78b8e52e7f",
+      "title": "California Dreamin'",
+      "artist": "Sia",
+      "artists": [
+        "Sia"
+      ],
+      "artist_ids": [
+        "e3e411cc-44f9-40e5-9a21-a53d65f0dbda"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 216146,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1QzIPFcpaapCryW5wRsgU4",
+      "artwork_url": "/api/artwork/1af06b32-be62-4f2b-9247-4f78b8e52e7f",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.635,
+        "valence": 0.294,
+        "acousticness": 0.275,
+        "danceability": 0.291,
+        "tempo": 111.852,
+        "instrumentalness": 2.69e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 57,
+      "isrc": "USRC11500721",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1c99099f-9ba4-43c9-8f6e-2fb4a71cac0b",
+      "title": "I Wanna Go",
+      "artist": "Britney Spears",
+      "artists": [
+        "Britney Spears"
+      ],
+      "artist_ids": [
+        "09a04000-b2e2-4b9b-8d08-646893afad27"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 210266,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5cCAZS9VhLGEDV4NCfieeg",
+      "artwork_url": "/api/artwork/1c99099f-9ba4-43c9-8f6e-2fb4a71cac0b",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.546,
+        "valence": 0.787,
+        "acousticness": 0.00379,
+        "danceability": 0.696,
+        "tempo": 130.002,
+        "instrumentalness": 3.8e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 66,
+      "isrc": "USJI11100095",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1e58f333-1bac-41b5-915a-796ccb1a6fcc",
+      "title": "DROGA LETAL (Live) - Spotify Live Room",
+      "artist": "Junior H",
+      "artists": [
+        "Junior H"
+      ],
+      "artist_ids": [
+        "a91f325a-094d-4643-aacf-48be47a50fae"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 214521,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2dcU6QzHaKgZG36mKQpzFV",
+      "artwork_url": "/api/artwork/1e58f333-1bac-41b5-915a-796ccb1a6fcc",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.751,
+        "valence": 0.811,
+        "acousticness": 0.5,
+        "danceability": 0.703,
+        "tempo": 126.059,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 65,
+      "isrc": "QZ9QQ2600125",
+      "_catalog_cached": true
+    },
+    {
+      "id": "2abfa3de-0d2f-4cfe-be63-3c2c737247d4",
+      "title": "Leave The Door Open",
+      "artist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "artists": [
+        "Bruno Mars",
+        "Anderson .Paak",
+        "Silk Sonic"
+      ],
+      "artist_ids": [
+        "a46a685c-dfd6-48b8-811c-1dd953622918",
+        "ea13c0ea-5574-4b3a-af6c-9512669f4aa8",
+        "45b3d8c3-41c9-417f-9b07-f1a731674383"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 242096,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/02VBYrHfVwfEWXk5DXyf0T",
+      "artwork_url": "/api/artwork/2abfa3de-0d2f-4cfe-be63-3c2c737247d4",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.616,
+        "valence": 0.719,
+        "acousticness": 0.182,
+        "danceability": 0.586,
+        "tempo": 148.088,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 77,
+      "isrc": "USAT22100906",
+      "_catalog_cached": true
+    },
+    {
+      "id": "317458d1-3320-46c4-a28f-9b7a223be32c",
+      "title": "Corpo e Canção - Club Mix",
+      "artist": "Antdot, Maz, Letícia Fialho",
+      "artists": [
+        "Antdot",
+        "Maz",
+        "Letícia Fialho"
+      ],
+      "artist_ids": [
+        "710f888a-422c-4d58-bd67-3fed9b629a0b",
+        "d12db020-65b7-4c4c-88ed-09b6c323eff1",
+        "8e023276-4fc4-4199-ad72-7c695eaec57d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 275409,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0fdnuaaMLkAJb3czxnwKxh",
+      "artwork_url": "/api/artwork/317458d1-3320-46c4-a28f-9b7a223be32c",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.794,
+        "valence": 0.191,
+        "acousticness": 0.00456,
+        "danceability": 0.639,
+        "tempo": 121.995,
+        "instrumentalness": 0.522
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 63,
+      "isrc": "BX0BA2400009",
+      "_catalog_cached": true
+    },
+    {
+      "id": "39e60ce7-d191-47b7-9147-d8a879e5501f",
+      "title": "Closer",
+      "artist": "Ne-Yo",
+      "artists": [
+        "Ne-Yo"
+      ],
+      "artist_ids": [
+        "bdca97a1-b4ef-4f16-b8a2-ccce1ac34ccb"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 234360,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2XbfY2O2v3xwedUJ0J2kkr",
+      "artwork_url": "/api/artwork/39e60ce7-d191-47b7-9147-d8a879e5501f",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.754,
+        "valence": 0.59,
+        "acousticness": 0.028,
+        "danceability": 0.711,
+        "tempo": 126.05,
+        "instrumentalness": 2.96e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 65,
+      "isrc": "USUM70809378",
+      "_catalog_cached": true
+    },
+    {
+      "id": "46624fbe-e844-4913-8a02-1ffd59d250d5",
+      "title": "DAMME 'NA MANO",
+      "artist": "Tony Effe",
+      "artists": [
+        "Tony Effe"
+      ],
+      "artist_ids": [
+        "61431db5-9cdc-4cfc-918d-6d13ebc00580"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 178571,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3hjG2x6wWyJ84ue7GESTVR",
+      "artwork_url": "/api/artwork/46624fbe-e844-4913-8a02-1ffd59d250d5",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.676,
+        "valence": 0.423,
+        "acousticness": 0.426,
+        "danceability": 0.71,
+        "tempo": 125.966,
+        "instrumentalness": 0.000147
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 64,
+      "isrc": "ITUM72500021",
+      "_catalog_cached": true
+    },
+    {
+      "id": "5c6a3fd5-f9df-4b5c-a29d-4f61e3c17442",
+      "title": "WE PRAY",
+      "artist": "Coldplay, Little Simz, Burna Boy, Elyanna, TINI",
+      "artists": [
+        "Coldplay",
+        "Little Simz",
+        "Burna Boy",
+        "Elyanna",
+        "TINI"
+      ],
+      "artist_ids": [
+        "3a0134b8-a22d-42c3-88e7-005de23f35c7",
+        "d7f846c7-8ed2-43e7-89df-7753fcc90503",
+        "291ca085-dd57-42e4-93a5-f05f17a16e66",
+        "cf27bd73-726d-4413-9375-7455a121506f",
+        "fe39caff-baa7-474a-95d4-638d8876c2eb"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 233406,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6xX6zmaXeKzB4u9TiM1XgU",
+      "artwork_url": "/api/artwork/5c6a3fd5-f9df-4b5c-a29d-4f61e3c17442",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 70,
+      "isrc": "GBAYE2400890",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6372bac1-daea-4229-9f35-a64e7b0f3d04",
+      "title": "Different (with 42 Dugg)",
+      "artist": "Lil Tjay, 42 Dugg",
+      "artists": [
+        "Lil Tjay",
+        "42 Dugg"
+      ],
+      "artist_ids": [
+        "f044bb09-e1b5-4f4a-864f-cf4a2c540e81",
+        "17fffb68-f049-42f8-aa8b-e23f285d818c"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 178359,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3CXFeHHhNvwHsgAMdnPCve",
+      "artwork_url": "/api/artwork/6372bac1-daea-4229-9f35-a64e7b0f3d04",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 63,
+      "isrc": "US38Y2526270",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6f7d7557-91cc-4b68-8cfe-f9f34d60f8bc",
+      "title": "Tresno Tekan Mati New Version - Remastered 2023",
+      "artist": "NDX A.K.A.",
+      "artists": [
+        "NDX A.K.A."
+      ],
+      "artist_ids": [
+        "6583ab3d-370a-45af-b725-d30df2b8c45a"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 271038,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5JJ6JB7fKygWoKAcBZKxNo",
+      "artwork_url": "/api/artwork/6f7d7557-91cc-4b68-8cfe-f9f34d60f8bc",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 73,
+      "isrc": "GXBAV2393428",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7d56e1ea-57fd-45f4-92e2-3728bf53f82a",
+      "title": "Heavy Metal Love",
+      "artist": "twocolors",
+      "artists": [
+        "twocolors"
+      ],
+      "artist_ids": [
+        "eb0f4586-2240-4d7f-bd05-9b3044c796d4"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 132000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/07VcTAooOBP8hIluuUS5xr",
+      "artwork_url": "/api/artwork/7d56e1ea-57fd-45f4-92e2-3728bf53f82a",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 65,
+      "isrc": "DEUM72203320",
+      "_catalog_cached": true
+    },
+    {
+      "id": "82c6fda8-1063-4317-855f-740ba0778a0c",
+      "title": "I Can't Make You Love Me",
+      "artist": "Teddy Swims",
+      "artists": [
+        "Teddy Swims"
+      ],
+      "artist_ids": [
+        "a1007e76-877e-464d-a431-205cfafe625b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 236000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6NqAWmbOYL2P2wEXcFUIUF",
+      "artwork_url": "/api/artwork/82c6fda8-1063-4317-855f-740ba0778a0c",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "QZHN61922087",
+      "_catalog_cached": true
+    },
+    {
+      "id": "848752ea-1d4d-452f-a3eb-52ea48f20e82",
+      "title": "KISINAN 2",
+      "artist": "Masdddho",
+      "artists": [
+        "Masdddho"
+      ],
+      "artist_ids": [
+        "74e91fed-d4af-4cac-bdd9-03ee0784fbba"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 232440,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/69xt31HhLvo0foFpM6iaaJ",
+      "artwork_url": "/api/artwork/848752ea-1d4d-452f-a3eb-52ea48f20e82",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 64,
+      "isrc": "DGA0H2318396",
+      "_catalog_cached": true
+    },
+    {
+      "id": "8b5f2489-5f6b-4577-a2b1-7d462899d5f5",
+      "title": "PIXELATED KISSES",
+      "artist": "Joji",
+      "artists": [
+        "Joji"
+      ],
+      "artist_ids": [
+        "928888bb-1d98-4765-a6cb-5134820b535b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 110430,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7qKoJTEj8OAmnS3TevWAVv",
+      "artwork_url": "/api/artwork/8b5f2489-5f6b-4577-a2b1-7d462899d5f5",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 64,
+      "isrc": "USA2P2543412",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a5c30c5c-6aca-4923-b6f1-3773c64d06c2",
+      "title": "First Last Time",
+      "artist": "Deeps",
+      "artists": [
+        "Deeps"
+      ],
+      "artist_ids": [
+        "99ab1da6-eb97-4854-b463-6e479352e5c8"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 183755,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5gFYe6ngpSJe0fH7snUMfe",
+      "artwork_url": "/api/artwork/a5c30c5c-6aca-4923-b6f1-3773c64d06c2",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "GBMA22353383",
+      "_catalog_cached": true
+    },
+    {
+      "id": "d06eab28-0bdc-41b0-b257-b957e40a721f",
+      "title": "NI BIEN NI MAL",
+      "artist": "Bad Bunny",
+      "artists": [
+        "Bad Bunny"
+      ],
+      "artist_ids": [
+        "eb33e89c-4cfc-4d89-93eb-da50024b024c"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 236215,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/278kSqsZIiYp8p3QjYAqa8",
+      "artwork_url": "/api/artwork/d06eab28-0bdc-41b0-b257-b957e40a721f",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 65,
+      "isrc": "QM7281884659",
+      "_catalog_cached": true
+    },
+    {
+      "id": "d35173dc-f3e2-4d5f-8bbd-b8859187a580",
+      "title": "BB",
+      "artist": "BUS",
+      "artists": [
+        "BUS"
+      ],
+      "artist_ids": [
+        "b1e8813d-2428-439f-9106-62551c4248ac"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 212211,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/64qJUpatIimaU56Wk7Fk0B",
+      "artwork_url": "/api/artwork/d35173dc-f3e2-4d5f-8bbd-b8859187a580",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 57,
+      "isrc": "TH2DY2500647",
+      "_catalog_cached": true
+    },
+    {
+      "id": "e56bdb0a-261e-4fdf-b8ee-12d6a803889b",
+      "title": "Somebody’s Problem",
+      "artist": "Morgan Wallen",
+      "artists": [
+        "Morgan Wallen"
+      ],
+      "artist_ids": [
+        "503cb82a-51c5-48e4-98dc-6c1abf1129f8"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 161773,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/42lqBjPYlmL1EXpMDXvhSN",
+      "artwork_url": "/api/artwork/e56bdb0a-261e-4fdf-b8ee-12d6a803889b",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 70,
+      "isrc": "USUG12004195",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6b0e2866-2269-4ced-9d75-ca7a7e268707",
+      "title": "プラスティック・ラブ",
+      "artist": "Mariya Takeuchi",
+      "artists": [
+        "Mariya Takeuchi"
+      ],
+      "artist_ids": [
+        "f61b13ac-6b5d-4ccc-be81-38f2ba02b47d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 294346,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1Z1fN0KFNu0aG2EpbBVwvN",
+      "artwork_url": "/api/artwork/6b0e2866-2269-4ced-9d75-ca7a7e268707",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.875,
+        "valence": 0.85,
+        "acousticness": 0.0428,
+        "danceability": 0.692,
+        "tempo": 102.256,
+        "instrumentalness": 0.00137
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "JP",
+          "basis": "ai-regional-suggestion",
+          "artist": "竹内まりや",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 43,
+      "isrc": "JPAM08401200",
+      "_catalog_cached": true
+    },
+    {
+      "id": "ea7e87b4-2d8d-46ec-81f8-27294b77af27",
+      "title": "Mayonaka no Door / Stay With Me",
+      "artist": "Miki Matsubara",
+      "artists": [
+        "Miki Matsubara"
+      ],
+      "artist_ids": [
+        "2b17be93-deb2-4ad4-81fe-fd6944047202"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 312293,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2BHj31ufdEqVK5CkYDp9mA",
+      "artwork_url": "/api/artwork/ea7e87b4-2d8d-46ec-81f8-27294b77af27",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.747,
+        "valence": 0.792,
+        "acousticness": 0.176,
+        "danceability": 0.658,
+        "tempo": 108.259,
+        "instrumentalness": 8.49e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "JP",
+          "basis": "ai-regional-suggestion",
+          "artist": "松原みき",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 73,
+      "isrc": "JPPC07950030",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a3a8b1f6-7e5a-4203-b8d0-9d77dbe21d77",
+      "title": "輪舞曲（ロンド）",
+      "artist": "くるり, Yumi Matsutoya",
+      "artists": [
+        "くるり",
+        "Yumi Matsutoya"
+      ],
+      "artist_ids": [
+        "cd3cad63-52ef-4e60-a5ee-ab4794ca3a1e",
+        "61d7a5f1-d71b-4935-a595-0db1d3cdc1e5"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 251693,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1cD0IsbE0M80rLr9164wym",
+      "artwork_url": "/api/artwork/a3a8b1f6-7e5a-4203-b8d0-9d77dbe21d77",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.603,
+        "valence": 0.597,
+        "acousticness": 0.209,
+        "danceability": 0.595,
+        "tempo": 101.003,
+        "instrumentalness": 4.53e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "JP",
+          "basis": "ai-regional-suggestion",
+          "artist": "くるり",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 29,
+      "isrc": "JPPO02304196",
+      "_catalog_cached": true
+    },
+    {
+      "id": "1ad779d3-1cc2-4eb1-9eb6-2dc98bc3d83b",
+      "title": "花束を君に",
+      "artist": "Hikaru Utada",
+      "artists": [
+        "Hikaru Utada"
+      ],
+      "artist_ids": [
+        "843444a4-9f48-41f0-b97d-a998c2a3f505"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 278240,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/31yv1hR9gw1WSEmtqsaZbD",
+      "artwork_url": "/api/artwork/1ad779d3-1cc2-4eb1-9eb6-2dc98bc3d83b",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.539,
+        "valence": 0.358,
+        "acousticness": 0.538,
+        "danceability": 0.521,
+        "tempo": 81.979,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "JP",
+          "basis": "ai-regional-suggestion",
+          "artist": "宇多田ヒカル",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 59,
+      "isrc": "JPPO01615591",
+      "_catalog_cached": true
+    },
+    {
+      "id": "301d71d0-03e0-448b-82ee-9a19a6146087",
+      "title": "Barabara",
+      "artist": "Gen Hoshino",
+      "artists": [
+        "Gen Hoshino"
+      ],
+      "artist_ids": [
+        "878d48d9-7088-409c-9e65-8d469eeb628a"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 202184,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0WZsiLJt3fahbqEA04j2Qv",
+      "artwork_url": "/api/artwork/301d71d0-03e0-448b-82ee-9a19a6146087",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.249,
+        "valence": 0.57,
+        "acousticness": 0.885,
+        "danceability": 0.715,
+        "tempo": 91.991,
+        "instrumentalness": 1.01e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "JP",
+          "basis": "ai-regional-suggestion",
+          "artist": "星野源",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 30,
+      "isrc": "JPVI01012050",
+      "_catalog_cached": true
+    },
+    {
+      "id": "84d93d2e-3100-41ee-832a-d09e615219c1",
+      "title": "All My Candles",
+      "artist": "Men I Trust",
+      "artists": [
+        "Men I Trust"
+      ],
+      "artist_ids": [
+        "b3951fd6-5861-4be0-817b-4c99f348d179"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 169225,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/11HRSkKS5nDZB0921Kwne1",
+      "artwork_url": "/api/artwork/84d93d2e-3100-41ee-832a-d09e615219c1",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.124,
+        "valence": 0.609,
+        "acousticness": 0.933,
+        "danceability": 0.803,
+        "tempo": 142.043,
+        "instrumentalness": 0.0989
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 60,
+      "isrc": "QZHNA2500237",
+      "_catalog_cached": true
+    },
+    {
+      "id": "0767bc20-fc7e-463f-85d5-d020191c2dea",
+      "title": "These Nights",
+      "artist": "Matt Simons, Deepend",
+      "artists": [
+        "Matt Simons",
+        "Deepend"
+      ],
+      "artist_ids": [
+        "a706b175-c7ff-4942-93a7-4289e67a42b2",
+        "5087e717-4c6e-49d1-b054-bf7fe172f771"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 177405,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5769eZb8t1ufXgk2Iq5ZMZ",
+      "artwork_url": "/api/artwork/0767bc20-fc7e-463f-85d5-d020191c2dea",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.614,
+        "valence": 0.399,
+        "acousticness": 0.532,
+        "danceability": 0.741,
+        "tempo": 104.989,
+        "instrumentalness": 7.88e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 50,
+      "isrc": "DEA812500053",
+      "_catalog_cached": true
+    },
+    {
+      "id": "0e5b8a48-bd17-4370-bd90-69c994315cfe",
+      "title": "Sharpness",
+      "artist": "Jamie Woon",
+      "artists": [
+        "Jamie Woon"
+      ],
+      "artist_ids": [
+        "bba6faa7-6147-408c-a408-279b85a6cc7c"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 207133,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2dk5HQv2V6hEVeGGlPvCFA",
+      "artwork_url": "/api/artwork/0e5b8a48-bd17-4370-bd90-69c994315cfe",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.583,
+        "valence": 0.666,
+        "acousticness": 0.259,
+        "danceability": 0.849,
+        "tempo": 98.011,
+        "instrumentalness": 0.167
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 47,
+      "isrc": "GBUM71504053",
+      "_catalog_cached": true
+    },
+    {
+      "id": "233e6f13-ceec-428d-9d24-4770e9b47a1b",
+      "title": "Silent Ride",
+      "artist": "WESTSIDE BOOGIE",
+      "artists": [
+        "WESTSIDE BOOGIE"
+      ],
+      "artist_ids": [
+        "f1902e1f-1ff9-49c4-9c32-6ea9142d5277"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 170506,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3UebVboi5nMHLgja4UrZaG",
+      "artwork_url": "/api/artwork/233e6f13-ceec-428d-9d24-4770e9b47a1b",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.619,
+        "valence": 0.309,
+        "acousticness": 0.333,
+        "danceability": 0.676,
+        "tempo": 96.045,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 46,
+      "isrc": "USUM71819448",
+      "_catalog_cached": true
+    },
+    {
+      "id": "2b49d35c-2970-4ff5-87e2-b117de4bd746",
+      "title": "Te Olvidaré En Silencio",
+      "artist": "Lira, The La Planta, Pushi",
+      "artists": [
+        "Lira",
+        "The La Planta",
+        "Pushi"
+      ],
+      "artist_ids": [
+        "61a8324d-e77f-4a28-a06e-0d5b4d895ad3",
+        "72470fa6-cc31-49ef-a283-bdce672f2efe",
+        "fec5abc6-9b35-477f-8968-dd52efbd2c7d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 132527,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1tKS4yb4SDBqGAIbYaJ3JT",
+      "artwork_url": "/api/artwork/2b49d35c-2970-4ff5-87e2-b117de4bd746",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.589,
+        "valence": 0.797,
+        "acousticness": 0.321,
+        "danceability": 0.503,
+        "tempo": 91.183,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 44,
+      "isrc": "BK4DA2413155",
+      "_catalog_cached": true
+    },
+    {
+      "id": "2ba23dfd-02da-41d1-aad4-e4b2bb32ab12",
+      "title": "Code",
+      "artist": "Samara",
+      "artists": [
+        "Samara"
+      ],
+      "artist_ids": [
+        "6273eadc-1a89-4fa4-83ee-19dd5dbacf07"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 317369,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0d5YwSiku1n4441qrPdYXl",
+      "artwork_url": "/api/artwork/2ba23dfd-02da-41d1-aad4-e4b2bb32ab12",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 46,
+      "isrc": "TNA0E2300272",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3796dbc6-dd1f-4020-99e3-5bea9e8dbf6d",
+      "title": "Araw Gabi",
+      "artist": "Khel Pangilinan",
+      "artists": [
+        "Khel Pangilinan"
+      ],
+      "artist_ids": [
+        "804384cc-790b-45b8-a071-e7d36bef6159"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 188250,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/25Oz8GhoY2uoUD3i58QTbU",
+      "artwork_url": "/api/artwork/3796dbc6-dd1f-4020-99e3-5bea9e8dbf6d",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 56,
+      "isrc": "QZZ7K2445274",
+      "_catalog_cached": true
+    },
+    {
+      "id": "38a84848-63f1-48f7-9983-1d53cc6b74c8",
+      "title": "Right Place, Right Time",
+      "artist": "Muscadine Bloodline",
+      "artists": [
+        "Muscadine Bloodline"
+      ],
+      "artist_ids": [
+        "575b1445-e3b0-416c-839a-3d82310e9178"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 179653,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/119xjH6QI5HFvL431aQ2wd",
+      "artwork_url": "/api/artwork/38a84848-63f1-48f7-9983-1d53cc6b74c8",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "QZZ222500026",
+      "_catalog_cached": true
+    },
+    {
+      "id": "46fd6b7e-468e-44f8-8e31-9b37dcfc467f",
+      "title": "Marianne og Henrik",
+      "artist": "Sofie1998",
+      "artists": [
+        "Sofie1998"
+      ],
+      "artist_ids": [
+        "33d69862-f44f-4e09-908b-fd2262e68670"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 180664,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0awHR3yreICeQbqZmSfGVw",
+      "artwork_url": "/api/artwork/46fd6b7e-468e-44f8-8e31-9b37dcfc467f",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 45,
+      "isrc": "DK2DY2400442",
+      "_catalog_cached": true
+    },
+    {
+      "id": "53ace705-a9fd-4467-9c83-811c6212fe58",
+      "title": "終於了解自由",
+      "artist": "Eric Chou",
+      "artists": [
+        "Eric Chou"
+      ],
+      "artist_ids": [
+        "5acd840f-337e-4335-a45b-7ad6b4749a3a"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 316933,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2I2HOtNA0wk5UvFcg2BzCy",
+      "artwork_url": "/api/artwork/53ace705-a9fd-4467-9c83-811c6212fe58",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 51,
+      "isrc": "TWA471901005",
+      "_catalog_cached": true
+    },
+    {
+      "id": "66f27684-94ba-41cf-9bab-afe858fa30a2",
+      "title": "Längesen (feat. Veronica Maggio) - Kyaal Remix",
+      "artist": "Petter, Veronica Maggio, Kyaal",
+      "artists": [
+        "Petter",
+        "Veronica Maggio",
+        "Kyaal"
+      ],
+      "artist_ids": [
+        "d1955f9b-cfe5-42bf-ae55-b1c0bc6b0a76",
+        "3edfe724-0ca2-4fbe-bc64-9abed00166c3",
+        "8bef41f4-d3e5-4701-8b0b-59cae490ac63"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 255106,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6x5RzkzGxbLnpXw3ySyJOx",
+      "artwork_url": "/api/artwork/66f27684-94ba-41cf-9bab-afe858fa30a2",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 45,
+      "isrc": "SEUM71100549",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6fcf2e60-3bcd-4376-b43f-3768d71a8599",
+      "title": "Pe$Os",
+      "artist": "Boobie Lootaveli, Pouya",
+      "artists": [
+        "Boobie Lootaveli",
+        "Pouya"
+      ],
+      "artist_ids": [
+        "fc31f263-5f50-4e45-ad9d-3afa13e1b901",
+        "9d2b88dc-80fd-4d1b-98a7-d1d4b78b6f36"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 153560,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5F7za17x4GN9Y6BpUbxD3f",
+      "artwork_url": "/api/artwork/6fcf2e60-3bcd-4376-b43f-3768d71a8599",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "USUYG1541738",
+      "_catalog_cached": true
+    },
+    {
+      "id": "777583d1-083f-433a-ad0e-cc097b65348b",
+      "title": "Feel Like I Do",
+      "artist": "Disclosure, Al Green",
+      "artists": [
+        "Disclosure",
+        "Al Green"
+      ],
+      "artist_ids": [
+        "7fbb2399-91b0-43fd-911f-944b22753adb",
+        "3030113a-06d2-4354-ac37-1055f1b897e1"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 195136,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/663E41fUIDEnzN7xTnFLT0",
+      "artwork_url": "/api/artwork/777583d1-083f-433a-ad0e-cc097b65348b",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 51,
+      "isrc": "GBUM71603094",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7bb4afc3-26cf-400e-8967-eafb7a63554f",
+      "title": "Lioma Se Gremo",
+      "artist": "Padelis Padelidis, Pantelis Pantelidis",
+      "artists": [
+        "Padelis Padelidis",
+        "Pantelis Pantelidis"
+      ],
+      "artist_ids": [
+        "eb36feb5-3293-4e4c-9765-3bbf51a783d8",
+        "0e4973ff-74dc-451e-8351-dcb612fd67d8"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 209786,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5AkFj1SDc22DKJoHADNsnS",
+      "artwork_url": "/api/artwork/7bb4afc3-26cf-400e-8967-eafb7a63554f",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "GRE011200519",
+      "_catalog_cached": true
+    },
+    {
+      "id": "880ad089-0884-4b5c-9ddd-ca02b26d9276",
+      "title": "Un Amor De Locos",
+      "artist": "Cano, Los del Control",
+      "artists": [
+        "Cano",
+        "Los del Control"
+      ],
+      "artist_ids": [
+        "8ca4333a-ae6d-46fe-8a7e-68651da9e212",
+        "94f26dea-bdba-4d27-8773-7e695b5231d5"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 197059,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0KngGwsqYzLisleU46WuLH",
+      "artwork_url": "/api/artwork/880ad089-0884-4b5c-9ddd-ca02b26d9276",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 46,
+      "isrc": "ES5152200487",
+      "_catalog_cached": true
+    },
+    {
+      "id": "9bbe8753-3d95-40a6-8719-5c4d8e440f4a",
+      "title": "Tie a Yellow Ribbon Round the Ole Oak Tree (feat. Tony Orlando)",
+      "artist": "Tony Orlando & Dawn, Tony Orlando",
+      "artists": [
+        "Tony Orlando & Dawn",
+        "Tony Orlando"
+      ],
+      "artist_ids": [
+        "5e36bfc7-dfac-4027-b0ab-2f665128a26a",
+        "adde1320-79f5-42fd-aadc-2c1501b13c49"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 207360,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2CycawdBZIDL2cxtjhfztA",
+      "artwork_url": "/api/artwork/9bbe8753-3d95-40a6-8719-5c4d8e440f4a",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 42,
+      "isrc": "USAR17500007",
+      "_catalog_cached": true
+    },
+    {
+      "id": "a878ffdf-aee2-4746-a0de-7a7070fb398b",
+      "title": "Déjate Querer",
+      "artist": "Sous-Sol, Vannia",
+      "artists": [
+        "Sous-Sol",
+        "Vannia"
+      ],
+      "artist_ids": [
+        "b75422f7-e20b-442e-8d65-4fe6b40bcdda",
+        "742e5ab9-a597-40ee-a2ed-0a88a6d45765"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 137836,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/34hD5r9KmcRL9SExfJ1pvR",
+      "artwork_url": "/api/artwork/a878ffdf-aee2-4746-a0de-7a7070fb398b",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "QZES81873797",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c001ed28-d22a-48b7-ba88-1cd4e4008f34",
+      "title": "Katakan Saja",
+      "artist": "Kahitna",
+      "artists": [
+        "Kahitna"
+      ],
+      "artist_ids": [
+        "fd38fc98-48fd-4347-b9b9-7fd419460e4d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 245760,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3NCo1l9sZ78PNJLRcoAt2y",
+      "artwork_url": "/api/artwork/c001ed28-d22a-48b7-ba88-1cd4e4008f34",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 42,
+      "isrc": "IDA181103860",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c3efdfa2-1651-4d0c-9359-5cedf234a8cc",
+      "title": "Lady Love Me (One More Time)",
+      "artist": "George Benson",
+      "artists": [
+        "George Benson"
+      ],
+      "artist_ids": [
+        "67b69524-2741-467d-a44c-348484d76882"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 240279,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/52QRIheaefNCUA4HdEGpAo",
+      "artwork_url": "/api/artwork/c3efdfa2-1651-4d0c-9359-5cedf234a8cc",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "USWB19900137",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c97442f0-3736-4036-b653-04a539bd2587",
+      "title": "Si Tu Cama Hablara",
+      "artist": "Samuel G, Liderj",
+      "artists": [
+        "Samuel G",
+        "Liderj"
+      ],
+      "artist_ids": [
+        "016fb61b-86c9-46f8-b743-303247eef9d4",
+        "5cdec133-48be-46c9-81b5-2b203be6f6bb"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 174156,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/57UCY4vBSKOsPPuqTc1w46",
+      "artwork_url": "/api/artwork/c97442f0-3736-4036-b653-04a539bd2587",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 48,
+      "isrc": "BK4DA2326217",
+      "_catalog_cached": true
+    },
+    {
+      "id": "d5409656-4ed1-4fa9-970a-1eeb786113e5",
+      "title": "Ocean",
+      "artist": "Lady A",
+      "artists": [
+        "Lady A"
+      ],
+      "artist_ids": [
+        "c2962dbc-94a5-4853-9760-f89a0a6b6631"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 210113,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5G6Nf4Ytk3dzxnhfP2AhKR",
+      "artwork_url": "/api/artwork/d5409656-4ed1-4fa9-970a-1eeb786113e5",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 47,
+      "isrc": "QM3E21914029",
+      "_catalog_cached": true
+    },
+    {
+      "id": "d5e3255a-1d21-41fc-bf00-6633b397da1a",
+      "title": "Don't Waste My Time",
+      "artist": "Victor Lundberg",
+      "artists": [
+        "Victor Lundberg"
+      ],
+      "artist_ids": [
+        "efd6751d-f3d2-4a2c-af4e-13a4af08241d"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 194789,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3vvDJi0Hv3A9N0xyHYFIa5",
+      "artwork_url": "/api/artwork/d5e3255a-1d21-41fc-bf00-6633b397da1a",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 45,
+      "isrc": "SE5Q52002054",
+      "_catalog_cached": true
+    },
+    {
+      "id": "e3e54275-9fa0-4196-a133-9307811c9ee7",
+      "title": "Chan Kitthan",
+      "artist": "Ayushmann Khurrana, Rochak Kohli",
+      "artists": [
+        "Ayushmann Khurrana",
+        "Rochak Kohli"
+      ],
+      "artist_ids": [
+        "85535966-a920-44c9-a2d8-5d46bdccc4a2",
+        "18d4c689-31ce-4ba7-ae1d-80260d7d7e1a"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 269351,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/39es2uqzKE5p6dwL6OjAZh",
+      "artwork_url": "/api/artwork/e3e54275-9fa0-4196-a133-9307811c9ee7",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 46,
+      "isrc": "INS181801472",
+      "_catalog_cached": true
+    },
+    {
+      "id": "e54d8e2a-a3c9-4178-8331-b27ec2405b7b",
+      "title": "Zaalima",
+      "artist": "Abdul Hannan, Hasan Raheem, Shahmeer Raza Khan",
+      "artists": [
+        "Abdul Hannan",
+        "Hasan Raheem",
+        "Shahmeer Raza Khan"
+      ],
+      "artist_ids": [
+        "8d01d366-f9eb-44b9-9f78-fe5029e33c01",
+        "e6f8294e-c4b6-4629-9bfe-7e4ab473cfb8",
+        "931b07ca-d8f5-4b17-bc9e-7854b367b498"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 182222,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0U8xGuKNtRz2PWVGaLjJ8V",
+      "artwork_url": "/api/artwork/e54d8e2a-a3c9-4178-8331-b27ec2405b7b",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 52,
+      "isrc": "QZFZ32464090",
+      "_catalog_cached": true
+    },
+    {
+      "id": "f8e3027b-3ade-456f-86fe-5e1eb0262a3c",
+      "title": "Save Me",
+      "artist": "Noah Kahan",
+      "artists": [
+        "Noah Kahan"
+      ],
+      "artist_ids": [
+        "8ee3d9be-16ee-4ae2-9e9a-d51376f65dd1"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 178920,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6e9NA7CWZwoT6V2c91fw8q",
+      "artwork_url": "/api/artwork/f8e3027b-3ade-456f-86fe-5e1eb0262a3c",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 53,
+      "isrc": "USUM71904718",
+      "_catalog_cached": true
+    },
+    {
+      "id": "852c93d2-ab07-4473-accc-0c105a02a93c",
+      "title": "Ein Kompliment",
+      "artist": "Sportfreunde Stiller",
+      "artists": [
+        "Sportfreunde Stiller"
+      ],
+      "artist_ids": [
+        "6afc51a4-581b-4462-b1a2-7c203ba06db0"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 198400,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5QRkWkMabF6HJmQQm2HBVX",
+      "artwork_url": "/api/artwork/852c93d2-ab07-4473-accc-0c105a02a93c",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.867,
+        "valence": 0.622,
+        "acousticness": 0.00138,
+        "danceability": 0.417,
+        "tempo": 79.55,
+        "instrumentalness": 3.1e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "DE",
+          "basis": "ai-regional-suggestion",
+          "artist": "Sportfreunde Stiller",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 63,
+      "isrc": "DEN120203570"
+    },
+    {
+      "id": "d20c6178-1931-4aaf-a84a-2b507c6e94a6",
+      "title": "Leichtes Gepäck",
+      "artist": "Silbermond",
+      "artists": [
+        "Silbermond"
+      ],
+      "artist_ids": [
+        "b615c2af-614a-4979-94ed-8291d230707f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 232906,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2kUUMGxMFcKItXfy36x7Th",
+      "artwork_url": "/api/artwork/d20c6178-1931-4aaf-a84a-2b507c6e94a6",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.69,
+        "valence": 0.453,
+        "acousticness": 0.0058,
+        "danceability": 0.581,
+        "tempo": 124.989,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "DE",
+          "basis": "ai-regional-suggestion",
+          "artist": "Silbermond",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 50,
+      "isrc": "DEE861500869"
+    },
+    {
+      "id": "bfe26660-2647-4484-a469-02ecabeab035",
+      "title": "Tage wie diese",
+      "artist": "Die Toten Hosen",
+      "artists": [
+        "Die Toten Hosen"
+      ],
+      "artist_ids": [
+        "29bdb4be-d8ef-45b1-86bb-ce14cc2fb75b"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 268426,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2lYsCjTvXIHOqT8xSbK2jq",
+      "artwork_url": "/api/artwork/bfe26660-2647-4484-a469-02ecabeab035",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.696,
+        "valence": 0.312,
+        "acousticness": 0.0857,
+        "danceability": 0.67,
+        "tempo": 97.021,
+        "instrumentalness": 8.09e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "DE",
+          "basis": "ai-regional-suggestion",
+          "artist": "Die Toten Hosen",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 60,
+      "isrc": "DEF241230001",
+      "_catalog_cached": true
+    },
+    {
+      "id": "01519fdc-6d0a-4d25-b8df-2efc24f0612c",
+      "title": "A Walk",
+      "artist": "Tycho",
+      "artists": [
+        "Tycho"
+      ],
+      "artist_ids": [
+        "a21c0a3e-b0c7-449c-823c-bd15fcbddba3"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 316919,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0sQNqu37YQQSI3K0ueswyA",
+      "artwork_url": "/api/artwork/01519fdc-6d0a-4d25-b8df-2efc24f0612c",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.717,
+        "valence": 0.384,
+        "acousticness": 0.331,
+        "danceability": 0.659,
+        "tempo": 139.952,
+        "instrumentalness": 0.911
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 51,
+      "isrc": "US2J71104501",
+      "_catalog_cached": true
+    },
+    {
+      "id": "b7e78aa5-5253-4737-9cfe-81e96d4df7a1",
+      "title": "Cocoon",
+      "artist": "Milky Chance",
+      "artists": [
+        "Milky Chance"
+      ],
+      "artist_ids": [
+        "332fbb15-d568-4080-b313-2bf495bcd8f0"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 255160,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0L87MffumRNWrY2SNUFcvs",
+      "artwork_url": "/api/artwork/b7e78aa5-5253-4737-9cfe-81e96d4df7a1",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.659,
+        "valence": 0.804,
+        "acousticness": 0.0998,
+        "danceability": 0.743,
+        "tempo": 114.033,
+        "instrumentalness": 0.00028
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "DE",
+          "basis": "ai-regional-suggestion",
+          "artist": "Milky Chance",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 57,
+      "isrc": "DEVP21600001"
+    },
+    {
+      "id": "f4a26d38-b2f9-44de-a8dc-4cabdb465406",
+      "title": "So Weit Wie Noch Nie",
+      "artist": "Jürgen Paape",
+      "artists": [
+        "Jürgen Paape"
+      ],
+      "artist_ids": [
+        "4c436e94-d4df-42e7-b8d7-e5c385842c45"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 348537,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/67UOlZLz6tDEDuScefmWDd",
+      "artwork_url": "/api/artwork/f4a26d38-b2f9-44de-a8dc-4cabdb465406",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.563,
+        "valence": 0.0753,
+        "acousticness": 0.0645,
+        "danceability": 0.506,
+        "tempo": 119.993,
+        "instrumentalness": 0.593
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [
+        {
+          "country_code": "DE",
+          "basis": "ai-regional-suggestion",
+          "artist": "Jürgen Paape",
+          "source": "Codex suggestion; title and artist checked against ReccoBeats",
+          "country_verified": false
+        }
+      ],
+      "popularity": 41,
+      "isrc": "DEU670100052",
+      "_catalog_cached": true
+    },
+    {
+      "id": "6420673a-3375-4700-8979-ac3982bb57a1",
+      "title": "What Am I To You?",
+      "artist": "Norah Jones",
+      "artists": [
+        "Norah Jones"
+      ],
+      "artist_ids": [
+        "8799f1a2-0f39-4493-9d2a-c2630916d061"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 210000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0AMKZWRgdFfGYYTxiWrwwH",
+      "artwork_url": "/api/artwork/6420673a-3375-4700-8979-ac3982bb57a1",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.347,
+        "valence": 0.533,
+        "acousticness": 0.694,
+        "danceability": 0.651,
+        "tempo": 75.978,
+        "instrumentalness": 0.0249
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 63,
+      "isrc": "USBN20300894"
+    },
+    {
+      "id": "05ce9708-37a5-4b0a-8066-c36379134e0b",
+      "title": "Aabaad Barbaad",
+      "artist": "Pritam, Arijit Singh",
+      "artists": [
+        "Pritam",
+        "Arijit Singh"
+      ],
+      "artist_ids": [
+        "9dac12ba-2b1e-43da-b07d-d50c27baff1f",
+        "8fa075b8-4818-4a3a-bdf0-45dcf6b8dcaf"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 309103,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/3jxNbVmugKWFFc3YAVl0sD",
+      "artwork_url": "/api/artwork/05ce9708-37a5-4b0a-8066-c36379134e0b",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.522,
+        "valence": 0.628,
+        "acousticness": 0.686,
+        "danceability": 0.626,
+        "tempo": 118.001,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 60,
+      "isrc": "INS182006633"
+    },
+    {
+      "id": "166083fd-3a1f-4658-8fc7-ca6cad6a5ee8",
+      "title": "T2T",
+      "artist": "Timethai, BamBam",
+      "artists": [
+        "Timethai",
+        "BamBam"
+      ],
+      "artist_ids": [
+        "f16aba54-0881-4c55-9190-639097cbcc2c",
+        "a3df6fad-268b-4bea-a451-9f7845fcb396"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 200000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5xXUqyjaTqPQ7XnIThviQ9",
+      "artwork_url": "/api/artwork/166083fd-3a1f-4658-8fc7-ca6cad6a5ee8",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.67,
+        "valence": 0.55,
+        "acousticness": 0.0261,
+        "danceability": 0.757,
+        "tempo": 101.983,
+        "instrumentalness": 5.37e-06
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 52,
+      "isrc": "DGA082537368",
+      "_catalog_cached": true
+    },
+    {
+      "id": "23613612-de5d-418f-b9ee-6aff28b7ab94",
+      "title": "Bis tief in die Nacht",
+      "artist": "Apache 207",
+      "artists": [
+        "Apache 207"
+      ],
+      "artist_ids": [
+        "dba72e57-79f7-40db-bbda-d6f0d4812ff1"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 117249,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4uVLSm8PxZI3R76vbbeppn",
+      "artwork_url": "/api/artwork/23613612-de5d-418f-b9ee-6aff28b7ab94",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.687,
+        "valence": 0.323,
+        "acousticness": 0.0364,
+        "danceability": 0.734,
+        "tempo": 122.073,
+        "instrumentalness": 1.69e-05
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "DEKF22500730",
+      "_catalog_cached": true
+    },
+    {
+      "id": "28ede05c-e42d-422b-ba38-90d0de2d43bb",
+      "title": "Apatia",
+      "artist": "Gemitaiz",
+      "artists": [
+        "Gemitaiz"
+      ],
+      "artist_ids": [
+        "ff579943-cbdf-4e90-86fa-edda19119b98"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 209215,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5FKMhyyrQT3gbDh9KcjFIF",
+      "artwork_url": "/api/artwork/28ede05c-e42d-422b-ba38-90d0de2d43bb",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.61,
+        "valence": 0.308,
+        "acousticness": 0.00653,
+        "danceability": 0.588,
+        "tempo": 116.246,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "ITDF42500017",
+      "_catalog_cached": true
+    },
+    {
+      "id": "2ba9df97-56f3-4b64-84bc-359458ab0236",
+      "title": "Асфальт",
+      "artist": "Jakone, Kiliana",
+      "artists": [
+        "Jakone",
+        "Kiliana"
+      ],
+      "artist_ids": [
+        "3f53e05f-6a63-4b65-9789-adba9488dcbe",
+        "977e180e-aed5-455b-95f5-a18f036544bf"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 170880,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4iHBUChicNYaHrO7vHkYtF",
+      "artwork_url": "/api/artwork/2ba9df97-56f3-4b64-84bc-359458ab0236",
+      "artwork_candidates": [],
+      "audio_features": {
+        "energy": 0.535,
+        "valence": 0.147,
+        "acousticness": 0.0618,
+        "danceability": 0.799,
+        "tempo": 124.866,
+        "instrumentalness": 0.0
+      },
+      "feature_source": "reccobeats",
+      "regional_evidence": [],
+      "popularity": 63,
+      "isrc": "DGA062402460",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3648c711-9d6a-4186-aaaf-86f41199483e",
+      "title": "Pano Tona",
+      "artist": "Kizz Daniel, Adekunle Gold",
+      "artists": [
+        "Kizz Daniel",
+        "Adekunle Gold"
+      ],
+      "artist_ids": [
+        "5e79329f-3e58-43d0-b97a-d9c0837b69ba",
+        "04727977-582e-4b84-9cc9-26867e2e77d8"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 174107,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/4rYrmw13Viwwu3c5vM89ty",
+      "artwork_url": "/api/artwork/3648c711-9d6a-4186-aaaf-86f41199483e",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 57,
+      "isrc": "USUYG1582269",
+      "_catalog_cached": true
+    },
+    {
+      "id": "3f82d0f7-b4c4-432f-9531-abb41514c596",
+      "title": "CÓMO CHILLA ELLA",
+      "artist": "YSY A, SPONSOR DIOS, Evlay",
+      "artists": [
+        "YSY A",
+        "SPONSOR DIOS",
+        "Evlay"
+      ],
+      "artist_ids": [
+        "75bb4656-1098-492c-acc9-888077198a90",
+        "71c0de25-e44b-430f-8216-cbf3b5b038f3",
+        "51ff0165-32d3-4cb7-a644-5e64c5af1e02"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 134581,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0W3TCDzYM7xFrZSaXnQvs4",
+      "artwork_url": "/api/artwork/3f82d0f7-b4c4-432f-9531-abb41514c596",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 65,
+      "isrc": "QZW9L2249680",
+      "_catalog_cached": true
+    },
+    {
+      "id": "4804c049-04e9-460d-afb0-7367768ba55c",
+      "title": "Tainu Leke",
+      "artist": "Sonu Nigam, Mahalakshmi Iyer",
+      "artists": [
+        "Sonu Nigam",
+        "Mahalakshmi Iyer"
+      ],
+      "artist_ids": [
+        "70ae56ca-ae56-41de-9a8f-979c69ad9484",
+        "32b38f51-7f45-4a45-975c-ad148b05fd89"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 273577,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/34wsgkPMRk3xIfHdwtezbf",
+      "artwork_url": "/api/artwork/4804c049-04e9-460d-afb0-7367768ba55c",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 60,
+      "isrc": "INS180606924",
+      "_catalog_cached": true
+    },
+    {
+      "id": "4b89d31c-fd83-4c2d-b4fb-725bdfe8847b",
+      "title": "UBER CABRIO",
+      "artist": "Ben Cristovao",
+      "artists": [
+        "Ben Cristovao"
+      ],
+      "artist_ids": [
+        "003ae500-1043-4578-b4d8-1d4ab6f346aa"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 150478,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5jlM8LQ0Y9qsXMzORB2epl",
+      "artwork_url": "/api/artwork/4b89d31c-fd83-4c2d-b4fb-725bdfe8847b",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "CZCG22500002",
+      "_catalog_cached": true
+    },
+    {
+      "id": "58f94ae1-69bf-4af6-8e6b-8b64a8bcfbe4",
+      "title": "Give Her The World",
+      "artist": "Tucker Wetmore",
+      "artists": [
+        "Tucker Wetmore"
+      ],
+      "artist_ids": [
+        "2777a007-0506-43c7-a639-4114f5550693"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 173333,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/6yMMeSNHtXgalALXuWPC6e",
+      "artwork_url": "/api/artwork/58f94ae1-69bf-4af6-8e6b-8b64a8bcfbe4",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "USUG12501302",
+      "_catalog_cached": true
+    },
+    {
+      "id": "629df234-815a-4d5c-a7ef-ebdd2502bc1e",
+      "title": "Toto (feat. RAF Camora)",
+      "artist": "Noizy, RAF Camora",
+      "artists": [
+        "Noizy",
+        "RAF Camora"
+      ],
+      "artist_ids": [
+        "832d02d5-1b56-471c-a06b-29c752cb924d",
+        "7d7cc77e-38a0-4ef5-afb0-e7ac8eb24c2f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 205140,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1fyvQWmRbW81M0xXKI1Rrk",
+      "artwork_url": "/api/artwork/629df234-815a-4d5c-a7ef-ebdd2502bc1e",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "DEA621800966",
+      "_catalog_cached": true
+    },
+    {
+      "id": "74771517-ad55-4844-b3f9-e9d494dfa461",
+      "title": "Kya Mujhe Pyar Hai (From \"Woh Lamhe\")",
+      "artist": "KK",
+      "artists": [
+        "KK"
+      ],
+      "artist_ids": [
+        "5e844063-f809-4ec8-a132-6045e54b090f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 266653,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/7fW9J3EpVWVN1ouv0slAs0",
+      "artwork_url": "/api/artwork/74771517-ad55-4844-b3f9-e9d494dfa461",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 60,
+      "isrc": "INS180602902",
+      "_catalog_cached": true
+    },
+    {
+      "id": "7c4e7811-041c-47ba-b72c-08b79214f8e8",
+      "title": "Y.M.C.A.",
+      "artist": "The Minions",
+      "artists": [
+        "The Minions"
+      ],
+      "artist_ids": [
+        "c040145b-3127-4398-815b-e4c23e0b1f40"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 175291,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/45WZ2N9hK3b7KhOECCUGkh",
+      "artwork_url": "/api/artwork/7c4e7811-041c-47ba-b72c-08b79214f8e8",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 61,
+      "isrc": "USQ4E1300688",
+      "_catalog_cached": true
+    },
+    {
+      "id": "83bc0326-8669-416a-8d0c-520bf3eb1a12",
+      "title": "100 Years",
+      "artist": "Five For Fighting",
+      "artists": [
+        "Five For Fighting"
+      ],
+      "artist_ids": [
+        "2cd2c51e-d9c9-425d-91c9-5ef2773b6839"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 244600,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2lFlveK1y13WWp3vnQtrr3",
+      "artwork_url": "/api/artwork/83bc0326-8669-416a-8d0c-520bf3eb1a12",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 61,
+      "isrc": "USSM10312427",
+      "_catalog_cached": true
+    },
+    {
+      "id": "89658d7a-7695-440d-be72-5d84e822bdfa",
+      "title": "TONO DE VOZ",
+      "artist": "Myke Towers",
+      "artists": [
+        "Myke Towers"
+      ],
+      "artist_ids": [
+        "3f0d4633-0123-4639-8124-076c1e644630"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 212291,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/53ZdQQqfCwtkIBjYObbDDy",
+      "artwork_url": "/api/artwork/89658d7a-7695-440d-be72-5d84e822bdfa",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "USWL12500387",
+      "_catalog_cached": true
+    },
+    {
+      "id": "8c719285-79b8-41a6-a4ff-dd0ca423ed17",
+      "title": "Boost Up",
+      "artist": "FISHER, Flowdan",
+      "artists": [
+        "FISHER",
+        "Flowdan"
+      ],
+      "artist_ids": [
+        "3a27283c-1f81-42d0-be66-23a09f78679f",
+        "247707b8-4460-46e4-97ae-1a475d16b26e"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 211899,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/07Sm4SlYGZ4CRSxgwP3hUr",
+      "artwork_url": "/api/artwork/8c719285-79b8-41a6-a4ff-dd0ca423ed17",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 64,
+      "isrc": "USCRR2400003",
+      "_catalog_cached": true
+    },
+    {
+      "id": "9f54d47e-d54d-4845-96b8-374793b1a56f",
+      "title": "Fight For This Love",
+      "artist": "Cheryl, Danny Harrison, A. Smith",
+      "artists": [
+        "Cheryl",
+        "Danny Harrison",
+        "A. Smith"
+      ],
+      "artist_ids": [
+        "7cf2d72b-f1d8-48c5-81b3-3bac312adf4c",
+        "2b147f5b-9821-469b-aec0-958661e932af",
+        "30765ce7-5de9-49bc-9bc0-0c9f93c27ea0"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 223253,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/33IQnmtJYjCcrvUUMQgi80",
+      "artwork_url": "/api/artwork/9f54d47e-d54d-4845-96b8-374793b1a56f",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 62,
+      "isrc": "GBUM70911955",
+      "_catalog_cached": true
+    },
+    {
+      "id": "ac422dae-7114-4fa3-93ef-8f70489f6a45",
+      "title": "SHAKA LAKA (feat. Kodak Black)",
+      "artist": "6ix9ine, Yailin la Mas Viral, Kodak Black",
+      "artists": [
+        "6ix9ine",
+        "Yailin la Mas Viral",
+        "Kodak Black"
+      ],
+      "artist_ids": [
+        "dc7ce4c6-dceb-4e6e-abe3-8ea53e2634bc",
+        "b2485ac9-0d24-45b7-966e-729b304bb8c7",
+        "44fa9df8-ef12-4dcc-b9b4-949b3335548f"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 177028,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/39yQeL4CyuYSRcqHB0jj3T",
+      "artwork_url": "/api/artwork/ac422dae-7114-4fa3-93ef-8f70489f6a45",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 51,
+      "isrc": "QZJ842003470",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c0923126-9791-49fa-97f4-62c31bcac5f0",
+      "title": "Asan Ka Na Ba",
+      "artist": "Zack Tabudlo",
+      "artists": [
+        "Zack Tabudlo"
+      ],
+      "artist_ids": [
+        "7f47482c-5bcf-4b13-b121-fde202c8a876"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 241132,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/5MYPzdIWgx3pMLRGlq2fVq",
+      "artwork_url": "/api/artwork/c0923126-9791-49fa-97f4-62c31bcac5f0",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 54,
+      "isrc": "PHUM72200102",
+      "_catalog_cached": true
+    },
+    {
+      "id": "c989e5be-fad1-469b-89d3-c1ebabb1d519",
+      "title": "Mameleee",
+      "artist": "La Obsesion, Doony Graff, Yeyo",
+      "artists": [
+        "La Obsesion",
+        "Doony Graff",
+        "Yeyo"
+      ],
+      "artist_ids": [
+        "5df2bf51-acc3-4d9c-a674-f3360a304af2",
+        "60e92359-79af-446c-a139-fa33d3f9c8e0",
+        "cc7c031a-2f3a-4da1-85f1-ce8c65b68898"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 92700,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1RWRKAPPQOABFmSYaIZRBY",
+      "artwork_url": "/api/artwork/c989e5be-fad1-469b-89d3-c1ebabb1d519",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 51,
+      "isrc": "QMFMF2521922",
+      "_catalog_cached": true
+    },
+    {
+      "id": "ddd31e0f-447e-4a63-a6ca-0ee1cc5e03d9",
+      "title": "She Knows It",
+      "artist": "Steven Rodriguez",
+      "artists": [
+        "Steven Rodriguez"
+      ],
+      "artist_ids": [
+        "5c514638-85d6-4b18-b829-1b513d498a03"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 135502,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0BmWDpfHOFZ2p0vGX3Rlja",
+      "artwork_url": "/api/artwork/ddd31e0f-447e-4a63-a6ca-0ee1cc5e03d9",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 61,
+      "isrc": "QZES62498548",
+      "_catalog_cached": true
+    },
+    {
+      "id": "ec136efc-f2a3-4a99-9ea0-3ec794cd08f1",
+      "title": "Old Recliners",
+      "artist": "ROLE MODEL",
+      "artists": [
+        "ROLE MODEL"
+      ],
+      "artist_ids": [
+        "7a1cd615-cac1-4b6c-a7a0-211ef720155a"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 221103,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/1PewwBauzqbg7VGp2JHyKZ",
+      "artwork_url": "/api/artwork/ec136efc-f2a3-4a99-9ea0-3ec794cd08f1",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 59,
+      "isrc": "USUM72500277",
+      "_catalog_cached": true
+    },
+    {
+      "id": "eee2497e-87b1-4214-a79e-461d4fda24ef",
+      "title": "Full Moon Full Life - Opening Movie Version",
+      "artist": "高橋あず美, Lotus Juice, アトラスサウンドチーム, ATLUS GAME MUSIC",
+      "artists": [
+        "高橋あず美",
+        "Lotus Juice",
+        "アトラスサウンドチーム",
+        "ATLUS GAME MUSIC"
+      ],
+      "artist_ids": [
+        "65ca3adc-a60a-4f89-af0c-360ae28dec79",
+        "6401bd98-e946-4d10-9dee-3cb416241caa",
+        "8fc61388-e069-4706-9821-0903d0a53f3b",
+        "4eef0cb5-5398-4af1-9b98-d195bb515f12"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 102226,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/2aeLyJ0VurMedKmBzFb3IT",
+      "artwork_url": "/api/artwork/eee2497e-87b1-4214-a79e-461d4fda24ef",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 49,
+      "isrc": "JPK652300228",
+      "_catalog_cached": true
+    },
+    {
+      "id": "fba442a0-d51b-4591-a212-0b543ad4e951",
+      "title": "Isolato",
+      "artist": "Tony Boy",
+      "artists": [
+        "Tony Boy"
+      ],
+      "artist_ids": [
+        "2fb95ff8-c396-464b-80c5-46f0880a56db"
+      ],
+      "album": "",
+      "genre": "Unclassified",
+      "tags": [],
+      "duration_ms": 160000,
+      "source": "reccobeats",
+      "source_url": "https://open.spotify.com/track/0fi92IfPgSWkQtieJHLcOi",
+      "artwork_url": "/api/artwork/fba442a0-d51b-4591-a212-0b543ad4e951",
+      "artwork_candidates": [],
+      "audio_features": {},
+      "feature_source": null,
+      "regional_evidence": [],
+      "popularity": 60,
+      "isrc": "ITY8R2500015",
+      "_catalog_cached": true
+    }
+  ]
+}

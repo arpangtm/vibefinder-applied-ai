@@ -1,0 +1,452 @@
+{
+  "rainy_winter_night": {
+    "request": "music for right now",
+    "ok": true,
+    "message": "",
+    "planner": "rules",
+    "strategy": "",
+    "profile": {
+      "energy": 0.325,
+      "likes_acoustic": true,
+      "k": 5
+    },
+    "environment": {
+      "weather": "rain",
+      "season": "winter",
+      "time_of_day": "night",
+      "temperature_c": 2.0
+    },
+    "context_used": {
+      "likes_acoustic": true,
+      "energy": 0.325
+    },
+    "recommendations": [
+      {
+        "id": "3dd93afe-3cd1-48b9-9bcc-e3abca7488c0",
+        "title": "Cherry Blossom Girl (Simian Mobile Disco mix)",
+        "artist": "Air",
+        "album": "The Remixes, Vol. 2",
+        "genre": "electronic, downtempo, ambient",
+        "tags": [
+          "electronic",
+          "downtempo",
+          "ambient",
+          "acoustic",
+          "elektro"
+        ],
+        "duration_ms": 353973,
+        "source_url": "https://musicbrainz.org/recording/3dd93afe-3cd1-48b9-9bcc-e3abca7488c0",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "",
+        "reasons": "Matched a context-derived community-tag query. Tags: electronic, downtempo, ambient, acoustic, elektro. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 1
+      },
+      {
+        "id": "1d393489-2b76-4fab-a2d0-8a1355c68250",
+        "title": "Bossa me mucho",
+        "artist": "Willy Astor",
+        "album": "Pulsonic: The Sound of Islands - Cosmic Lounge",
+        "genre": "rock, electronic, downtempo",
+        "tags": [
+          "rock",
+          "electronic",
+          "downtempo",
+          "ambient",
+          "acoustic rock"
+        ],
+        "duration_ms": 397293,
+        "source_url": "https://musicbrainz.org/recording/1d393489-2b76-4fab-a2d0-8a1355c68250",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "",
+        "reasons": "Matched a context-derived community-tag query. Tags: rock, electronic, downtempo, ambient, acoustic rock. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 2
+      },
+      {
+        "id": "e941836f-6f00-44cd-89d0-4c7c96ad36a5",
+        "title": "Dragonfly Across an Ancient Sky",
+        "artist": "Helios",
+        "album": "Live at the Triple Door",
+        "genre": "rock, electronic, downtempo",
+        "tags": [
+          "rock",
+          "electronic",
+          "downtempo",
+          "ambient",
+          "acoustic rock"
+        ],
+        "duration_ms": 322186,
+        "source_url": "https://musicbrainz.org/recording/e941836f-6f00-44cd-89d0-4c7c96ad36a5",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "live",
+        "reasons": "Matched a context-derived community-tag query. Tags: rock, electronic, downtempo, ambient, acoustic rock. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 3
+      },
+      {
+        "id": "8b5a676f-5291-4443-bc3d-99a66adffcaa",
+        "title": "Jonathan and Rob",
+        "artist": "The Boats",
+        "album": "We Made It for You",
+        "genre": "rock, electronic, downtempo",
+        "tags": [
+          "rock",
+          "electronic",
+          "downtempo",
+          "ambient",
+          "minimal",
+          "acoustic rock"
+        ],
+        "duration_ms": 284933,
+        "source_url": "https://musicbrainz.org/recording/8b5a676f-5291-4443-bc3d-99a66adffcaa",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "",
+        "reasons": "Matched a context-derived community-tag query. Tags: rock, electronic, downtempo, ambient, minimal. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 4
+      },
+      {
+        "id": "f61b84c4-cbd3-4a5c-a04f-f63259fc055c",
+        "title": "Celebration IX",
+        "artist": "Sufjan Stevens",
+        "album": "Convocations",
+        "genre": "ambient, acoustic",
+        "tags": [
+          "ambient",
+          "acoustic"
+        ],
+        "duration_ms": 95794,
+        "source_url": "https://musicbrainz.org/recording/f61b84c4-cbd3-4a5c-a04f-f63259fc055c",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "",
+        "reasons": "Matched a context-derived community-tag query. Tags: ambient, acoustic. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 5
+      }
+    ],
+    "confidence": 0.0,
+    "confidence_label": "",
+    "grounding": [
+      "Environmental defaults: rain weather, night, winter, 2\u00b0C. These are optional heuristics, not an inference of your feelings."
+    ],
+    "warnings": [
+      "Offline results use weighted community-tag retrieval, not track-level semantic or audio analysis."
+    ],
+    "trace": [
+      {
+        "step": "check_input",
+        "detail": {
+          "ok": true,
+          "text": "music for right now",
+          "reason": ""
+        }
+      },
+      {
+        "step": "retrieve",
+        "detail": {
+          "query": "music for right now",
+          "negated": [],
+          "hits": []
+        }
+      },
+      {
+        "step": "plan",
+        "detail": "Rule planner built {} from {}"
+      },
+      {
+        "step": "environment",
+        "detail": {
+          "context": {
+            "weather": "rain",
+            "season": "winter",
+            "time_of_day": "night",
+            "temperature_c": 2.0
+          },
+          "applied": {
+            "likes_acoustic": true,
+            "energy": 0.325
+          },
+          "policy": "listener preferences override environmental defaults"
+        }
+      },
+      {
+        "step": "validate_profile",
+        "detail": {
+          "profile": {
+            "energy": 0.325,
+            "likes_acoustic": true,
+            "k": 5
+          },
+          "warnings": []
+        }
+      },
+      {
+        "step": "live_catalog",
+        "detail": {
+          "source": "musicbrainz",
+          "queries": [
+            "(tag:\"ambient\" OR tag:\"downtempo\" OR tag:\"acoustic\")",
+            "(tag:\"classical\")"
+          ],
+          "tag_weights": {
+            "ambient": 9,
+            "downtempo": 7,
+            "classical": 1,
+            "acoustic": 4
+          },
+          "candidates": 80,
+          "ranking": "rules",
+          "audio_features_available": false
+        }
+      }
+    ],
+    "provider": "rules",
+    "catalog_source": "musicbrainz"
+  },
+  "sunny_summer_afternoon": {
+    "request": "music for right now",
+    "ok": true,
+    "message": "",
+    "planner": "rules",
+    "strategy": "",
+    "profile": {
+      "energy": 0.65,
+      "valence": 0.75,
+      "k": 5
+    },
+    "environment": {
+      "weather": "clear",
+      "season": "summer",
+      "time_of_day": "afternoon",
+      "temperature_c": 32.0
+    },
+    "context_used": {
+      "valence": 0.75,
+      "energy": 0.65
+    },
+    "recommendations": [
+      {
+        "id": "315d3e67-1521-4c6d-b089-1b53bccf772e",
+        "title": "Anal\u00f3gico Brasil",
+        "artist": "Kishi Bashi",
+        "album": "Kantos",
+        "genre": "pop, funk, soul",
+        "tags": [
+          "pop",
+          "funk",
+          "soul",
+          "indie pop"
+        ],
+        "duration_ms": 262040,
+        "source_url": "https://musicbrainz.org/recording/315d3e67-1521-4c6d-b089-1b53bccf772e",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "",
+        "reasons": "Matched a context-derived community-tag query. Tags: pop, funk, soul, indie pop. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 1
+      },
+      {
+        "id": "af6ccc0f-edfb-40cd-805e-c4a8c20486fb",
+        "title": "Do You Really Want to Rescue Me, Part 1",
+        "artist": "Elsie Mae",
+        "album": "LateNightTales: Belle & Sebastian",
+        "genre": "pop, funk, soul",
+        "tags": [
+          "pop",
+          "funk",
+          "soul",
+          "indie pop"
+        ],
+        "duration_ms": 146546,
+        "source_url": "https://musicbrainz.org/recording/af6ccc0f-edfb-40cd-805e-c4a8c20486fb",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "part of LateNightTales mix",
+        "reasons": "Matched a context-derived community-tag query. Tags: pop, funk, soul, indie pop. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 2
+      },
+      {
+        "id": "57027b3b-d13e-46dd-a4fe-e5119a161968",
+        "title": "Gratuitous Theft in the Rain",
+        "artist": "Rehash",
+        "album": "LateNightTales: Belle & Sebastian",
+        "genre": "pop, funk, soul",
+        "tags": [
+          "pop",
+          "funk",
+          "soul",
+          "indie pop"
+        ],
+        "duration_ms": 240560,
+        "source_url": "https://musicbrainz.org/recording/57027b3b-d13e-46dd-a4fe-e5119a161968",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "part of LateNightTales mix",
+        "reasons": "Matched a context-derived community-tag query. Tags: pop, funk, soul, indie pop. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 3
+      },
+      {
+        "id": "7e9bd908-25bb-41e4-9388-3cd253bdfe00",
+        "title": "Lilliputian Chop",
+        "artist": "Kishi Bashi feat. Augie Bello",
+        "album": "Kantos",
+        "genre": "pop, funk, soul",
+        "tags": [
+          "pop",
+          "funk",
+          "soul",
+          "indie pop"
+        ],
+        "duration_ms": 217080,
+        "source_url": "https://musicbrainz.org/recording/7e9bd908-25bb-41e4-9388-3cd253bdfe00",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "",
+        "reasons": "Matched a context-derived community-tag query. Tags: pop, funk, soul, indie pop. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 4
+      },
+      {
+        "id": "2afee5e5-7357-42f4-ad4b-72cd455a30f4",
+        "title": "Make Believe",
+        "artist": "Kishi Bashi feat. Linqua Franqa",
+        "album": "Kantos",
+        "genre": "pop, funk, soul",
+        "tags": [
+          "pop",
+          "funk",
+          "soul",
+          "indie pop"
+        ],
+        "duration_ms": 260173,
+        "source_url": "https://musicbrainz.org/recording/2afee5e5-7357-42f4-ad4b-72cd455a30f4",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "disambiguation": "",
+        "reasons": "Matched a context-derived community-tag query. Tags: pop, funk, soul, indie pop. Track-level mood and energy are not measured; use Codex for a semantic ranking.",
+        "rank": 5
+      }
+    ],
+    "confidence": 0.0,
+    "confidence_label": "",
+    "grounding": [
+      "Environmental defaults: clear weather, afternoon, summer, 32\u00b0C. These are optional heuristics, not an inference of your feelings."
+    ],
+    "warnings": [
+      "MusicBrainz is busy or rate-limiting requests. Please retry shortly; no substitute catalog was used.",
+      "Offline results use weighted community-tag retrieval, not track-level semantic or audio analysis."
+    ],
+    "trace": [
+      {
+        "step": "check_input",
+        "detail": {
+          "ok": true,
+          "text": "music for right now",
+          "reason": ""
+        }
+      },
+      {
+        "step": "retrieve",
+        "detail": {
+          "query": "music for right now",
+          "negated": [],
+          "hits": []
+        }
+      },
+      {
+        "step": "plan",
+        "detail": "Rule planner built {} from {}"
+      },
+      {
+        "step": "environment",
+        "detail": {
+          "context": {
+            "weather": "clear",
+            "season": "summer",
+            "time_of_day": "afternoon",
+            "temperature_c": 32.0
+          },
+          "applied": {
+            "valence": 0.75,
+            "energy": 0.65
+          },
+          "policy": "listener preferences override environmental defaults"
+        }
+      },
+      {
+        "step": "validate_profile",
+        "detail": {
+          "profile": {
+            "energy": 0.65,
+            "valence": 0.75,
+            "k": 5
+          },
+          "warnings": []
+        }
+      },
+      {
+        "step": "live_catalog",
+        "detail": {
+          "source": "musicbrainz",
+          "queries": [
+            "(tag:\"funk\" OR tag:\"indie pop\" OR tag:\"pop\")",
+            "(tag:\"reggae\" OR tag:\"soul\" OR tag:\"house\")"
+          ],
+          "tag_weights": {
+            "indie pop": 4,
+            "soul": 2,
+            "pop": 3,
+            "funk": 6,
+            "reggae": 2,
+            "house": 1
+          },
+          "candidates": 40,
+          "ranking": "rules",
+          "audio_features_available": false
+        }
+      }
+    ],
+    "provider": "rules",
+    "catalog_source": "musicbrainz"
+  }
+}

@@ -1,0 +1,25 @@
+
+Request: "music for right now"
+Planner: rules | Strategy: balanced | Confidence: 0.95 (high)
+Profile used: {'energy': 0.317, 'likes_acoustic': True}
+Environment: {'weather': 'rain', 'season': 'winter', 'time_of_day': 'night'} | Filled defaults: {'likes_acoustic': True, 'energy': 0.317}
++---+-----------------------------------+-----------------+-------+-----+--------------------------------------------------+
+| # | Song                              | Genre/Mood      | Score | Fit | Why                                              |
++---+-----------------------------------+-----------------+-------+-----+--------------------------------------------------+
+| 1 | Pine Smoke - Harbor & Elm         | folk/melancholy | 2.90  | 96% | energy 0.30 vs target 0.32 (+1.97); acoustic     |
+|   |                                   |                 |       |     | sound fit 0.93 (+0.93)                           |
++---+-----------------------------------+-----------------+-------+-----+--------------------------------------------------+
+| 2 | Spacewalk Thoughts - Orbit Bloom  | ambient/chill   | 2.85  | 95% | energy 0.28 vs target 0.32 (+1.93); acoustic     |
+|   |                                   |                 |       |     | sound fit 0.92 (+0.92)                           |
++---+-----------------------------------+-----------------+-------+-----+--------------------------------------------------+
+| 3 | Library Rain - Paper Lanterns     | lofi/chill      | 2.79  | 93% | energy 0.35 vs target 0.32 (+1.93); acoustic     |
+|   |                                   |                 |       |     | sound fit 0.86 (+0.86)                           |
++---+-----------------------------------+-----------------+-------+-----+--------------------------------------------------+
+| 4 | Coffee Shop Stories - Slow Stereo | jazz/relaxed    | 2.78  | 93% | energy 0.37 vs target 0.32 (+1.89); acoustic     |
+|   |                                   |                 |       |     | sound fit 0.89 (+0.89)                           |
++---+-----------------------------------+-----------------+-------+-----+--------------------------------------------------+
+| 5 | Moonlit Sonata Study - Clara Veil | classical/calm  | 2.74  | 91% | energy 0.20 vs target 0.32 (+1.77); acoustic     |
+|   |                                   |                 |       |     | sound fit 0.97 (+0.97)                           |
++---+-----------------------------------+-----------------+-------+-----+--------------------------------------------------+
+Based on these notes:
+  - Environmental defaults: rain weather, night, winter. These are optional heuristics, not an inference of your feelings.

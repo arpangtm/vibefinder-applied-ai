@@ -1,0 +1,17 @@
+flowchart TD
+  subgraph Preparation[Preparation before presenting]
+    A[ReccoBeats real catalog and audio features] --> C[Prepared local JSON]
+    B[Codex-assisted language / genre estimates] --> C
+    W[Captured Open-Meteo observations] --> D[Clearly dated snapshots]
+    O[Spotify cover thumbnails] --> E[Local artwork files]
+  end
+  subgraph Demo[Instant demo: no external requests]
+    C --> F[Browser loads local assets once]
+    D --> F
+    E --> F
+    L[Location and language preference] --> R[Local text and audio-feature ranker]
+    Q[Free-text vibe] --> R
+    T[Current local time and season] --> R
+    F --> R
+    R --> S[Fresh ranked music list]
+  end

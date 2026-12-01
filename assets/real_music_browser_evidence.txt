@@ -1,0 +1,15 @@
+Verified music app and free catalog integration — November 20, 2026
+
+PASS: Main UI has a music-library layout, track rows, Vibe/Search toggle, local favorites, and automatic surroundings; no manual weather/season/time controls.
+PASS: Real title/artist Search for Blinding Lights The Weeknd returned Apple catalog releases, including original track ID 1499378607.
+PASS: Codex-backed Vibe search for songs for a chill and calm day returned real tracks: Don't Know Why (Norah Jones), Daydream (Tycho), Una Mattina (Ludovico Einaudi), Sunrise (Norah Jones), A Walk (Tycho).
+PASS: Trace provider is codex; metadata source is itunes. Model judgments are identified as such; no measured energy/mood is invented.
+PASS: All five artwork images loaded successfully in the browser.
+PASS: Selecting Don't Know Why displays its reason, official Apple Music badge/store link, and a native store-preview audio control. Audio was not autoplayed or downloaded during this check.
+PASS: Location console for Sydney resolved cloudy weather, 19.1 Celsius, local morning on November 21, spring, and Australia/Sydney, then returned real Apple tracks.
+PASS: Saved-track navigation was tested during the layout revision; temporary test likes were removed.
+PASS: Browser console contains no captured warnings/errors.
+PASS: Final backend test run: 90 passed; frontend JavaScript syntax checks passed.
+
+Live service outputs are recorded separately in live_music_api_evidence.json and live_location_evidence.json.
+No personal location grant, human satisfaction rating, or full-song streaming was claimed.

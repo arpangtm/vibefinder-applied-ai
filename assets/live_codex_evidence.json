@@ -1,0 +1,169 @@
+{
+  "request": "music for a quietly triumphant walk home after finishing a difficult week",
+  "ok": true,
+  "message": "",
+  "planner": "llm",
+  "strategy": "balanced",
+  "profile": {
+    "mood": "confident",
+    "energy": 0.45,
+    "valence": 0.75,
+    "likes_acoustic": true,
+    "k": 5
+  },
+  "environment": {
+    "weather": "rain",
+    "season": "autumn",
+    "time_of_day": "evening"
+  },
+  "context_used": {
+    "likes_acoustic": true
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "title": "Concrete Bloom",
+      "artist": "Blockhaus",
+      "genre": "hip hop",
+      "mood": "confident",
+      "energy": 0.78,
+      "score": 3.395,
+      "fit": 0.679,
+      "reasons": "mood is confident (+1.50); energy 0.78 vs target 0.45 (+1.34); acoustic sound fit 0.12 (+0.12); positivity 0.62 (+0.43)"
+    },
+    {
+      "rank": 2,
+      "title": "Coffee Shop Stories",
+      "artist": "Slow Stereo",
+      "genre": "jazz",
+      "mood": "relaxed",
+      "energy": 0.37,
+      "score": 3.21,
+      "fit": 0.642,
+      "reasons": "energy 0.37 vs target 0.45 (+1.84); acoustic sound fit 0.89 (+0.89); positivity 0.71 (+0.48)"
+    },
+    {
+      "rank": 3,
+      "title": "Focus Flow",
+      "artist": "LoRoom",
+      "genre": "lofi",
+      "mood": "focused",
+      "energy": 0.4,
+      "score": 3.1,
+      "fit": 0.62,
+      "reasons": "energy 0.40 vs target 0.45 (+1.90); acoustic sound fit 0.78 (+0.78); positivity 0.59 (+0.42)"
+    },
+    {
+      "rank": 4,
+      "title": "Library Rain",
+      "artist": "Paper Lanterns",
+      "genre": "lofi",
+      "mood": "chill",
+      "energy": 0.35,
+      "score": 3.085,
+      "fit": 0.617,
+      "reasons": "energy 0.35 vs target 0.45 (+1.80); acoustic sound fit 0.86 (+0.86); positivity 0.60 (+0.42)"
+    },
+    {
+      "rank": 5,
+      "title": "Spacewalk Thoughts",
+      "artist": "Orbit Bloom",
+      "genre": "ambient",
+      "mood": "chill",
+      "energy": 0.28,
+      "score": 3.03,
+      "fit": 0.606,
+      "reasons": "energy 0.28 vs target 0.45 (+1.66); acoustic sound fit 0.92 (+0.92); positivity 0.65 (+0.45)"
+    }
+  ],
+  "confidence": 0.647,
+  "confidence_label": "medium",
+  "grounding": [
+    "Environmental defaults: rain weather, evening, autumn. These are optional heuristics, not an inference of your feelings."
+  ],
+  "warnings": [],
+  "trace": [
+    {
+      "step": "check_input",
+      "detail": {
+        "ok": true,
+        "text": "music for a quietly triumphant walk home after finishing a difficult week",
+        "reason": ""
+      }
+    },
+    {
+      "step": "retrieve",
+      "detail": {
+        "query": "music for a quietly triumphant walk home after finishing a difficult week",
+        "negated": [],
+        "hits": []
+      }
+    },
+    {
+      "step": "plan",
+      "detail": "LLM planner returned {'mood': 'confident', 'energy': 0.45, 'valence': 0.75, 'exclude_genres': []}"
+    },
+    {
+      "step": "environment",
+      "detail": {
+        "context": {
+          "weather": "rain",
+          "season": "autumn",
+          "time_of_day": "evening"
+        },
+        "applied": {
+          "likes_acoustic": true
+        },
+        "policy": "listener preferences override environmental defaults"
+      }
+    },
+    {
+      "step": "validate_profile",
+      "detail": {
+        "profile": {
+          "mood": "confident",
+          "energy": 0.45,
+          "valence": 0.75,
+          "likes_acoustic": true,
+          "k": 5
+        },
+        "warnings": []
+      }
+    },
+    {
+      "step": "recommend",
+      "detail": {
+        "strategy": "balanced",
+        "top": [
+          "Concrete Bloom",
+          "Coffee Shop Stories",
+          "Focus Flow",
+          "Library Rain",
+          "Spacewalk Thoughts"
+        ],
+        "confidence": 0.647,
+        "issues": []
+      }
+    },
+    {
+      "step": "decide",
+      "detail": {
+        "chosen_strategy": "balanced",
+        "compared": {
+          "balanced": {
+            "confidence": 0.647,
+            "issues": []
+          }
+        }
+      }
+    },
+    {
+      "step": "done",
+      "detail": {
+        "ok": true,
+        "seconds": 7.3653
+      }
+    }
+  ],
+  "provider": "codex"
+}

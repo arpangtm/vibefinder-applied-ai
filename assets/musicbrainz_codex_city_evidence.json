@@ -1,0 +1,487 @@
+{
+  "Chicago, US": {
+    "environment": {
+      "context": {
+        "weather": "clear",
+        "season": "autumn",
+        "time_of_day": "afternoon",
+        "temperature_c": 19.7
+      },
+      "location": "Chicago, Illinois, US",
+      "timezone": "America/Chicago",
+      "local_time": "2026-11-20T14:52-06:00",
+      "observed_at": "2026-11-20T14:45",
+      "source": "Open-Meteo",
+      "season_method": "meteorological, adjusted for hemisphere"
+    },
+    "recommendation": {
+      "request": "music for right now",
+      "ok": true,
+      "message": "",
+      "planner": "llm",
+      "strategy": "",
+      "profile": {
+        "energy": 0.562,
+        "valence": 0.75,
+        "k": 5
+      },
+      "environment": {
+        "weather": "clear",
+        "season": "autumn",
+        "time_of_day": "afternoon",
+        "temperature_c": 19.7
+      },
+      "context_used": {
+        "valence": 0.75,
+        "energy": 0.562
+      },
+      "recommendations": [
+        {
+          "id": "09c86c96-11a0-41a3-b5f3-c8474b872071",
+          "title": "Tokyo Love Story (Love Story Wa Totsuzen Ni)",
+          "artist": "Kishi Bashi",
+          "album": "Kantos",
+          "genre": "pop, funk, soul",
+          "tags": [
+            "pop",
+            "funk",
+            "soul",
+            "indie pop"
+          ],
+          "duration_ms": 252733,
+          "source_url": "https://musicbrainz.org/recording/09c86c96-11a0-41a3-b5f3-c8474b872071",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "",
+          "fit": 0.92,
+          "reasons": "Kishi Bashi\u2019s take on the Japanese pop classic has a buoyant groove and a warmly romantic melody, a good match for an upbeat afternoon at a comfortable pace.",
+          "rank": 1
+        },
+        {
+          "id": "a6a3b779-2ab7-4e4f-b5c7-57235c242413",
+          "title": "Done With You",
+          "artist": "Omar Apollo",
+          "album": "Pop Hits Central",
+          "genre": "pop, funk, soul",
+          "tags": [
+            "pop",
+            "funk",
+            "soul",
+            "indie pop",
+            "contemporary r&b"
+          ],
+          "duration_ms": 158093,
+          "source_url": "https://musicbrainz.org/recording/a6a3b779-2ab7-4e4f-b5c7-57235c242413",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "explicit",
+          "fit": 0.88,
+          "reasons": "Omar Apollo\u2019s smooth vocals and gently funky R&B groove give it an easy bounce, with a little bittersweetness behind the sunny sound.",
+          "rank": 2
+        },
+        {
+          "id": "af6ccc0f-edfb-40cd-805e-c4a8c20486fb",
+          "title": "Do You Really Want to Rescue Me, Part 1",
+          "artist": "Elsie Mae",
+          "album": "LateNightTales: Belle & Sebastian",
+          "genre": "pop, funk, soul",
+          "tags": [
+            "pop",
+            "funk",
+            "soul",
+            "indie pop"
+          ],
+          "duration_ms": 146546,
+          "source_url": "https://musicbrainz.org/recording/af6ccc0f-edfb-40cd-805e-c4a8c20486fb",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "part of LateNightTales mix",
+          "fit": 0.85,
+          "reasons": "Elsie Mae\u2019s punchy delivery and the springy vintage soul rhythm add a playful lift and a change of era.",
+          "rank": 3
+        },
+        {
+          "id": "ef91fd44-ce57-491e-be91-31f36660c8c0",
+          "title": "Crush",
+          "artist": "Lola Young",
+          "album": "This Wasn\u2019t Meant for You Anyway",
+          "genre": "pop, funk, soul",
+          "tags": [
+            "pop",
+            "funk",
+            "soul",
+            "indie pop",
+            "alternative pop"
+          ],
+          "duration_ms": 226707,
+          "source_url": "https://musicbrainz.org/recording/ef91fd44-ce57-491e-be91-31f36660c8c0",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "explicit",
+          "fit": 0.81,
+          "reasons": "Lola Young\u2019s conversational phrasing and catchy alt-pop delivery give the track a flirtatious lift with a bit of edge.",
+          "rank": 4
+        },
+        {
+          "id": "4f35e7c9-ae50-40f9-8e3e-537875ae81ba",
+          "title": "Home Again",
+          "artist": "Michael Kiwanuka",
+          "album": "Studio Milwaukee Vol 3",
+          "genre": "folk, acoustic, soul",
+          "tags": [
+            "folk",
+            "acoustic",
+            "soul"
+          ],
+          "duration_ms": 211546,
+          "source_url": "https://musicbrainz.org/recording/4f35e7c9-ae50-40f9-8e3e-537875ae81ba",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "live: Radio Milwaukee, WI, USA",
+          "fit": 0.77,
+          "reasons": "The song\u2019s easy acoustic sway and hopeful refrain make for a mellow finish. I know the song, though I\u2019m less familiar with this session version.",
+          "rank": 5
+        }
+      ],
+      "confidence": 0.0,
+      "confidence_label": "",
+      "grounding": [
+        "Environmental defaults: clear weather, afternoon, autumn, 19.7\u00b0C. These are optional heuristics, not an inference of your feelings."
+      ],
+      "warnings": [],
+      "trace": [
+        {
+          "step": "check_input",
+          "detail": {
+            "ok": true,
+            "text": "music for right now",
+            "reason": ""
+          }
+        },
+        {
+          "step": "retrieve",
+          "detail": {
+            "query": "music for right now",
+            "negated": [],
+            "hits": []
+          }
+        },
+        {
+          "step": "plan",
+          "detail": "LLM planner returned {'exclude_genres': []}"
+        },
+        {
+          "step": "environment",
+          "detail": {
+            "context": {
+              "weather": "clear",
+              "season": "autumn",
+              "time_of_day": "afternoon",
+              "temperature_c": 19.7
+            },
+            "applied": {
+              "valence": 0.75,
+              "energy": 0.562
+            },
+            "policy": "listener preferences override environmental defaults"
+          }
+        },
+        {
+          "step": "validate_profile",
+          "detail": {
+            "profile": {
+              "energy": 0.562,
+              "valence": 0.75,
+              "k": 5
+            },
+            "warnings": []
+          }
+        },
+        {
+          "step": "live_catalog",
+          "detail": {
+            "source": "musicbrainz",
+            "queries": [
+              "(tag:\"funk\" OR tag:\"indie pop\" OR tag:\"pop\")",
+              "(tag:\"soul\" OR tag:\"acoustic\" OR tag:\"folk\")"
+            ],
+            "tag_weights": {
+              "indie pop": 4,
+              "soul": 2,
+              "pop": 3,
+              "funk": 5,
+              "folk": 1,
+              "acoustic": 1
+            },
+            "candidates": 78,
+            "ranking": "codex",
+            "audio_features_available": false
+          }
+        }
+      ],
+      "provider": "codex",
+      "catalog_source": "musicbrainz"
+    }
+  },
+  "Sydney, AU": {
+    "environment": {
+      "context": {
+        "weather": "clear",
+        "season": "spring",
+        "time_of_day": "morning",
+        "temperature_c": 20.9
+      },
+      "location": "Sydney, New South Wales, AU",
+      "timezone": "Australia/Sydney",
+      "local_time": "2026-11-21T07:53+11:00",
+      "observed_at": "2026-11-21T07:45",
+      "source": "Open-Meteo",
+      "season_method": "meteorological, adjusted for hemisphere"
+    },
+    "recommendation": {
+      "request": "music for right now",
+      "ok": true,
+      "message": "",
+      "planner": "llm",
+      "strategy": "",
+      "profile": {
+        "energy": 0.575,
+        "valence": 0.75,
+        "k": 5
+      },
+      "environment": {
+        "weather": "clear",
+        "season": "spring",
+        "time_of_day": "morning",
+        "temperature_c": 20.9
+      },
+      "context_used": {
+        "valence": 0.75,
+        "energy": 0.575
+      },
+      "recommendations": [
+        {
+          "id": "09c86c96-11a0-41a3-b5f3-c8474b872071",
+          "title": "Tokyo Love Story (Love Story Wa Totsuzen Ni)",
+          "artist": "Kishi Bashi",
+          "album": "Kantos",
+          "genre": "pop, funk, soul",
+          "tags": [
+            "pop",
+            "funk",
+            "soul",
+            "indie pop"
+          ],
+          "duration_ms": 252733,
+          "source_url": "https://musicbrainz.org/recording/09c86c96-11a0-41a3-b5f3-c8474b872071",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "",
+          "fit": 0.92,
+          "reasons": "Kishi Bashi\u2019s take on Kazumasa Oda\u2019s J-pop theme has a buoyant melody and a warm romantic feel that suit a clear spring morning.",
+          "rank": 1
+        },
+        {
+          "id": "f958676d-9ef4-4cc1-929f-16d40adb3cda",
+          "title": "It\u2019s Your Thing (mono alternate Fade)",
+          "artist": "The Isley Brothers",
+          "album": "It\u2019s Our Thing",
+          "genre": "funk, funk soul",
+          "tags": [
+            "funk",
+            "funk soul"
+          ],
+          "duration_ms": 176000,
+          "source_url": "https://musicbrainz.org/recording/f958676d-9ef4-4cc1-929f-16d40adb3cda",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "",
+          "fit": 0.9,
+          "reasons": "The Isley Brothers\u2019 clipped guitar, punchy horns, and easy swagger give the morning a lift while keeping the groove relaxed.",
+          "rank": 2
+        },
+        {
+          "id": "354368dd-2a98-460c-b0c5-d338086e454e",
+          "title": "You Say It",
+          "artist": "Al Green",
+          "album": "Gets Next to You",
+          "genre": "funk, soul, funk soul",
+          "tags": [
+            "funk",
+            "soul",
+            "funk soul"
+          ],
+          "duration_ms": 172760,
+          "source_url": "https://musicbrainz.org/recording/354368dd-2a98-460c-b0c5-d338086e454e",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "",
+          "fit": 0.86,
+          "reasons": "Al Green\u2019s supple vocal phrasing and the Hi Rhythm Section\u2019s pocket give the set a warmer, more easygoing soul groove.",
+          "rank": 3
+        },
+        {
+          "id": "5cfadb7f-1447-4199-b5cd-9259baee155c",
+          "title": "You\u2019ve Been Gone Too Long",
+          "artist": "Ann Sexton and the Soul Masters",
+          "album": "All Back to Mine",
+          "genre": "funk, soul, northern soul",
+          "tags": [
+            "funk",
+            "soul",
+            "northern soul",
+            "funk soul"
+          ],
+          "duration_ms": 135946,
+          "source_url": "https://musicbrainz.org/recording/5cfadb7f-1447-4199-b5cd-9259baee155c",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "",
+          "fit": 0.83,
+          "reasons": "The springy Northern soul beat and Ann Sexton\u2019s expressive vocals add dance-floor momentum with a touch of longing.",
+          "rank": 4
+        },
+        {
+          "id": "a327f9ad-8740-48fe-baae-741adb7987f7",
+          "title": "Call Me Super Bad",
+          "artist": "James Brown",
+          "album": "5 Classic Albums",
+          "genre": "funk, funk soul, funk / soul",
+          "tags": [
+            "funk",
+            "funk soul",
+            "funk / soul"
+          ],
+          "duration_ms": 264200,
+          "source_url": "https://musicbrainz.org/recording/a327f9ad-8740-48fe-baae-741adb7987f7",
+          "source": "musicbrainz",
+          "artwork_url": null,
+          "preview_url": null,
+          "energy": null,
+          "mood": null,
+          "features_measured": false,
+          "disambiguation": "live, 1971-07-24/25/26: Apollo Theater, New York City, USA",
+          "fit": 0.8,
+          "reasons": "James Brown\u2019s playful vocal jabs and tightly syncopated funk make this the most energetic pick in the set.",
+          "rank": 5
+        }
+      ],
+      "confidence": 0.0,
+      "confidence_label": "",
+      "grounding": [
+        "Environmental defaults: clear weather, morning, spring, 20.9\u00b0C. These are optional heuristics, not an inference of your feelings."
+      ],
+      "warnings": [
+        "MusicBrainz is busy or rate-limiting requests. Please retry shortly; no substitute catalog was used."
+      ],
+      "trace": [
+        {
+          "step": "check_input",
+          "detail": {
+            "ok": true,
+            "text": "music for right now",
+            "reason": ""
+          }
+        },
+        {
+          "step": "retrieve",
+          "detail": {
+            "query": "music for right now",
+            "negated": [],
+            "hits": []
+          }
+        },
+        {
+          "step": "plan",
+          "detail": "LLM planner returned {'exclude_genres': []}"
+        },
+        {
+          "step": "environment",
+          "detail": {
+            "context": {
+              "weather": "clear",
+              "season": "spring",
+              "time_of_day": "morning",
+              "temperature_c": 20.9
+            },
+            "applied": {
+              "valence": 0.75,
+              "energy": 0.575
+            },
+            "policy": "listener preferences override environmental defaults"
+          }
+        },
+        {
+          "step": "validate_profile",
+          "detail": {
+            "profile": {
+              "energy": 0.575,
+              "valence": 0.75,
+              "k": 5
+            },
+            "warnings": []
+          }
+        },
+        {
+          "step": "live_catalog",
+          "detail": {
+            "source": "musicbrainz",
+            "queries": [
+              "(tag:\"soul\" OR tag:\"funk\" OR tag:\"indie pop\")",
+              "(tag:\"pop\" OR tag:\"acoustic\" OR tag:\"folk\")"
+            ],
+            "tag_weights": {
+              "indie pop": 3,
+              "soul": 4,
+              "pop": 3,
+              "funk": 3,
+              "acoustic": 2,
+              "folk": 1
+            },
+            "candidates": 40,
+            "ranking": "codex",
+            "audio_features_available": false
+          }
+        }
+      ],
+      "provider": "codex",
+      "catalog_source": "musicbrainz"
+    }
+  }
+}

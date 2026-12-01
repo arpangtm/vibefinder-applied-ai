@@ -1,0 +1,31 @@
+{
+  "title": {
+    "ok": true,
+    "songs": [
+      {
+        "id": "1227659f-a933-4549-8fc4-d839b4cd3d45",
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "album": "",
+        "genre": "soul",
+        "tags": [
+          "soul"
+        ],
+        "duration_ms": null,
+        "source_url": "https://musicbrainz.org/recording/1227659f-a933-4549-8fc4-d839b4cd3d45",
+        "source": "musicbrainz",
+        "artwork_url": null,
+        "preview_url": null,
+        "energy": null,
+        "mood": null,
+        "features_measured": false,
+        "_search_score": 100.0,
+        "disambiguation": "live, 2024-09-07: MorumBIS, S\u00e3o Paulo, Brazil"
+      }
+    ]
+  },
+  "rainy_night": {
+    "ok": false,
+    "error": "MusicBrainz is busy or rate-limiting requests. Please retry shortly; no substitute catalog was used."
+  }
+}
