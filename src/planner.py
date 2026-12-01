@@ -25,14 +25,14 @@ from typing import Dict, List, Optional, Tuple
 from src.retriever import RetrievedDoc, normalize
 
 MOOD_WORDS = {
-    "happy": ["happy", "upbeat", "cheerful", "joyful", "feel good"],
+    "happy": ["happy", "upbeat", "cheerful", "joyful", "feel good", "fun"],
     "chill": ["chill", "chilled", "laid back"],
     "intense": ["intense", "aggressive", "powerful"],
     "relaxed": ["relaxed"],
     "moody": ["moody", "dark", "brooding"],
     "focused": ["focused"],
     "confident": ["confident", "swagger"],
-    "euphoric": ["euphoric", "hype", "hyped"],
+    "euphoric": ["euphoric", "hype", "hyped", "exciting", "full of energy"],
     "calm": ["calm", "peaceful", "soothing", "serene"],
     "nostalgic": ["nostalgic"],
     "angry": ["angry", "mad", "furious"],
@@ -41,7 +41,7 @@ MOOD_WORDS = {
 }
 
 ENERGY_WORDS = {
-    0.88: ["high energy", "energetic", "hype", "hyped", "pump", "pumped", "fast", "loud", "banger", "bangers", "upbeat"],
+    0.88: ["high energy", "full of energy", "exciting", "energetic", "hype", "hyped", "pump", "pumped", "fast", "loud", "banger", "bangers", "upbeat"],
     0.55: ["medium energy", "mid energy", "moderate"],
     0.22: ["low energy", "slow", "soft", "quiet", "mellow", "gentle", "sleepy", "lowkey", "low key"],
 }
@@ -189,6 +189,13 @@ class RulePlanner:
             if any(_has(positive_text, w) for w in words):
                 put("energy", value, "request text")
                 break
+        # Mood language implies an energy preference even without "slow"/"fast".
+        # This keeps a calm request from inheriting sunny-afternoon energy.
+        if src.get("mood") == "request text" and src.get("energy") != "request text":
+            mood_energy = {"calm": 0.22, "chill": 0.35, "relaxed": 0.35,
+                           "euphoric": 0.88, "happy": 0.75, "intense": 0.9}
+            if prof.get("mood") in mood_energy:
+                put("energy", mood_energy[prof["mood"]], "request mood")
         if any(_has(positive_text, w) for w in ACOUSTIC_TRUE):
             put("likes_acoustic", True, "request text")
         elif any(_has(positive_text, w) for w in ACOUSTIC_FALSE) or any(

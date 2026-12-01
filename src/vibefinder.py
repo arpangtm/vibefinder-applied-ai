@@ -12,6 +12,7 @@ import json
 
 from src.agent import AgentResult, VibeFinderAgent, configure_logging
 from src.guardrails import CRISIS_MESSAGE
+from src.environment import Environment, WEATHER, SEASONS, TIMES
 from src.formatting import table
 
 
@@ -31,6 +32,8 @@ def render(result: AgentResult, show_trace: bool = False) -> str:
     out.append(f"Planner: {result.planner} | Strategy: {result.strategy} | "
                f"Confidence: {result.confidence:.2f} ({result.confidence_label})")
     out.append(f"Profile used: {prof}")
+    if result.environment:
+        out.append(f"Environment: {result.environment} | Filled defaults: {result.context_used}")
     rows = [
         (r.rank, f"{r.title} - {r.artist}", f"{r.genre}/{r.mood}", f"{r.score:.2f}",
          f"{r.fit:.0%}", r.reasons)
@@ -65,13 +68,22 @@ def main() -> None:
     parser.add_argument("--trace", action="store_true", help="print the agent's step-by-step trace")
     parser.add_argument("--json", action="store_true", help="print the raw result as JSON")
     parser.add_argument("-v", "--verbose", action="store_true", help="show info logs in the console")
+    parser.add_argument("--weather", choices=sorted(WEATHER))
+    parser.add_argument("--season", choices=sorted(SEASONS))
+    parser.add_argument("--time-of-day", choices=sorted(TIMES))
+    parser.add_argument("--temperature-c", type=float)
     args = parser.parse_args()
+    try:
+        environment = Environment.from_dict({"weather": args.weather, "season": args.season,
+            "time_of_day": args.time_of_day, "temperature_c": args.temperature_c})
+    except ValueError as exc:
+        parser.error(str(exc))
 
     configure_logging(verbose=args.verbose)
     agent = VibeFinderAgent(use_llm=not args.rules)
 
     def answer(text: str) -> None:
-        result = agent.run(text)
+        result = agent.run(text, environment)
         if args.json:
             print(json.dumps(result.to_dict(), indent=2, default=str))
         else:

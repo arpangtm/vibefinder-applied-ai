@@ -16,3 +16,6 @@ venv/
 
 # Runtime logs (sample outputs are kept in assets/ instead)
 logs/
+
+# Public metadata cache (no prompts or credentials)
+.cache/

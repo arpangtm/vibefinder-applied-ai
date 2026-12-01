@@ -20,12 +20,14 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import time
 from dataclasses import dataclass, field, asdict
 from pathlib import Path
 from typing import Callable, Dict, List, Optional
 
 from src import guardrails
+from src.environment import Environment
 from src.llm import LLMPlanner, gemini_generate_fn
 from src.planner import Plan, RulePlanner, split_negations
 from src.recommender import DEFAULT_WEIGHTS, load_songs, max_possible_score, recommend_songs
@@ -78,6 +80,8 @@ class AgentResult:
     planner: str = ""
     strategy: str = ""
     profile: Dict = field(default_factory=dict)
+    environment: Dict = field(default_factory=dict)
+    context_used: Dict = field(default_factory=dict)
     recommendations: List[Recommendation] = field(default_factory=list)
     confidence: float = 0.0
     confidence_label: str = ""
@@ -175,7 +179,7 @@ class VibeFinderAgent:
 
     # -- main loop ---------------------------------------------------------
 
-    def run(self, raw_request: str) -> AgentResult:
+    def run(self, raw_request: str, environment: Optional[Environment] = None) -> AgentResult:
         started = time.time()
         result = AgentResult(request=raw_request or "", ok=False)
 
@@ -205,6 +209,21 @@ class VibeFinderAgent:
         plan = self._plan(request, retrieved, result)
         result.planner = plan.planner
         result.warnings += plan.notes
+
+        # Context fills missing fields only; the request remains authoritative.
+        music_intent = guardrails.has_preferences(plan.profile) or re.search(r"\b(music|songs?|tracks?|soundtrack|playlist)\b", request, re.I)
+        if environment and music_intent:
+            defaults, labels = environment.defaults()
+            result.environment = environment.to_dict()
+            result.context_used = {k: v for k, v in defaults.items() if k not in plan.profile}
+            plan.profile = {**defaults, **plan.profile}
+            self._step(result, "environment", {
+                "context": result.environment, "applied": result.context_used,
+                "policy": "listener preferences override environmental defaults",
+            })
+            if result.context_used:
+                result.grounding.append("Environmental defaults: " + ", ".join(labels) +
+                    ". These are optional heuristics, not an inference of your feelings.")
 
         # 5. profile guardrail
         profile, warnings = guardrails.validate_profile(plan.profile, self.genres, self.moods)
@@ -238,6 +257,10 @@ class VibeFinderAgent:
                     f"Only {count} {profile['genre']} song(s) in the catalog, so the rest of the list "
                     f"comes from other genres that fit your mood/energy."
                 )
+
+        if not catalog:
+            result.message = "No songs remain after your exclusions. Try allowing another genre."
+            return self._finish(result, started)
 
         # 6-7. recommend, critique, revise
         attempts = []
@@ -319,7 +342,7 @@ class VibeFinderAgent:
                            score, review["fits"][i - 1], why)
             for i, (s, score, why) in enumerate(recs, start=1)
         ]
-        result.grounding = [
+        result.grounding += [
             f"{h.doc.title} ({h.doc.source}): {h.doc.text}" for h in retrieved
             if h.doc.source != "catalog"
         ][:3]
